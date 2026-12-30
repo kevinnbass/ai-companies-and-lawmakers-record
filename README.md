@@ -4,6 +4,16 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### AI company staff gave new Democrats $4.3 million, new Republicans under $7,000.
+
+![Title: AI company staff gave new Democrats $4.3 million, new Republicans under $7,000.
+
+Two lists of names with sums. Left, 84 new Democrats in Congress, from Talarico, Texas, $502,590, Wiener, California, $465,634, Rutinel, Colorado, $359,909, and El-Sayed, Michigan, $349,418, down to Stratton, Illinois, $4,911; all 84 got money from employees of the four companies. Right, 34 new Republicans: Jackley $5,062, Bonck, Steinmann and Taylor $500 each, Lamb $100, Alme $75, Gallrein $25, Hatcher $5, and 26 whose campaigns got $0 from them. Below, by employer: Google $1,807,468 to Democrats and $1,180 to Republicans, Anthropic $1,723,026 and $0, Meta $465,311 and $5,587, OpenAI $345,762 and $0; not in the sums, AI safety groups and their funders $696,090 and $0. Green triangles mark 21 members for whom two camps of super PACs, one for rules for AI companies and one “pro-AI”, paid for ads: $5.6 million for 11 Republicans, $5.4 million for 10 Democrats.](figures/new_members_of_congress_and_the_people_at_four_ai_companies/CARD.png)
+
+People who list Anthropic, OpenAI, Google or Meta as their employer, or in the box for the job where the two were mixed up, gave the 84 new Democrats in Congress $4,341,567 and the 34 new Republicans $6,767 from January 1, 2025 to November 23, 2026, all 118 by name, with people at AI safety groups ($696,090, all to Democrats) and the ads of two camps of super PACs that fight over AI laws ($5.6 million for 11 new Republicans, $5.4 million for 10 new Democrats) beside it. Against it: the money is the employees' own; Google and Meta do much more than AI; one researcher at Anthropic gave 73 of the Democrats $7,000 each ten days after the election; 30 Republicans already in the Senate have money from people at Anthropic.
+
+Folder: [figures/new_members_of_congress_and_the_people_at_four_ai_companies/](figures/new_members_of_congress_and_the_people_at_four_ai_companies/) · [LIMITS](figures/new_members_of_congress_and_the_people_at_four_ai_companies/LIMITS.md)
+
 ### California's AI safety law spares the newcomer. A new bill doesn't
 
 ![Anthropic's sales and computing costs, 2023 to 2025, against the law's line of $500 million in sales and the bill's line of $100 million in spending](figures/californias_ai_safety_law_counts_sales_a_new_bill_counts_spending/CARD.png)

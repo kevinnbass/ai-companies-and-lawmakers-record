@@ -1,0 +1,28 @@
+file	what it is	address	sha256
+clerk_members_elect_20261217.xml	Clerk of the House, members-elect of the 120th Congress, December 17, 2026	https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml	98479e3e8899a7bbe22b59d5b78cdaf1d559f824ce7fe2b1fa77a119d95104b1
+wikipedia_new_members_120th.html	Wikipedia, new members of the 120th Congress, read December 30, 2026	https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress	541217e71edba8a8725063b1f75d6dc2f715f4bbe73c539f01762df96fe1be77
+wikipedia_120th_congress.html	Wikipedia, 120th United States Congress, read December 30, 2026	https://en.wikipedia.org/wiki/120th_United_States_Congress	1de49429474a4824bb5c9af22449df0f63bd244956b7963374915249415e1b77
+gift_lines_four_companies.tsv	the counted lines of the reports to the Federal Election Commission, received by December 9, 2026	https://www.fec.gov/data/browse-data/?tab=bulk-data	afd3e66583508cb9b61d483fa23a9990706f8e7899122ad7bb38a861f4fc0585
+second_search.tsv	the second search, by parts of the names, in the Commission's file of December 20, 2026: every hit for a new Republican, and what was added or left out	https://www.fec.gov/data/browse-data/?tab=bulk-data	a0c21d99900cb4cecfed2fdf2fd531a5d14503f6c535a33289f462bdbedc6f6d
+third_search.tsv	the third search, employer and job in each other's boxes, in the reports received by December 9, 2026: every line, and what was added or left out	https://www.fec.gov/data/browse-data/?tab=bulk-data	1c2db98a8c2419efc60a21aa1e81d5c1b69f287dba816475f71082b3cb0da451
+ad_camps.tsv	what the super PACs say of themselves on their websites, as copied in the Frontier Ledger	https://kevinnbass.github.io/frontier-ledger/	5bcf159536958665b3a42bad504eb23d1908d865320bc45a605f3d0923fe541f
+the_100_senators_december_2026.tsv	the senators of December 2026 with the money from people at Anthropic, from the reports received by December 9, 2026	https://www.fec.gov/data/browse-data/?tab=bulk-data	15e33b67a2d750732add234d586552abc453d5fff89cca973d4ced275457e733
+gift_sums_safety_groups__with_group_names.tsv	the same reports, gifts from people at safety groups, before the groups with one giver were put together	https://www.fec.gov/data/browse-data/?tab=bulk-data	59830d0b12d189afe1c4ebfd64af9765dbe748768557a5f5a47c666b52ff83b8
+joint_fund_shares.tsv	the same reports, shares of joint funds	https://www.fec.gov/data/browse-data/?tab=bulk-data	9079e7c0117439433542b5fb544c6f68f6d65100438f8025662bd945261c76ea
+publicfirstpac_com.html	Public First, a super PAC, its website, read December 30, 2026	https://www.publicfirstpac.com/	0f15e44b5ff84aae7e26ba89e7a3301a3b89f082513cbe0cd3595db78a9808f5
+americanmission_com.html	American Mission, its website, read December 30, 2026	https://www.americanmission.com/	c39e472ee8d12fba1954e9fd17ef8b8f843c540fb00da552678a3ab5637c167e
+thinkbigpac_ai.html	Think Big, its website, read December 30, 2026	https://thinkbigpac.ai/	0547413a6843c26b22ba4bfa886d1c5c7ef539cd32d481622bbbb03b7a3ad0e6
+guardrailsalliance_org.html	Guardrails Alliance, its website, read December 30, 2026	https://www.guardrailsalliance.org/	d1d73a58783e82015d20d7434a603f46e6ce350b0c59a337192c9375a0a4f989
+ads_final_reports.tsv	the PACs' final reports, as added up in the Frontier Ledger	https://kevinnbass.github.io/frontier-ledger/	d4d3d4587e2aaf98cfcf762a862ce9e2417de1274428852abf5c62988615768e
+ad_committees.tsv	the seven PACs, with the address of each report	https://kevinnbass.github.io/frontier-ledger/	10a3dab8fb2d7fe8f2b43cd7f8246dd684890e64e5a1b5cf26af9b16dcd21cd8
+ads_first_notices.tsv	the PACs' first notices, received by December 22, 2026	https://www.fec.gov/data/independent-expenditures/	7388039f0d4ce362686e150315844274848a9cdfa5d77a4535dc692b8c6d34a2
+wiener_sb53.html	California State Senate on SB 53, September 29, 2025	https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost	e056a8adbd06d30e37a75b8df1f4e344a0ae2c6b3d792ed202da1fa0a8271d03
+colorado_sb24_205.html	Colorado General Assembly, SB24-205	https://leg.colorado.gov/bills/sb24-205	a21df951d71bd87547dea8f48f16dc4e2a051bdd73c16222e0f4845bc505e6d6
+colorado_sb26_189.html	Colorado General Assembly, SB26-189, read December 30, 2026	https://leg.colorado.gov/bills/sb26-189	4b3478e8e6952442c3803312f2262ec5678faf0083ff10355c28c5707c638595
+ads.tsv	a table of this page	tables/ads.tsv	bd2eecf3ef5ddba806ac1e41bea8785ad2599d7c43ebce55b4fc28d7c434b957
+gift_lines.tsv	a table of this page	tables/gift_lines.tsv	afd3e66583508cb9b61d483fa23a9990706f8e7899122ad7bb38a861f4fc0585
+gift_sums_safety_groups.tsv	a table of this page	tables/gift_sums_safety_groups.tsv	9b77db48fbb006df9ee187b86eb473bd33958646b31d8aa33af48ad4cb056215
+republicans_already_in_the_senate.tsv	a table of this page	tables/republicans_already_in_the_senate.tsv	c37976f20e5d3004c517a4b45fe9ad610c43145db4487da820075caacf342936
+safety_groups.tsv	a table of this page	tables/safety_groups.tsv	7325cded4398aefa7edfa4187826295568c4a35941b03d9f42ed00ad04373b01
+sums_by_employer.tsv	a table of this page	tables/sums_by_employer.tsv	d238f13420272764bfffd77d1ff8c03d358ca746fbfafd8893619a1c304e2c3d
+the_118.tsv	a table of this page	tables/the_118.tsv	26e94b263fb2d32dc1fecd95af95aea1d51a3ca0f2128fcc5e56268c8df9320e
