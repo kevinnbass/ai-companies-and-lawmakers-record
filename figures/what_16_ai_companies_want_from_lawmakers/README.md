@@ -1,5 +1,40 @@
 # On 14 kinds of bills, 16 AI companies show a view in at least 139 of 224 cases, and a flat no in 22
 
+## The card with the post, Dec. 30, 2026
+
+![5 AI giants backed public money and say they need no permission to train AI on other people's work](card_dec30/CARD.png)
+
+13 of 16 big AI companies have backed public money for AI, chips or research. Anthropic, OpenAI, Google, Meta and Microsoft are among them, and the same five argue that they need no permission to train AI on other people's work. Records up to December 17, 2026.
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/who_backed_public_money.tsv](card_dec30/tables/who_backed_public_money.tsv): the 16 companies, what each said or did on public money, the days and the addresses; taken from tables/all_224_cases.csv of this page
+- [card_dec30/tables/the_five_quotations.tsv](card_dec30/tables/the_five_quotations.tsv): the five sentences on training and copyright, with day, address and place
+
+**What stands against it**
+
+- "Public money" is wide. Nine of the 13 (Amazon, Anthropic, Google, IBM, Intel, Meta, Microsoft, Palantir and Salesforce) signed the letter of November 18, 2024 that asks Congress to pass and fund the CREATE AI Act. That money would set up a research resource for people outside the big companies, not pay the signers.
+- "Backed" doesn't mean "got". This page has no sums that a company received.
+- Two of the 13 rest on one older record each: Apple on a lobbying report of July 2021 that states support for a bill with chip money and much else, Nvidia on its vice president's words to the House in February 2018.
+- That training is fair use is the five companies' view of the law. Courts are still deciding it.
+- Google also backs a way for creators to opt out, "a machine-readable right to opt-out". Anthropic wrote that developers may still choose to pay for particular datasets, and OpenAI that its models learn from works and are trained not to replicate them for the public.
+- The sentences of Anthropic and Microsoft are from October 2023, the other three from March and April 2025.
+- Anthropic made the AI that did this count.
+
+**Sources of this card**
+
+- Letter for the CREATE AI Act, November 18, 2024, the signers on page 2: https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/434/2024/11/18162234/Final-CREATE-AI-Letter-11-15-24.pdf
+- Anthropic to the Copyright Office, October 30, 2023: https://downloads.regulations.gov/COLC-2023-0006-9021/attachment_1.pdf
+- OpenAI to the White House, March 13, 2025: https://files.nitrd.gov/90-fr-9088/OpenAI-RFI-2025.pdf
+- Google, April 2, 2025: https://blog.google/company-news/outreach-and-initiatives/public-policy/a-practical-approach-to-creative-content-and-ai-training/
+- Google on opting out, August 26, 2026: https://blog.google/company-news/outreach-and-initiatives/public-policy/ai-intellectual-property-future-innovation/
+- Meta to the White House, March 14, 2025: https://files.nitrd.gov/90-fr-9088/Meta-AI-RFI-2025.pdf
+- Microsoft to the Copyright Office, October 30, 2023, page 9: https://www.law.berkeley.edu/wp-content/uploads/2023/11/Microsoft-COLC-2023-0006-8750_attachment_1.pdf
+- All others: in the columns "address" and "second address" of the first table
+
+**Make it again.** In the folder of this page: `python3 -m pip install -r build/requirements.txt`, then `python3 -I card_dec30/code/draw.py card_dec30 new.png`. It reads the two tables and the fonts in card_dec30/code/fonts. The last line is `card: SAME, pixel by pixel`. Another version of pillow may move a few pixels.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![16 AI companies on 14 kinds of bills](CARD.png)
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
