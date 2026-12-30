@@ -1,0 +1,30 @@
+model	organization	day	flop	confidence
+Kimi K3.1 Pro	Moonshot	2026-10-23	2.0001e+25	Speculative
+MAI-Base-2	Microsoft	2026-10-15	2.4e+25	Confident
+Mistral Large 4	Mistral AI	2026-10-06	1.24e+25	Confident
+GPT-6 Astra	OpenAI	2026-09-03	9.4e+26	Likely
+Kimi K3	Moonshot	2026-07-16	2.0001e+25	Speculative
+Inkling	Thinking Machines	2026-07-15	1.1e+25	Likely
+LongCat-2.0	Meituan Inc	2026-06-29	1.008e+25	Likely
+Composer 2.5	Cursor	2026-05-18	3.87e+25	Likely
+Composer 2	Cursor	2026-03-19	2.32e+25	Confident
+Qwen3-Max	Alibaba	2025-09-05	1.512e+25	Speculative
+GPT-5	OpenAI	2025-08-07	6.6e+25	Speculative
+Grok 4	xAI	2025-07-09	3.00001e+26	Speculative
+Pangu Ultra	Huawei	2025-04-10	1.0692e+25	Confident
+Llama 4 Behemoth (preview)	Meta AI	2025-04-05	5.18400000000001e+25	Likely
+Llama Nemotron Ultra 253B	Nvidia	2025-03-18	3.911001e+25	Likely
+GPT-4.5	OpenAI	2025-02-27	2.5e+26	Likely
+Claude 3.7 Sonnet	Anthropic	2025-02-24	3.35e+25	Likely
+Grok 3	xAI	2025-02-17	2.3e+26	Likely
+Doubao-pro	ByteDance	2024-10-28	2.505e+25	Likely
+Grok-2	xAI	2024-08-13	2.96e+25	Confident
+Llama 3.1-405B	Meta AI	2024-07-23	3.8e+25	Confident
+Claude 3.5 Sonnet	Anthropic	2024-06-20	2.700000000000001e+25	Speculative
+Nemotron-4 340B	Nvidia	2024-06-14	1.8e+25	Confident
+Aramco Metabrain AI	Saudi Aramco	2024-03-04	1.05e+25	Likely
+Gemini 1.0 Ultra	Google DeepMind	2023-12-06	5.0000000001e+25	Speculative
+Inflection-2	Inflection AI	2023-11-22	1.001e+25	Confident
+Claude 2	Anthropic	2023-07-11	3.866e+24	Speculative
+GPT-4 (Jun 2023)	OpenAI	2023-06-13	2.1e+25	Likely
+GPT-4 (Mar 2023)	OpenAI	2023-03-15	2.1e+25	Likely

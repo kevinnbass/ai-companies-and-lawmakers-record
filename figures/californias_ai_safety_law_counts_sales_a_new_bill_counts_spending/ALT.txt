@@ -1,0 +1,7 @@
+Title: California's AI law waits for your sales. A new bill doesn't.
+Bars of Anthropic's yearly sales and its yearly spending on computing, from its prospectus. A mark on each sales bar shows the law's line, $500 million a year in sales (SB 53). A mark on each spending bar shows the bill's line, $100 million of spending in 12 months (AB 1).
+2023: $41 million sales, $433 million on computing. Under the law's sales line. Over the bill's spending line.
+2024: $386 million sales, $2.5 billion on computing. Under the law's sales line. Over the bill's spending line.
+2025: $4.6 billion sales, $7.3 billion on computing. Over both lines.
+Below: Neither text was in force then. This runs the two lines over the numbers. The law counts only models trained with more than 10^26 operations, the bill above 10^25. Epoch AI's estimates put Anthropic above the bill's computing line from 2024; the 2024 figure is speculative. Computing also serves customers.
+Sources: Anthropic prospectus, November 18, 2026. California SB 53. California AB 1, filed December 7, 2026.

@@ -1,0 +1,4 @@
+Anthropic, policy framework, June 2026. https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf
+Passage used on this page. The whole text is at the address.
+
+[...] RECOMMENDED SCOPE PROVISIONS Covered Developer. The proposed obligations apply to AI developers that meet both of the following criteria: • Develop AI models requiring more than 1025 training FLOP. • Earn more than $500 million1 in annual AI-derived revenue, or spend more than $1 billion per year on AI research and development. Capability threshold. Over time, the FLOP needed to train dangerous models may fall, and it may make sense to introduce a threshold based on capabilities rather than simply on training costs. 1 Adjusted for inflation Anthropic’s Advanced AI Framework — June 2026 3 Catastrophic Risk. [...]

@@ -1,0 +1,14 @@
+Engine, letter of August 6, 2024, opposing SB 1047. One paragraph:
+
+Amendments to the legislation’s arbitrary compute-based thresholds are an improvement but do not
+fix the scope of the bill. The view that they insulate impacts on startups are also problematic because
+they disregard the forward march of technology and subsequent reductions in cost. These thresholds
+appear chosen based upon what is possible today, but models will get better and compute costs will
+go down over time, thanks to competition and innovation in inputs like GPUs. Moreover, inflation
+and improvements in compute will not move together. That means regulators empowered to adjust
+thresholds may decide to chase the possibilities frontier upward (like chips export controls), leading
+more activities and entities to be impacted by the law over time. Alternatively, policymakers might
+decide that because more can be done with less, the threshold should be revised downward to
+expand the number of entities regulated (like the federal income tax over time). Either scenario
+exposes the legislation’s threshold as arbitrary. A more consistent and timeless approach would be to
+regulate problematic outputs or high-risk applications, as opposed to the technology itself.

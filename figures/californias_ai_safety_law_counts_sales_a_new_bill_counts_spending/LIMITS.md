@@ -1,0 +1,15 @@
+# Limits
+- **A test on paper.** SB 53 was signed on September 29, 2025. AB 1 is a bill, filed on December 7, 2026, and can change. Neither applied to Anthropic in 2023, 2024 or 2025.
+- **"Over the line" is about dollars.** Both texts also need a powerful enough model. Epoch AI's estimates for Anthropic: Claude 2 (2023) 3.9 times 10^24, below both computing lines. Claude 3.5 Sonnet (2024) 2.7 times 10^25, above the bill's line, marked speculative. Claude 3.7 Sonnet (2025) 3.35 times 10^25, above the bill's line and below the law's. So the card doesn't say that the law covered Anthropic in 2025.
+- **Computing isn't all research.** Anthropic's $2,522 million covers research, training, serving customers and its own use. The split isn't printed in the passages saved here. $100 million is 4% of it. Staff costs of $454 million are not counted.
+- **AB 1 doesn't say what counts as spending.** It names "expenditures that contributed to the research or development of frontier models" and gives no list.
+- **"Newcomer" here** means a company that trains models near the frontier and has few sales yet.
+- **Small companies aren't free of everything.** Under SB 53, who trains a model above 10^26 owes a public report on it and notice of serious incidents, at any size. Under AB 1, new duties start at $10 million of frontier spending.
+- **"Inspector" is our word.** The bill says "embedded evaluator".
+- **Four laws are named, not counted as all.** We did not prove that no fifth state has such a law. Connecticut's act also regulates other uses of AI.
+- **The prospectus** was read in four saved passages, not opened again at the SEC for this page.
+- **How the 43 were chosen.** From a store of state and federal AI bills as of December 27, 2026: those that put safety duties on the makers of the most powerful models and say in numbers who is covered. We opened the bills tagged for frontier models and close topics, not every AI bill. Twins in the two chambers count once. Two tax bills (S. 4825, H.R. 10044) are left out. So is North Carolina S 735, which leaves the line to an official.
+- **Lines differ inside a group.** "Spending" runs from $100 million for one model to $2 billion in five years. New Jersey S 4446 and A 5275 ask for only $100 million in sales, so Anthropic of 2024 would be over it.
+- **New York's first text** (S 6953, signed December 2025) used $100 million of computing. It was rewritten before it took effect. It is in the table as a bill.
+- **Pennsylvania HB 2800** prints the computing line as "1,026" operations. We read it as 10^26.
+- **Laws are placed at the day they were signed,** bills at the day the first twin was filed. The size line of a bill is that of its last text.
