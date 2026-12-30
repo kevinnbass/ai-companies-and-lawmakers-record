@@ -1,0 +1,148 @@
+bioguide,name,state,chamber
+A000055,Aderholt,AL,House
+A000372,Allen,GA,House
+A000375,Arrington,TX,House
+B000668,Bentz,OR,House
+B000740,Bice (OK),OK,House
+B000825,Boebert,CO,House
+B001248,Burgess,TX,House
+B001274,Brooks,AL,House
+B001291,Babin,TX,House
+B001295,Bost,IL,House
+B001299,Banks,IN,House
+B001301,Bergman,MI,House
+B001302,Biggs,AZ,House
+B001305,Budd,NC,House
+B001307,Baird,IN,House
+B001309,Burchett,TN,House
+B001311,Bishop (NC),NC,House
+C000059,Calvert,CA,House
+C000266,Chabot,OH,House
+C001039,Cammack,FL,House
+C001051,Carter (TX),TX,House
+C001053,Cole,OK,House
+C001054,Carl,AL,House
+C001087,Crawford,AR,House
+C001098,Cruz,TX,Senate
+C001103,Carter (GA),GA,House
+C001104,Cawthorn,NC,House
+C001115,Cloud,TX,House
+C001116,Clyde,GA,House
+C001118,Cline,VA,House
+D000032,Donalds,FL,House
+D000600,Diaz-Balart,FL,House
+D000615,Duncan,SC,House
+D000616,DesJarlais,TN,House
+D000626,Davidson,OH,House
+D000628,Dunn,FL,House
+E000298,Estes,KS,House
+F000246,Fallon,TX,House
+F000450,Foxx,NC,House
+F000459,Fleischmann,TN,House
+F000469,Fulcher,ID,House
+F000470,Fischbach,MN,House
+F000471,Fitzgerald,WI,House
+F000472,"Franklin, C. Scott",FL,House
+G000061,Garcia (CA),CA,House
+G000546,Graves (MO),MO,House
+G000552,Gohmert,TX,House
+G000563,Gibbs,OH,House
+G000565,Gosar,AZ,House
+G000568,Griffith,VA,House
+G000577,Graves (LA),LA,House
+G000578,Gaetz,FL,House
+G000589,Gooden (TX),TX,House
+G000590,Green (TN),TN,House
+G000591,Guest,MS,House
+G000593,Gimenez,FL,House
+G000595,Good (VA),VA,House
+G000596,Greene (GA),GA,House
+H001052,Harris,MD,House
+H001053,Hartzler,MO,House
+H001067,Hudson,NC,House
+H001071,Hice (GA),GA,House
+H001077,Higgins (LA),LA,House
+H001079,Hyde-Smith,MS,Senate
+H001082,Hern,OK,House
+H001084,Herrell,NM,House
+H001086,Harshbarger,TN,House
+H001088,Hagedorn,MN,House
+H001089,Hawley,MO,Senate
+I000056,Issa,CA,House
+J000020,Jacobs (NY),NY,House
+J000289,Jordan,OH,House
+J000292,Johnson (OH),OH,House
+J000299,Johnson (LA),LA,House
+J000302,Joyce (PA),PA,House
+J000304,Jackson,TX,House
+K000376,Kelly (PA),PA,House
+K000388,Kelly (MS),MS,House
+K000392,Kustoff,TN,House
+K000393,Kennedy,LA,Senate
+K000395,Keller,PA,House
+L000266,LaTurner,KS,House
+L000491,Lucas,OK,House
+L000564,Lamborn,CO,House
+L000569,Luetkemeyer,MO,House
+L000571,Lummis,WY,Senate
+L000576,Long,MO,House
+L000578,LaMalfa,CA,House
+L000583,Loudermilk,GA,House
+L000589,Lesko,AZ,House
+M000317,Malliotakis,NY,House
+M000871,Mann,KS,House
+M001136,McClain,MI,House
+M001165,McCarthy,CA,House
+M001190,Mullin,OK,House
+M001195,Mooney,WV,House
+M001198,Marshall,KS,Senate
+M001199,Mast,FL,House
+M001204,Meuser,PA,House
+M001205,Miller (WV),WV,House
+M001210,Murphy (NC),NC,House
+M001211,Miller (IL),IL,House
+M001212,Moore (AL),AL,House
+N000026,Nehls,TX,House
+N000181,Nunes,CA,House
+N000190,Norman,SC,House
+O000019,Obernolte,CA,House
+O000086,Owens,UT,House
+P000048,Pfluger,TX,House
+P000599,Posey,FL,House
+P000601,Palazzo,MS,House
+P000605,Perry,PA,House
+P000609,Palmer,AL,House
+P000615,Pence,IN,House
+R000103,Rosendale,MT,House
+R000395,Rogers (KY),KY,House
+R000575,Rogers (AL),AL,House
+R000597,Rice (SC),SC,House
+R000603,Rouzer,NC,House
+R000609,Rutherford,FL,House
+R000610,Reschenthaler,PA,House
+R000612,Rose,TN,House
+S000250,Sessions,TX,House
+S001172,Smith (NE),NE,House
+S001176,Scalise,LA,House
+S001183,Schweikert,AZ,House
+S001192,Stewart,UT,House
+S001195,Smith (MO),MO,House
+S001196,Stefanik,NY,House
+S001199,Smucker,PA,House
+S001214,Steube,FL,House
+S001217,Scott,FL,Senate
+T000165,Tiffany,WI,House
+T000278,Tuberville,AL,Senate
+T000467,Thompson (PA),PA,House
+T000480,Timmons,SC,House
+V000133,Van Drew,NJ,House
+V000134,Van Duyne,TX,House
+W000795,Wilson (SC),SC,House
+W000798,Walberg,MI,House
+W000804,Wittman,VA,House
+W000806,Webster (FL),FL,House
+W000813,Walorski,IN,House
+W000814,Weber (TX),TX,House
+W000816,Williams (TX),TX,House
+W000827,Wright,TX,House
+Z000017,Zeldin,NY,House

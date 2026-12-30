@@ -1,0 +1,23 @@
+address	day	what_it_shows	sha256
+https://clerk.house.gov/evs/2021/roll010.xml	2021-01-06	House vote on the Arizona objection	66bd0c5e33f76c0808a930bd58b9f0207f7d13ccb54fe55f66ff3ba8d7a8e54a
+https://clerk.house.gov/evs/2021/roll011.xml	2021-01-07	House vote on the Pennsylvania objection	7746daa46742f88d5109bbfdddd70b5e96b2741db7c98aa7910cff25e1ce7d2b
+https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.xml	2021-01-06	Senate vote on the Arizona objection	cb94e33f2acc6fc6f4056a758c98943d97ffaa358f77aca03732ca63310b333e
+https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00002.xml	2021-01-07	Senate vote on the Pennsylvania objection	9fb1ef7e756ee0c43aa045b80695e9207931809e69ff86dd4243805b9f6aa75b
+https://blogs.microsoft.com/on-the-issues/2021/02/05/changes-to-political-giving/	2021-02-05	Microsoft, company original: suspended for the duration of the 2022 cycle	e73e82109a1ff2431a00437b422f1ed02399f7cee6efb3919620f952de579790
+https://www.cnbc.com/2021/01/25/google-says-pac-wont-fund-congress-members-against-election-results.html	2021-01-25	Google statement quoted: no gifts this cycle	7ea3621b0a553ac7af5e4a2ca214aa593ef16772116eff3cdbac59847dd68476
+https://dallasnews.com/news/politics/2021/01/15/some-texas-companies-rethink-political-giving-after-capitol-riot-with-some-singling-out-electoral-college-objectors	2021-01-15	Texas Instruments and Dell statements quoted	e28c0879e758504b2e9096efec5fa4ed479adc98d56098b7614bfd143ecc8243
+https://popular.info/p/these-corporations-broke-their-pledge	2021-03	Intel statement quoted; gift to the House Republican committee	9cec3b6210f164ecd5288ea79be3b0fd36bc59893d49e64811004781fcb7cedc
+https://popular.info/p/three-major-corporations-say-they	2021-01-19	Oracle and Cisco statements quoted	53f79478e3c9f742ba2e74617fd8674dafe6cd71b493792304ebea006e730bd2
+https://digital-release.thehill.com/?p=555923	2021-05-28	Meta (Facebook) internal note quoted: resumes, but not to those who voted against certifying	d7d45686c14f214ead00d46acc11a88c6f8f517c743e31aeaab7aa49e89bf4ac
+https://digital-release.thehill.com/?p=533795	2021-01	Roundup: Cisco, Amazon, Intel, Dell, Facebook	60a0fcdac00b47a64e82982f831b7b9a0d3341f77ae321f568cce879ee024d97
+https://popular.info/p/amazon-puts-january-6-in-the-rearview	2022-10-26	Amazon 2021 statement and 2022 statement quoted	24d5cd435f879278f4be80be2e39b2a1a23d1b8b2bf892b0b77998d5430d9038
+https://www.governing.com/now/tech-firms-resume-financial-support-for-election-deniers	2022-12	Bloomberg: Intel and Amazon on resuming	6cde8789b97303d52f95468cfd40b07101b426bef340ab7cb062cbd2b4cbf1a6
+https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2019-2020, the PACs counted (our copy)	4c2dd2d56e3fc3af50ad2b2c330a353967c43fd21ddf6afa7c86b84d6fcbbf4f
+https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2021-2022, the PACs counted (our copy)	84781ded35af97ca4af3be13a4459353bc43988d763a9e0828656c89786386f0
+https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2023-2024, the PACs counted (our copy)	22c7c7b230fccf53bac691c6aaa8d9d29e258b48806662029c6c4b5bfeaa22f0
+https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC candidate numbers of members our copy	6724374d2f75ac84c982f2880977b657cfef20252dea3652e92c03c7f45fd347
+https://docquery.fec.gov/	2025-2026	PAC reports 2025-26, from the our copy; report address in each row of table.csv	6dd39455f21cb7cefeb373a67f68854e07d20c2d0fbd80e2325d407501e6a3c5
+https://www.cnn.com/interactive/2021/01/business/corporate-pac-suspensions/	2021-02-05	CNN survey of Fortune 500 companies on PAC gifts after Jan. 6, 2021: page and method	49f402eef53a896d71a18de31f39822cb37ad1e187373c1dce5935fb27f1a7c9
+https://www.cnn.com/interactive/2021/01/business/corporate-pac-suspensions/js/corp-donations-objectors.js?v=050221418	2021-02-05	the answers: Micron, all candidates for Congress, indefinitely; Applied Materials, all federal candidates, six months or less; Hewlett Packard Enterprise, undecided; Texas Instruments, Google, Microsoft, objectors, through the 2022 election	dfe2491693c66ea7b07552eacc2e42ab73306c95077ed778bf0fa93787543a52
+https://docquery.fec.gov/dcdev/posted/1589447.fec	2022	Intel PAC report: C00350520, Issa for Congress, is Darrell Issa, H0CA48024	
+https://docquery.fec.gov/dcdev/posted/1645498.fec	2022	the same, gift of Sept. 21, 2022	

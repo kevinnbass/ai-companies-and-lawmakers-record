@@ -1,0 +1,13 @@
+address	day	what it shows	sha256
+https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip	saved 2026-12-25	All California lobbying reports; the 56 bills in Amazon’s	b5ee10722de59f47ea8366738a8bdc88210b6614342da8e416d6844c9fd7975d
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2019.zip	saved 2026-12-23	Committee and floor reports, bill versions; each report’s own sha256 is in reports-read.csv	not hashed as a whole
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2021.zip	saved 2026-12-23	Committee and floor reports, bill versions; each report’s own sha256 is in reports-read.csv	not hashed as a whole
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	saved 2026-12-23	Committee and floor reports, bill versions; each report’s own sha256 is in reports-read.csv	not hashed as a whole
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	saved 2026-12-23	Committee and floor reports, bill versions; each report’s own sha256 is in reports-read.csv	not hashed as a whole
+https://www.technet.org/our-story/members/	2026-12-25	TechNet lists Amazon	99feb31c054b59a86d985c75b3c71d2345d09e157d40858b3b64278deadb5648
+https://cyprus-mail.com/2024/08/24/anthropic-supports-california-ai-bill-despite-ongoing-concerns/	2024-08-24	Reuters text: Amazon appears as a backer of Anthropic	fe217519e07ef9ee414e1df13e25abb235d58da2c08acbda779d8413b1adf320
+https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1119	2026-04-19 to 2026-09-22	11 reports on SB 1119, twin of AB 2023: none names Amazon	each report’s sha256 is in reports-read.csv
+https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202320240SB430	2023-04-07 to 2023-08-14	SB 430: supported by Amazon Studios, Prime Video and MGM Studios	not hashed
+https://nebraskalegislature.gov/FloorDocs/Current/PDF/Lobby/activity_final_by_bill.pdf	read 2026-12-30	Nebraska: lobbyists by bill with the column Position; LB 1083: Amazon, Google, Meta oppose, Anthropic support, Apple neutral	33779c38a3014a219c56a3ad9402b03b41b8bdfcf577776110ac17e096ea5aca
+https://www.fppc.ca.gov/siteassets/documents/legal_div/political_reform_act/2026/2026_Appendix_VI.pdf	read 2026-12-30	SB 459 as signed, section 86116(h): the position only for issue lobbying advertisements	5abe0302912bbc3448dc671a16663eb99aa31383dd6e348ca0aa57e884f0b32a
+https://aelc.assembly.ca.gov/sites/aelc.assembly.ca.gov/files/202120220SB459_SB_459_%28Allen%29_.pdf	2021-06-30	SB 459 as of June 23, 2021: the position for every bill	14dca02d6cbfe466a9d87370d5044393f6712f761c15da0111efe35a12c2514b

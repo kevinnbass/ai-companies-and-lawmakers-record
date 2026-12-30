@@ -1,0 +1,11 @@
+address	day	what_it_shows	sha256
+https://lda.gov/api/v1/contributions/?filing_year=2026	2026-12-30	Gift reports (LD-203) for January to June 2026, asked by lobbyist name	f054015657aead27dede7f89d9fae2f123514bff462530e0f03c4151d6272244
+https://lda.gov/api/v1/contributions/ (copy in the lake, our copy)	2026-04-13	Gift reports for 2021 to 2025 of the same lobbyists	e1d591ecb497110dce2ce032774a12a8ed784ca84080f0f8efab0794c16e35a0
+https://lda.gov/filings/public/contribution/search/	2026-12-30	Print pages of the gift and lobbying reports opened for the check	c501d1069a1d7bb3b02d177426517680012cc080f971a22472c1869a5d0b0bb6
+site tables ai-lobbyists and members (from https://lda.gov/api/v1/filings/ and the roster)	2026-12-30	Past posts as filed, joined with the member; roster of Nov. 26, 2026	3a57d65591a3df11775af713a5307f7c2563c2dedf23571d0616c5a697f5b007
+https://www.law.cornell.edu/uscode/text/2/1604	2026-12-30	Gifts of $200 or more to one recipient in a half year must be reported	17e3f3be965306bebd74c2f73ad29d06ce135440e074ea982ae7042a07b0f2e7
+https://appropriations.house.gov/news/press-releases/appropriations-chairman-rogers-names-will-smith-new-staff-director	2026-12-30	The Rogers of one past post is Harold Rogers	e27b5d810062996a3cfe66090108a0357e437357c350332d95be69d747585d12
+https://ccianet.org/news/2020/06/arthur-sidney-joins-ccia-as-vice-president-of-public-policy/	2026-12-30	The Johnson of one past post is Hank Johnson	6fd6c62cc7b925f4033db3b79a8f5013e7d91ba5679dacd2ef7944b7bc05a709
+https://aldailynews.com/chris-brison-joins-williams-jensen-after-departing-as-rogers-chief-of-staff/	2026-12-30	The Mike Rogers of one past post is the member from Alabama	90926ed65963e794524144cc10bba4b23e69e12b979e907046ef51b4ee811e46
+https://hillgraph.com/members/laurel-m-lee-c627184ed4d9a9cde7d6	2026-12-30	The Lee of one past post is Laurel Lee	cc7681005bc43c5ef1d747303c948be5f1bb97c14a05ce1e06c7e0012138917d
+https://lda.gov/api/v1/filings/?lobbyist_name=noah+marine&filing_year=2026 (also 2022 and 2025)	2026-12-30	Noah Marine’s other reports name Rep. Ed Perlmutter; only the Apple report of the 3rd quarter of 2026 (6db9168c-76e0-4ff2-bd8a-c2ca76053c8e) carries a colleague’s post	
