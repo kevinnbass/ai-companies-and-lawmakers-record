@@ -4,9 +4,9 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
-### Better locks, more computing power. Anthropic is for that law.
+### Anthropic backs a law that could hold back AI you can download.
 
-![Three parts. Above, Dario Amodei on X on December 30, 2026: Anthropic is "broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards". In the middle, what Anthropic says of its own security work: over 18,000 problems fixed, its next AI put off by at least six weeks, over 100 more people moved. Below, a table: the files of a closed model are locked up, those of an open model are with everybody.](figures/better_locks_more_computing_power_anthropic_is_for_that_law/CARD.png)
+![Dario Amodei's sentence of December 30, 2026 as a staircase. Upward: "the amount of available AI R&D compute". To the right: "clear security milestones or standards". At the top AI you rent, whose files the company can lock up. On the lowest step AI you can download, whose files are public, on purpose. Between them: computing power at stake.](figures/better_locks_more_computing_power_anthropic_is_for_that_law/CARD.png)
 
 On December 30, 2026 Dario Amodei wrote that Anthropic is "broadly supportive" of legislation that ties computing power for AI research to security milestones. In November he liked another way better. The page has both passages, what Anthropic says of its own security work, and what such a test could mean for an open model. Against it: he wants such rules only for companies at or near the front, and no bill is named.
 

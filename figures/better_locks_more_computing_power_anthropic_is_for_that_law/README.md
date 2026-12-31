@@ -1,8 +1,10 @@
-# Better locks, more computing power. Anthropic is for that law.
+# Anthropic backs a law that could hold back AI you can download.
 
-![Three parts. Above, Dario Amodei on X on December 30, 2026: Anthropic is "broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards". In the middle, what Anthropic says of its own security work: over 18,000 problems fixed, its next AI put off by at least six weeks, over 100 more people moved. Below, a table: the files of a closed model are locked up, those of an open model are with everybody.](CARD.png)
+![Dario Amodei's sentence of December 30, 2026 as a staircase. Upward: "the amount of available AI R&D compute". To the right: "clear security milestones or standards". At the top AI you rent, whose files the company can lock up. On the lowest step AI you can download, whose files are public, on purpose. Between them: computing power at stake.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
+
+The more security milestones a company passes, the more computing power it may use: that is the kind of law Dario Amodei says Anthropic is "broadly supportive" of. The staircase is our drawing of that sentence, and where each kind of AI stands on it is our conclusion. It has no numbers, because the sentence has none.
 
 An open model is an AI that anybody can download, change and run. Computing power, or compute, is what the next AI is built with.
 
