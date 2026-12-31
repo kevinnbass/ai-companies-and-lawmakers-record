@@ -1,8 +1,10 @@
 # AI company staff gave new Democrats $4.3 million, new Republicans under $7,000.
 
-![Two lists of names with sums. Left, 84 new Democrats in Congress, from Talarico, Texas, $502,590, Wiener, California, $465,634, Rutinel, Colorado, $359,909, and El-Sayed, Michigan, $349,418, down to Stratton, Illinois, $4,911; all 84 got money from employees of the four companies. Right, 34 new Republicans: Jackley $5,062, Bonck, Steinmann and Taylor $500 each, Lamb $100, Alme $75, Gallrein $25, Hatcher $5, and 26 whose campaigns got $0 from them. Below, by employer: Google $1,807,468 to Democrats and $1,180 to Republicans, Anthropic $1,723,026 and $0, Meta $465,311 and $5,587, OpenAI $345,762 and $0; not in the sums, AI safety groups and their funders $696,090 and $0. Green triangles mark 21 members for whom two camps of super PACs, one for rules for AI companies and one “pro-AI”, paid for ads: $5.6 million for 11 Republicans, $5.4 million for 10 Democrats.](CARD.png)
+![Two lists of names with sums. Left, 84 new Democrats in Congress, from Talarico, Texas, $502,590, Wiener, California, $465,634, Rutinel, Colorado, $359,909, and El-Sayed, Michigan, $349,418, down to Stratton, Illinois, $4,911; all 84 got money from employees of the four companies. Right, 34 new Republicans: Jackley $5,062, Bonck, Steinmann and Taylor $500 each, Lamb $100, Alme $75, Gallrein $25, Hatcher $5, and 26 whose campaigns got $0 from them. Below, by employer: Google $1,807,468 to Democrats and $1,180 to Republicans, Anthropic $1,723,026 and $0, Meta $465,311 and $5,587, OpenAI $345,762 and $0; not in the sums, AI safety groups and their funders $696,090 and $0. Green triangles mark 21 members for whom two camps of super PACs, one for rules for AI companies and one “pro-AI”, paid for ads: $5.6 million for 11 Republicans, $5.4 million for 10 Democrats.](CARD__v2.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
+[The card in words](ALT__v2.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390__v2.png) · [430 px](preview430__v2.png) · [1000 px](preview1000__v2.png)
+
+The [older card](CARD.png) stands beside it. The words on the 30 Republican senators now say 2026; the numbers are the same.
 
 118 people take the oath as members of Congress for the first time on January 3, 2027: 107 in the House, by the [Clerk's list](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml) of December 17, 2026, and 11 in the Senate. 84 are Democrats and 34 are Republicans. People who list Anthropic, OpenAI, Google or Meta as their employer gave the campaigns of the 84 Democrats **$4,341,567** and those of the 34 Republicans **$6,767**. 4,851 people gave to the Democrats, 8 to the Republicans. 80 of the 84 Democrats already had money from them by Election Day, November 3, 2026. It's the money of the people who work there, not of the companies.
 
@@ -196,7 +198,7 @@ The reports end on November 23, 2026, those of two campaigns on November 22 (Fir
 - [Every gift, line by line, without names](tables/gift_lines.tsv)
 - [The gifts from people at safety groups, by giver and member](tables/gift_sums_safety_groups.tsv) and [by group](tables/safety_groups.tsv)
 - [The ads](tables/ads.tsv)
-- [The 30 Republicans already in the Senate with money from people at Anthropic](tables/republicans_already_in_the_senate.tsv)
+- [The 30 Republicans who sat in the Senate in December 2026 with money from people at Anthropic](tables/republicans_already_in_the_senate.tsv)
 
 ## How to check it
 
