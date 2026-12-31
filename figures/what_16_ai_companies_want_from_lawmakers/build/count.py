@@ -11,10 +11,10 @@ R=tab('all_224_cases.csv'); a=collections.Counter(r['answer'] for r in R); m=col
 for r in R: m[r['column']][r['answer']]+=1
 v=lambda c:tuple(m[c][k] for k in('for','both or conditional','against'))
 ck('companies, kinds, cases',(len({r['company'] for r in R}),len(m),len(R)),(16,14,224))
-ck('a view, a flat no, no side found',(a['for']+a['both or conditional']+a['against'],a['against'],a['lobbied or spoke, side not stated']),(139,22,52))
-ck('public money: yes, both, no',v('Public money'),(13,1,0)); ck('job training, visas',v('Job training, visas'),(12,2,0)); ck('duties to rights holders',v('Duties to rights holders'),(0,1,7))
+ck('a view, a flat no, no side found',(a['for']+a['both or conditional']+a['against'],a['against'],a['lobbied or spoke, side not stated']),(139,21,52))
+ck('public money: yes, both, no',v('Public money'),(13,1,0)); ck('job training, visas',v('Job training, visas'),(12,2,0)); ck('duties to rights holders',v('Duties to rights holders'),(0,2,6))
 ck('tighter chip export controls',v('Tighter chip export controls'),(2,8,3)); ck('federal bar on state AI laws',v('Federal bar on state AI laws'),(6,3,0))
-WORDS=['Thirteen of the 16','52 more cases','Seven are against duties to rights holders']
+WORDS=['Thirteen of the 16','52 more cases','Six are against duties to rights holders']
 def same():
     import subprocess,sys,tempfile
     from PIL import Image,ImageChops

@@ -1,4 +1,4 @@
-# On 14 kinds of bills, 16 AI companies show a view in at least 139 of 224 cases, and a flat no in 22
+# On 14 kinds of bills, 16 AI companies show a view in at least 139 of 224 cases, and a flat no in 21
 
 ## The card with the post, Dec. 30, 2026
 
@@ -41,9 +41,9 @@ The earlier card of this page stays below as `CARD.png`.
 
 **Question:** Which AI laws do the big AI companies want, and which do they not want?
 
-We read statements, letters to agencies, hearing records, state registers and lobbying reports up to December 17, 2026. In 52 more cases a company lobbied or spoke without a side we could find.
+We read statements, letters to agencies, hearing records, state registers and lobbying reports up to December 17, 2026. In 52 more cases a company lobbied or spoke without stating a side.
 
-Thirteen of the 16 want public money and twelve want help with training or visas. None is flatly against either. Seven are against duties to rights holders, such as asking consent before training on their works. None is plainly for them. Chip controls and duties for the largest models divide the companies.
+Thirteen of the 16 want public money and twelve want help with training or visas. None is flatly against either. Six are against duties to rights holders, such as asking consent before training on their works. For xAI, one of them, that rests on a suit against a law on publishing what data trained a model. Google and IBM stand on both sides. None of the 16 is plainly for such duties. Chip controls and duties for the largest models divide the companies.
 
 **Three surprises**
 
@@ -51,13 +51,13 @@ Thirteen of the 16 want public money and twelve want help with training or visas
 - In 2026 Google registered against Nebraska's LB 1083, on frontier models and chatbots. That June it proposed a federally overseen body and wrote that audits "could be required".
 - No company is flatly against a federal bar on state AI laws. Six are for it; for three of them (Microsoft, Nvidia, AMD) that rests on one spoken remark. Anthropic and OpenAI want a full federal law with it. Andreessen Horowitz would leave harmful uses to the states.
 
-**A view in public, no side in the report.** In 115 of the 139 cases with a view, lobbying lines on the same subject also state no side. In June 2026 Oracle attacked the Remote Access Security Act on its website; its lobbying report names the bill and no side. The federal form does not ask for one.
+**A view in public, no side in the report.** In 115 of the 139 cases with a view, the company also has lobbying lines on the same subject that state no side. In 85 all of them state none. In June 2026 Oracle attacked the Remote Access Security Act on its website; its lobbying report names the bill and no side. The federal form does not ask for one.
 
 **Company by company**
 
 - **Anthropic** (it made the AI that did this count): for tighter chip controls and required testing; against duties to rights holders.
 - **OpenAI:** six yes, six mixed; against a Colorado bill on AI decisions.
-- **Google:** mixed on seven; against more liability for developers.
+- **Google:** mixed on eight; against more liability for developers.
 - **Meta:** called California's SB 53 "a positive step" in 2025, opposed Nebraska's LB 1083 in 2026; for a federal bar.
 - **Microsoft:** ten yes, the most; it wants government able to halt a dangerous model.
 - **Amazon:** three no; two of them are known only from Hawaii's register.
@@ -76,7 +76,7 @@ Thirteen of the 16 want public money and twelve want help with training or visas
 
 ## How it was counted
 
-Of 2,961 lines of evidence, only a company's own words, a register entry or a supporters' list naming it could give a side. Newer words count before older ones. A press report counts only for the company's words in it. The rule is the same for every company.
+Of 2,962 lines of evidence, only a company's own words, a register entry or a supporters' list naming it could give a side. Newer words count before older ones. A press report counts only for the company's words in it. The rule is the same for every company.
 
 ## Sources
 
