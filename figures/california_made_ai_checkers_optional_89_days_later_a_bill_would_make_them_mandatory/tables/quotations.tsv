@@ -1,0 +1,23 @@
+source	where	exact_words
+S1	section 8898.4(a)(3)	Require any person, partnership, or corporation that develops, deploys, or operates an AI system or model to engage an IVO or to undergo a covered AI audit as a condition of developing, deploying, or operating an AI system or model in this state.
+S2	section 8898.8(a)	A frontier developer shall enter into a written contract with an IVO that meets the requirements established by the agency pursuant to this section.
+S2	section 8898.8(b)(4)	Compensation terms that ensure the IVO’s financial independence from the frontier developer.
+S3	section 22759.1(a)	A covered business shall not use an artificial intelligence model for commercial purposes unless the artificial intelligence model has passed a qualifying safety review.
+S4	summary	This bill is sponsored by Fathom and supported by a variety of AI safety advocacy organizations.
+S5	executive summary	This bill is sponsored by Fathom, an entity with hopes of becoming an MRO.
+S5	comments	Fathom identifies itself as one of those entities.
+S6	point "Grow the market for IVOs now"	Fathom argued that California should not wait for the evaluator market to mature before imposing requirements on developers, noting that a mandate is critical to drawing the necessary capital and talent to build out the IVO sector.
+S6	first point	moving California from a voluntary framework to a mandatory one, as Fathom recommended
+S7	title	Fathom Calls for Mandatory Frontier AI Safety Evaluations as California Implements First-Ever IVO Framework
+S7	point on payment and selection	at first, the state should assign IVOs to labs from a pre-designated pool, with developers paying on a time-and-material basis
+S8	"Our Work"	And while legislation is necessary to fully catalyze this market, we are simultaneously working with evaluation providers and demand-side organizations to build the infrastructure and capacity this system requires.
+S8	foot	We do not take donations from corporations, including frontier labs and the FAANG companies
+S9	point 7	Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience. But developers should not wait for a mandate
+S9	point 6	Ideally, IVOs should be funded and selected independently of the developers they assess, for instance, through a pooled fund and a neutral process for assigning them.
+S10	on the money	Anthropic and Accenture each expect to invest at least $1 billion in building capacity in this area over the next five years.
+S10	on the work	embedded evaluators will work inside AI companies
+S11	section 10(d)	a large frontier developer shall annually retain a third party to perform an independent audit of compliance with the requirements of this Section
+S12	on SB 13	The new legislation would mandate constant human oversight of AI development by independent evaluators created by SB 813
+S12	on SB 13	mirrors recommendations from the recent AI safety report by a blue-ribbon panel established by Gov. Gavin Newsom
+S13	page 39	we recommend that the legislature require the use of licensed IVOs for all large frontier developers
+S13	page 46	mandating the use of IVOs drives the development of the market by generating sufficient demand to warrant investment and scale; but it is challenging to mandate the use of IVOs while demand significantly exceeds supply

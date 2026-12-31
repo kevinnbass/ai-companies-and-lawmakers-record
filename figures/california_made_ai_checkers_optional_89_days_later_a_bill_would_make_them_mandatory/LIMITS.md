@@ -1,0 +1,22 @@
+# What speaks against it, and what this page doesn't show
+
+- **That AI safety is becoming a business with customers who can't say no is an opinion.** The page shows two texts of law, a count, and what a sponsor and an AI company say about the market.
+- **One law.** 23 of the 24 aren't law, six of those were dead or replaced on December 28, 2026. California's SB 53 and New York's RAISE Act had an outside audit in earlier prints and became law without it.
+- **The count is of advanced and general AI.** Some bills force audits of "high-risk" AI, such as systems that decide on jobs or loans, for example New York's S 1169. They stand outside the 24, and so does the chatbot law SB 1119.
+- **Close calls.** SB 21 falls on businesses that use AI, SB 27 has a report on research verified and not a model, and New York's S 10701 was struck on the day it came in. Without all three it's 21.
+- **Two papers, one duty in Illinois.** A second act of 2026, HB 2949, amends the same law and repeats the fine for a company that has no audit done.
+- **SB 13 is a bill for 2027.** It can change or fail. "Every maker" is its "A frontier developer", without a line for revenue: whoever trains a model with more than 10^26 computing operations, by the definition in California's SB 53.
+- **"Nobody has to hire one" is about the checkers of SB 813.** The sentence speaks of "this chapter". Another California law of the same week, SB 1119, forces a child safety audit on chatbot companies.
+- **The market is short of checkers, not of customers, says California's report:** demand for them "significantly exceeds supply" (page 46). So a duty isn't the only thing that brings them work.
+- **The duty falls on AI companies, not on the public.** SB 21 is the exception among the 24: it reaches businesses with more than $25 million in revenue that use AI. It needs a two-thirds vote as an urgency law.
+- **December is filing season.** Seven of the ten bills of December 2026 are early filings in California and Missouri.
+- **"After Illinois" isn't "because of Illinois".** 15 of the 24 were first printed after July 6, 2026. That's an order of days.
+- **Massachusetts counts as one.** Its duty was first printed in the House on June 22, 2026 and again in the Senate on July 23. Counted as two it's 25 proposals, 16 of them after Illinois. On December 31, 2026 the bill lay with a conference of the two chambers ([history](https://malegislature.gov/Bills/194/H5576)). If it passes with the duty, there are two laws.
+- **Fathom's words of November 2026 are about California's report.** They came before SB 13 and don't name it. No paper on this page says that Fathom wrote SB 13 or asked for that bill, and nothing here is about the senator's reasons.
+- **"Hopes of becoming" is from April 2025** and about an early version of SB 813, in which the Attorney General would have picked the checkers and certified AI would have been shielded in court. It says nothing on Fathom's plans today.
+- **Fathom gives independence as its aim.** It wants the State to assign the checkers first, to be able to veto a choice and to take a license away.
+- **Anthropic says that developers shouldn't wait for a mandate,** and that ideally a pooled fund pays the checkers.
+- **The $1 billion each is what the two companies expect to invest** in building capacity over five years. It isn't the price of audits and isn't money under a law.
+- **Outside checks are normal elsewhere.** Companies' books are audited, too.
+- **"No such business on paper" isn't "no".** For the 36 backers and the 22 opponents the mark says what stands on a paper.
+- **Backing isn't one thing.** 10 of the 36 backed a federal bill of 2025 for voluntary guidelines, S 2615, some of them other bills, too.

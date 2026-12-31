@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### California made AI checkers optional. 89 days later, a bill by the same senator would make them mandatory.
+
+![California's two sentences, one above the other, with their days and the key words marked yellow. Below them a row of 24 dots, one for each proposal that would force such checks, with one filled, Illinois](figures/california_made_ai_checkers_optional_89_days_later_a_bill_would_make_them_mandatory/CARD.png)
+
+California's SB 813, signed September 9, 2026, says that nobody has to hire an AI checker under it; SB 13, by the same senator 89 days later, would make every maker of the most advanced AI hire one. With them at least 24 proposals in Congress and ten States that would force outside checks of advanced AI, and what the law's sponsor and Anthropic say about the market for the checkers. Against it: one of the 24 is law, most who back such bills don't sell checks, and California's own report recommended the duty.
+
+Folder: [figures/california_made_ai_checkers_optional_89_days_later_a_bill_would_make_them_mandatory/](figures/california_made_ai_checkers_optional_89_days_later_a_bill_would_make_them_mandatory/) · [LIMITS](figures/california_made_ai_checkers_optional_89_days_later_a_bill_would_make_them_mandatory/LIMITS.md)
+
 ### Four AI laws: what Washington lawfully does isn't a "catastrophic risk"
 
 ![Lines cut from the four laws, one under the other. Marked yellow in all four: "does not include" and "lawful activity of the federal government".](figures/four_ai_laws_do_not_count_lawful_federal_activity_as_a_catastrophic_risk/CARD.png)

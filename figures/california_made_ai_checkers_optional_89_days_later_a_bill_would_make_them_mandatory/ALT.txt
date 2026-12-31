@@ -1,0 +1,8 @@
+California made AI checkers optional. 89 days later, a bill: mandatory.
+September 9, 2026, a law: nobody has to. "This chapter does not do any of the following: [...] Require any person, partnership, or corporation that develops, deploys, or operates an AI system or model to engage an IVO [...]"
+December 7, 2026, a bill: every maker must. "A frontier developer shall enter into a written contract with an IVO [...]"
+Marked yellow: "does not", "Require any person", "to engage an IVO", "shall enter into a written contract with an IVO".
+At least 24 proposals would force outside checks of advanced AI. They come from Congress and ten States. One is law: Illinois.
+A row of 24 dots by the day of their first print: 4 in 2025, 10 from January to October 2026, 10 in December 2026. The seventh is filled, Illinois. The others are hollow.
+Both texts are by Senator Jerry McNerney. IVO: independent verification organization, a checker approved by the State. Maker: of frontier AI, the most advanced kind. Set in our type, the yellow and [...] are ours. Seven of December's ten are early filings for 2027.
+Sources: SB 813, section 8898.4(a); SB 13, section 8898.8(a); bills of Congress and all States as of December 28, 2026.

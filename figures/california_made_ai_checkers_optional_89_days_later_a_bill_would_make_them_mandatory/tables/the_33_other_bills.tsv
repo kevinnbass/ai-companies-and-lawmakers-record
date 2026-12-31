@@ -1,0 +1,34 @@
+side	what	place	bill	law	address
+for	rewards the check	Ohio	HB 628	no	https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb628/00_IN/html/
+for	rewards the check	Minnesota	HF 4544	no	https://www.revisor.mn.gov/bills/94/2026/0/HF/4544/versions/0/
+unclear	outsiders on a federal team, or named beside a ban	Congress	S 6004	no	https://www.kelly.senate.gov/
+unclear	outsiders on a federal team, or named beside a ban	California	SB 11	no	https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (member BILL_VERSION_TBL_252.lob)
+unclear	outsiders on a federal team, or named beside a ban	Congress	S 5953	no	https://www.govinfo.gov/content/pkg/BILLS-119s5953is/xml/BILLS-119s5953is.xml
+unclear	only sets up a list, a pilot, guidelines or a study	California	SB 813	yes	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip (member BILL_VERSION_TBL_18606.lob, bill version 20250SB81389CHP)
+unclear	only sets up a list, a pilot, guidelines or a study	California	AB 1405	yes	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip (member BILL_VERSION_TBL_18643.lob, bill version 20250AB140594CHP)
+unclear	only sets up a list, a pilot, guidelines or a study	Connecticut	SB 5	yes	https://www.cga.ct.gov/2026/FC/PDF/2026SB-00005-R000338-FC.PDF
+unclear	only sets up a list, a pilot, guidelines or a study	Connecticut	HB 5222	yes	https://www.cga.ct.gov/2026/FC/PDF/2026HB-05222-R000183-FC.PDF
+unclear	only sets up a list, a pilot, guidelines or a study	California	AB 21	no	https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (member BILL_VERSION_TBL_133.lob)
+unclear	only sets up a list, a pilot, guidelines or a study	Congress	S 2615	no	https://www.govinfo.gov/content/pkg/BILLS-119s2615is/xml/BILLS-119s2615is.xml
+unclear	only sets up a list, a pilot, guidelines or a study	Virginia	HB 797	yes	https://lis.blob.core.windows.net/files/1085940.HTML
+against	asks for tests, plans or reports without an outsider	California	SB 53	yes	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip (member BILL_VERSION_TBL_8965.lob, bill version 20250SB5390CHP)
+against	asks for tests, plans or reports without an outsider	New York	S 6953	yes	http://legislation.nysenate.gov/pdf/bills/2025/S6953B
+against	asks for tests, plans or reports without an outsider	New York	S 8828	yes	http://assembly.state.ny.us/leg/?sh=printbill&bn=S8828&term=2025&Text=Y
+against	asks for tests, plans or reports without an outsider	Illinois	HB 4799	no	ftp://www.ilga.gov/legislation/104/HB/10400HB4799.htm
+against	asks for tests, plans or reports without an outsider	Illinois	SB 3444	no	ftp://www.ilga.gov/legislation/104/SB/10400SB3444.htm
+against	asks for tests, plans or reports without an outsider	Massachusetts	S 2630	no	https://malegislature.gov/Bills/194/S2630.pdf
+against	asks for tests, plans or reports without an outsider	Minnesota	HF 4532	no	https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/versions/0/
+against	asks for tests, plans or reports without an outsider	Nebraska	LB 1083	no	https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB1083.pdf
+against	asks for tests, plans or reports without an outsider	New Jersey	A 5275	no	https://pub.njleg.state.nj.us/Bills/2026/A5500/5275_I1.HTM
+against	asks for tests, plans or reports without an outsider	Tennessee	HB 1898	no	https://capitol.tn.gov/Bills/114/Bill/HB1898.pdf
+against	asks for tests, plans or reports without an outsider	Utah	HB 286	no	https://le.utah.gov/Session/2026/bills/introduced/HB0286S01.xml
+against	asks for tests, plans or reports without an outsider	Congress	HR 8094	no	https://www.govinfo.gov/content/pkg/BILLS-119hr8094ih/xml/BILLS-119hr8094ih.xml
+against	asks for tests, plans or reports without an outsider	Congress	S 5471	no	https://www.govinfo.gov/content/pkg/BILLS-119s5471is/xml/BILLS-119s5471is.xml
+against	asks for tests, plans or reports without an outsider	Congress	HR 9477	no	https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/xml/BILLS-119hr9477ih.xml
+against	a public office tests or licenses	Congress	S 2938	no	https://www.govinfo.gov/content/pkg/BILLS-119s2938is/xml/BILLS-119s2938is.xml
+against	a public office tests or licenses	Congress	HR 11497	no	https://www.govinfo.gov/content/pkg/BILLS-119hr11497ih/xml/BILLS-119hr11497ih.xml
+against	a public office tests or licenses	Congress	HR 10981	no	https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/xml/BILLS-119hr10981ih.xml
+against	a public office tests or licenses	Congress	HR 10538	no	https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/xml/BILLS-119hr10538ih.xml
+against	a public office tests or licenses	Congress	S 5576	no	https://www.govinfo.gov/content/pkg/BILLS-119s5576is/xml/BILLS-119s5576is.xml
+against	a public office tests or licenses	Congress	HR 11157	no	https://www.govinfo.gov/content/pkg/BILLS-119hr11157ih/xml/BILLS-119hr11157ih.xml
+against	a public office tests or licenses	Congress	S 5061	no	https://www.govinfo.gov/content/pkg/BILLS-119s5061is/xml/BILLS-119s5061is.xml
