@@ -4,6 +4,38 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Under a draft law, a company could still sell its AI but not give it away
+
+![Title: Flagged AI could still be sold, but not given away. Below it the whole section 703 of the draft, with two passages marked: may not release the model weights, and until the Director has accepted a remediation plan.](figures/a_company_could_still_sell_its_ai_but_not_give_it_away_under_a_draft_law/CARD.png)
+
+Section 703 of the draft SAFE AI Act: after a findings letter the weights may not be released. Against it: a file can't be called back, and other orders in the draft could stop the sale, too.
+
+Folder: [figures/a_company_could_still_sell_its_ai_but_not_give_it_away_under_a_draft_law/](figures/a_company_could_still_sell_its_ai_but_not_give_it_away_under_a_draft_law/) · [LIMITS](figures/a_company_could_still_sell_its_ai_but_not_give_it_away_under_a_draft_law/LIMITS.md)
+
+### Rand Paul stopped a rule for every advanced AI on the day it was introduced
+
+![Title: It took one senator to stop a rule for every advanced AI. Below it two passages from the print of the Congressional Record of September 16, 2026, with the key words marked: without studying, without debate, without a single committee hearing; and: I object.](figures/rand_paul_stopped_a_rule_for_every_advanced_ai_on_the_day_it_was_introduced/CARD.png)
+
+The exchange between Senators John Kennedy and Rand Paul on September 16, 2026, on a kill switch for advanced AI. Against it: the companies would have held the switch, and the bill could still go through a committee.
+
+Folder: [figures/rand_paul_stopped_a_rule_for_every_advanced_ai_on_the_day_it_was_introduced/](figures/rand_paul_stopped_a_rule_for_every_advanced_ai_on_the_day_it_was_introduced/) · [LIMITS](figures/rand_paul_stopped_a_rule_for_every_advanced_ai_on_the_day_it_was_introduced/LIMITS.md)
+
+### Anthropic lobbied on 11 bills. It backed one that binds AI companies.
+
+![Three bars: 11 bills on Anthropic's California lobbying reports, 4 with its support printed by the state legislature, 1 of those with duties for the companies that make AI. Below, Anthropic's words on that one.](figures/anthropic_lobbied_on_11_california_bills_and_backed_four/CARD.png)
+
+The 11 California bills on Anthropic's lobbying reports, the four with its support, and what each asks of AI companies. Against it: the fourth has real duties and fines, and no printed position isn't opposition.
+
+Folder: [figures/anthropic_lobbied_on_11_california_bills_and_backed_four/](figures/anthropic_lobbied_on_11_california_bills_and_backed_four/) · [LIMITS](figures/anthropic_lobbied_on_11_california_bills_and_backed_four/LIMITS.md)
+
+### Anthropic's Clark told Congress of a confession. It was an estimate.
+
+![A card with two passages. Above, Jack Clark's sentence to a House committee of September 10, 2025, with "Earlier this year," "admitted" and "4x compute disadvantage" marked yellow. Below, the interview that the sentence links to, of July 17, 2024, with "a training efficiency gap. We estimate" and "four times more computing power needed" marked.](figures/anthropics_clark_told_congress_of_a_confession_it_was_an_estimate/CARD.png)
+
+What Anthropic's co-founder told a House committee about DeepSeek's founder, beside the interview that the answer links to. Against it: later in the interview the founder did complain about the chip controls.
+
+Folder: [figures/anthropics_clark_told_congress_of_a_confession_it_was_an_estimate/](figures/anthropics_clark_told_congress_of_a_confession_it_was_an_estimate/) · [LIMITS](figures/anthropics_clark_told_congress_of_a_confession_it_was_an_estimate/LIMITS.md)
+
 ### Seven AI bills touch open-source AI. Their announcements don't say so.
 
 ![A bar for each of eight AI bills: how many words the authors' offices published about it, and how often those words mention open-source AI. Seven bills: 0. One bill: 2. Below, a sentence of the AI Safety Commission Act on open distribution of model weights.](figures/seven_ai_bills_reach_open_source_ai_and_their_announcements_do_not_say_so/CARD.png)
