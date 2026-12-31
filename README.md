@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Under a draft law, the most powerful AI could have to wait longer if you can download it than if you rent it
+
+![Two bars on one scale. To sell you access: 30 days plus 15, 45 days. To let you download it: 30 days plus 15 plus 15 more, 60 days. Below them the draft's rule on the last 15 days, with two passages marked.](figures/ai_you_download_could_have_to_wait_longer_than_ai_you_rent_under_a_draft_law/CARD.png)
+
+Section 301 of the draft SAFE AI Act: how long the maker of a very powerful AI would have to wait before selling access, and before letting people download it. Against it: the first 30 days are the same for both, each extra 15 days needs a written reason, and a download can't be called back.
+
+Folder: [figures/ai_you_download_could_have_to_wait_longer_than_ai_you_rent_under_a_draft_law/](figures/ai_you_download_could_have_to_wait_longer_than_ai_you_rent_under_a_draft_law/) · [LIMITS](figures/ai_you_download_could_have_to_wait_longer_than_ai_you_rent_under_a_draft_law/LIMITS.md)
+
 ### Under a draft law, a company could still sell its AI but not give it away
 
 ![Title: Flagged AI could still be sold, but not given away. Below it the whole section 703 of the draft, with two passages marked: may not release the model weights, and until the Director has accepted a remediation plan.](figures/a_company_could_still_sell_its_ai_but_not_give_it_away_under_a_draft_law/CARD.png)

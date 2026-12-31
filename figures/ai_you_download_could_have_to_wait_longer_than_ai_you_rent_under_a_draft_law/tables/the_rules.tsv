@@ -1,0 +1,7 @@
+rule	page	words
+First period	46	Until a rule under paragraph (1) first takes effect, the applicable notice period is 30 days.
+First extension	46	The Director may extend a notice period once, by not more than 15 days, for cause stated in writing to the covered developer.
+Second extension	46	Where the deployment would release the model weights of a frontier model such that the covered developer could not thereafter prevent their further use, the Director may extend the notice period a second time, by not more than 15 days, for cause stated in writing.
+No early start	46	A covered developer may not deploy the model, or begin the activity, before the applicable notice period, including any extension under subsection (g), expires.
+Another first period	46	The applicable notice period is the period prescribed by the Director by rule, which shall be not less than 15 days and which may differ among covered risk domains, classes of frontier models or covered systems, and types of deployment or activity.
+No approval	47	Nothing in this section conditions a deployment, or the commencement of an activity, on the approval of CAISI. An extension under subsection (g) does not condition a deployment or activity on such approval.
