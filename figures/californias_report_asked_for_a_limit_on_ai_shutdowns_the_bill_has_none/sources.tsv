@@ -1,0 +1,6 @@
+paper	address	file	day	sha256
+AI Safety in 2026 and Beyond, California Government Operations Agency	https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf	CAREPORT.pdf	2026-11-16	b6c2197fefb0357b6ad254b8c9604e334b81447580a98c4dba9866d18581ec88
+The same report, its text (pdftotext -layout)	https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf	CAREPORT.pdf.txt	2026-11-16	3e3c534bf05e329773c52733be6c70252ad5397e5035f675c70ed2ab1019aaed
+SB 13 as introduced (from the legislature's bulk file)	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB13	CASB13.lob	2026-12-07	7934450be1e049db3941cf6c4b8916106d29ff17070d0f3608e231d92fdd35d6
+AB 1 as introduced (from the legislature's bulk file)	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1	CAAB1.lob	2026-12-07	dbb4feab2cfc58675137b137124ba06b7b638ad17e12a307173ab2e8cd4eb066
+History of both bills (from the legislature's bulk file)	https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip	CAH2027.tsv	2026-12-08	56cc5ecaed81cbcb57590f8f1a1b68d5c86613c29356ba84e083370e9bbeb20f

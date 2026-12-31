@@ -1,0 +1,13 @@
+place	page_printed	page_pdf	what	words
+option	45	47	the full ban, first	At one end of this category is complete restriction of a model from being publicly distributed, including model weights and API access.
+option	45	47	the option	A less extreme step would involve restricting the open sharing of model weights and allowing public access only to hosted models.
+option	45	47	its price	These restrictions would impose substantial burdens on the open-weight model ecosystem and should require significant evidence of risk.
+option	45	47	for which AI	One broad category of such interventions involves restricting access to, or requiring pre-release model licensing for, certain classes of dual-use foundation models or systems.
+option	45	47	when	the government should maintain the ability to undertake interventions, which should be considered once the risk thresholds described above are crossed such that the marginal risks substantially outweigh the marginal benefit.
+answer	36	38	now	the government should not restrict the wide availability of model weights for dual-use foundation models at this time.
+answer	40	42	why	there is not sufficient evidence on the marginal risks of dual-use foundation models with widely available model weights to conclude that restrictions on model weights are currently appropriate, nor that restrictions will never be appropriate in the future.
+answer	40	42	later	This recommendation preserves the option to restrict the wide availability of certain future classes of model weights if the U.S. government assesses that the risks of their wide availability sufficiently outweigh the benefits (option 1).
+answer	3	5	summary	current evidence is not sufficient to definitively determine either that restrictions on such open-weight models are warranted, or that restrictions will never be appropriate in the future.
+answer	47	49	support	the government should also support openness in ways that enhance its benefits.
+meaning	8	10	closed models	Users or software systems can interact with these models by submitting inputs and receiving outputs, but cannot directly access the weights themselves.
+meaning	8	10	open models	They cannot rescind access to the weights or perform moderation on model usage.

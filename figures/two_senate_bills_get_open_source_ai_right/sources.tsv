@@ -1,0 +1,9 @@
+document	address	file	day	sha256
+Table, the two sentences	tables/the_two_sentences.tsv	the_two_sentences.tsv	2026-12-30	8051f370eed4f53de10fd2a462bc77b3a78bcb55d58c6bb714d322f1619d476e
+Table, what each bill would do	tables/what_each_bill_would_do.tsv	what_each_bill_would_do.tsv	2026-12-30	62d5b974b97e26db3767c2f6cd21d8a30ecdd6a1498fefa1aa9079bd91d11626
+S. 5953, Frontier Model Visibility Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119s5953is/xml/BILLS-119s5953is.xml	S5953.xml	2026-12-14	2277beea6ca1a58608abf5d9264aa719edb857375ead45fa195507191c32034d
+S. 5896, Open-Source AI Leadership Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119s5896is/xml/BILLS-119s5896is.xml	S5896.xml	2026-12-10	372a6cd8208956ef3d33d0de3bd991cd24d28ff3b057f420a6cf5a46e77cfe86
+H.R. 10152, Open-Source AI Leadership Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/xml/BILLS-119hr10152ih.xml	HR10152.xml	2026-08-27	815fe7f45aeaf3ff9ab6defca9b1ffdec43df0cd39bfdbb06100e630ea9c818c
+S. 5953, status file, saved December 30, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5953.xml	BSS5953.xml	2026-12-22	4c945ad70f0156b85941fdbff1ac47fd9f8a97f021d44886dcb23755be00e342
+S. 5896, status file, saved December 30, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml	BSS5896.xml	2026-12-23	2775d4112dffd7a181af2ae2eb45b35766384ffe9ec1f84ee8907316cff0b8d0
+H.R. 10152, status file, saved December 30, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10152.xml	BSHR10152.xml	2026-12-01	b6d53ec37f005b6910a629b5ac44e898568f779c9a22697ef4358333365f2365

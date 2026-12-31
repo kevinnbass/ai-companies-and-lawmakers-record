@@ -1,0 +1,5 @@
+paper	address	file	day	sha256
+Table	tables/the_rates.tsv	the_rates.tsv	2026-12-30	3bdcfcf8e4acdc8477edbc38267aa5573e1530fe48c7fa43579f82435792f23d
+Table	tables/the_words.tsv	the_words.tsv	2026-12-30	3ffe758aba2a982fa4bc7af7b4f9342ba746449e017400f8a80268298ac60077
+H.R. 10044 as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/xml/BILLS-119hr10044ih.xml	HR10044.xml	2026-08-06	de64caeec44368c4ba31c462b5e515054b8f5957569870a8e59719a300426570
+Status of H.R. 10044	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10044.xml	BSHR10044.xml	2026-12-18	f42b4b2be448b5faf4a2c3ac4309a26af9e115326713d2f93e04610bbba18c31

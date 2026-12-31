@@ -1,0 +1,4 @@
+paper	address	file	day	sha256
+NTIA, Dual-Use Foundation Models with Widely Available Model Weights	https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf	NTIA.pdf	2024-07	f9234104727c0cee86cea71dad5aa705e47869dfa3a18db1f9ad0087bcffd04b
+The same, text by pdftotext -layout	https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf	NTIA.pdf.txt	2024-07	7649715e13cd33bc5d18e1822e439948df7ceba038e1bc720f463d7842ea9284
+Executive Order 14148, Federal Register 90, 8237	https://www.govinfo.gov/content/pkg/FR-2025-01-28/html/2025-01901.htm	EO14148_FR_2025-01901.htm	2025-01-20	ab3e74a704e5b49fa8eac7a1a268060c96c177deeb55e4b0148ae5828bc5236c

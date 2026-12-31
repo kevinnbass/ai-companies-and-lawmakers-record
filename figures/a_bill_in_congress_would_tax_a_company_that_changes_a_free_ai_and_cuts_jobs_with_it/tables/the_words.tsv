@@ -1,0 +1,26 @@
+where	subject	words
+(b)(6)	who pays	The term covered person means a person that— (A) develops a foundation model, sells access to a foundation model, or modifies an existing open-weight foundation model, and (B) generates revenue from a covered transaction or uses the foundation model to reduce the workforce of such person.
+(b)(2)(A)(i)	what is taxed: sales	the provision of use or access to a foundation model to an unrelated party in the course of the trade or business of the taxpayer
+(b)(2)(A)(ii)	what is taxed: cut jobs	the use of a foundation model by the taxpayer or a sale, license, or exchange of such use or access to a foundation model to a related party if such use enables or results in a reduction in the workforce of the taxpayer or of such related party.
+(b)(2)(B)	what is out: research	Such term does not include any use, sale or license of use, or access to a foundation model for the purpose of research and development by any of the following entities:
+(b)(1)	the greater of two amounts	The term applicable amount means the greater of—
+(b)(1)(A)(i)	first amount	the fair market value of the tokens processed by the taxpayer in covered transactions during the taxable year, multiplied by
+(b)(1)(B)(i)(I)	second amount	the value of all consideration received by the taxpayer in exchange for artificial intelligence services in covered transactions, plus
+(b)(1)(B)(i)(II)	second amount	the fair market value of all covered transactions with a related party, multiplied by
+(b)(3)(A)	rate on tokens up to 5 percent	in the case of a taxable year with respect to which the applicable unemployment rate does not exceed 5 percent, 2 percent,
+(b)(3)(B)	rate on tokens over 5 to 7 percent	in the case of a taxable year with respect to which the applicable unemployment rate exceeds 5 percent and does not exceed 7 percent, the sum of— (i) 2 percent, plus (ii) the percentage by which such rate exceeds 5 percent, or
+(b)(3)(C)	rate on tokens over 7 percent	in the case of a taxable year with respect to which the applicable unemployment rate exceeds 7 percent, the sum of— (i) 2 percent, plus (ii) twice the percentage by which such rate exceeds 5 percent.
+(b)(4)(A)	rate on sales up to 5 percent	in the case of a taxable year with respect to which the applicable unemployment rate does not exceed 5 percent, 3 percent,
+(b)(4)(B)	rate on sales over 5 to 7 percent	in the case of a taxable year with respect to which the applicable unemployment rate exceeds 5 percent and does not exceed 7 percent, the sum of— (i) 3 percent, plus (ii) the percentage by which such rate exceeds 5 percent, or
+(b)(4)(C)	rate on sales over 7 percent	in the case of a taxable year with respect to which the applicable unemployment rate exceeds 7 percent, the sum of— (i) 3 percent, plus (ii) twice the percentage by which such rate exceeds 5 percent.
+(b)(5)	which unemployment rate	the U-4 defined measure as published in the monthly Employment Situation release by the Bureau of Labor Statistics for the calendar year for which such measure was highest during the 3 calendar years preceding the year in which such covered transaction occurs
+(b)(7)(C)	how big	using a quantity of computing power equal to or greater than 10^25 integer or floating-point operations, or
+(b)(7)(C)	how big	using such quantity of integer or floating-point operations as the Secretary determines necessary to achieve comparable model capability for the calendar year
+(b)(8)	open-weight	A foundation model the trained model parameters of which are made publicly available for others to download and use, allowing developers and researchers to run, fine-tune, or adapt the model.
+(b)(10)	token	The term token means a discrete unit of data, such as text, code, image, audio, or video data, that an artificial intelligence model processes, used for the purpose of measuring the volume of model input or output.
+(c)	a war or a pandemic	an unemployment rate in excess of 5 percent occurred by reason of a war, pandemic, or any other massive economic shock unrelated to the use of artificial intelligence
+(e)	the worth of a token	including determining, in consultation Secretary of Commerce, the fair market value of a token
+(c)	a slip	Upon a determination by the Secretary may,
+(d)	a slip	if such sons are treated as a single employer
+section 101(c)	from when	which occur after the date which is 1 year after the date of the enactment of this Act.
+section 202	where the money goes	shall be used to carry out titles III and IV.

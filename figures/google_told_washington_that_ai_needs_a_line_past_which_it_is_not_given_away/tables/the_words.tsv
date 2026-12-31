@@ -1,0 +1,17 @@
+id	who	page	words
+line	Google	17	Labs and relevant domain experts should consult with governments to establish thresholds on the potential risks of open models, in order to inform release decisions—including thresholds beyond which the model weights should not be openly shared.
+early	Google	17	The Commerce Department should be cautious about imposing restrictions on the release of models before the government, civil society, and industry develop more precise definitions on which to base those decisions.
+compute	Google	17	Overly restricting the release of the models based on limited factors, such as compute power rather than capabilities, could limit the innovations and benefits we have seen countless times from making technology available openly.
+role	Google	17	The US government has a crucial role in defining acceptable thresholds in specific domains, particularly in high-consequence domains like those related to CBRN threats.
+benefits	Google	3	Although there are signs of misuse in some current open models, we believe that, on balance, the benefits of many open models still significantly outweigh the risks.
+presumption	Google	10	By extension, we believe there is a class of future models whose capability profile should lead to a strong presumption against making their weights openly available.
+rent_first	Google	3	Potential procedural guidelines could suggest that developers who are considering the release of weights for their most capable models would first need to deploy those models via more controlled modalities—such as APIs—for an extended period of time without major safety incidents.
+not_alone	Google	3	These should be developed in coordination with governments and civil society—not by labs alone.
+both	Google	1	We are one of only a handful of companies to have released both state-of-the-art closed artificial intelligence (AI) models (such as Gemini) and models with open weights (including our lightweight Gemma family), and we are pleased to share our learnings and perspective.
+openai_test	OpenAI	4	In the case of highly-capable foundation models which require significant resources to create (on the order of hundreds of millions of dollars or more), we believe that AI developers should assess their model’s potential to pose catastrophic risks, and, if the model’s risk level is found to be high, put appropriate mitigations in place before deploying or releasing it.
+openai_both	OpenAI	4	Such assessments make sense regardless of whether the model’s weights are intended to be released widely or through an API.
+openai_mix	OpenAI	2	we believe the best American AI ecosystem will include both.
+anthropic_test	Anthropic	2	our comment recommends that powerful general purpose AI models—those that are open source and proprietary—undergo standardized safety testing.
+anthropic_before	Anthropic	4	It is critical to drive transparency and trust in AI technology while ensuring appropriate safety thresholds are met before release.
+anthropic_today	Anthropic	2	Our core belief is that while the vast majority of today’s AI models are safe to release openly, that may not always be true in the future.
+anthropic_cost	Anthropic	2	constraining the open dissemination of AI research and AI systems could have a chilling effect on competition in AI markets and personal liberties, which should be viewed as an extreme cost.

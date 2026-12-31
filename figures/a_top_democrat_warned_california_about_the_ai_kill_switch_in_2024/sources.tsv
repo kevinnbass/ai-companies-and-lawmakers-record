@@ -1,0 +1,16 @@
+paper	address	file	day	sha256
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-30	2af4d25c4c62ac681edbdce85cd8616f7e44a246dbb8cf215e6821f45d6cdb53
+Table, the shutdown in seven versions	tables/the_shutdown_in_seven_versions.tsv	the_shutdown_in_seven_versions.tsv	2026-12-30	a7921b74343c30011e39e715cc6b84c98c0d19667fcf70c889ffab0a94fd6698
+Zoe Lofgren, letter to Scott Wiener	https://lofgren.house.gov/sites/evo-subsites/lofgren.house.gov/files/evo-media-document/8.7.24%20to%20Senator%20Wiener.pdf	LOF.pdf	2024-08-07	ffdacaf68f2a3e0036148832408390475ec6fbfe276025a026e95da0daa59555
+The same letter, text of the PDF	https://lofgren.house.gov/sites/evo-subsites/lofgren.house.gov/files/evo-media-document/8.7.24%20to%20Senator%20Wiener.pdf	LOF.pdf.txt	2024-08-07	0de2a203efac4e549f957a63d1b9742c55f6c1b339c3b024c6a4733d7b18a599
+California SB 1047, as introduced	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104799INT	INT.xml	2024-02-07	89eb7515339cc9095683a268dc480e0cf8376e8ef7412ca3fd76fc168981d3f0
+California SB 1047, June 5, 2024	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104793AMD	JUN5.xml	2024-06-05	71cdbdd0dcf4e60752b0acb736af42463564c9db9373a219a1c11eea1a56c386
+California SB 1047, July 3, 2024	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104791AMD	JUL.xml	2024-07-03	015833569109899a03ac7dbbcf3153fdb8a0427d277439a0d46d240ae9c4bb2e
+California SB 1047, August 19, 2024	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104790AMD	AUG.xml	2024-08-19	fcef1fa101c524c73dfef06636f37e990a39fc38cb0af52bedda32a845573bb3
+California SB 1047, August 22, 2024	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104789AMD	AUG22.xml	2024-08-22	9bcc5b0dab4c1df9b5a53cbc649d783c32c5edc490f65fa5cf0d7e5765c548a6
+California SB 1047, as sent to the governor	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104788ENR	ENR.xml	2024-09-03	c6cfb763be5b92b3868ee7e821980e63d3e8e019ef225e674ed03b4d97f7985e
+California Legislature, history of SB 1047	https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202320240SB1047	CAVETO.html	2024-09-29	c0f6fff11b82467b2f63e5cb9891fdcc1d0868c9c45c55fb6b49d5cdfc58eaef
+California SB 13, as introduced	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB13	CASB13.lob	2026-12-07	7934450be1e049db3941cf6c4b8916106d29ff17070d0f3608e231d92fdd35d6
+California SB 53, the law of 2025	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53	CA53.lob	2025-09-29	20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c
+Zoe Lofgren, Our District	https://lofgren.house.gov/about/our-district	lof_dist.html	2026-12-30	42ace00a182c71c6402b3fb3d7097c74950a3d353e49d3dffd1e941648a1310b
+Jerry McNerney, biography	https://sd05.senate.ca.gov/biography	mcn_bio.html	2026-12-30	b77edf50920a08291ef8a32165c37de6f265fc632cbe7218bc7b3730c3f7c5d5
