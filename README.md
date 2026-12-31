@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Anthropic wants a law that makes its rivals do what Anthropic does
+
+![Title: Anthropic let checkers in and wants a law making others do it. A cut of Dario Amodei's essay with the words "calls on governments to require other frontier companies to match" marked yellow. Below, a line of days from September 12 to December 15, 2026.](figures/anthropic_wants_a_law_that_makes_its_rivals_do_what_it_does/CARD.png)
+
+On September 12, 2026 Anthropic's CEO promised to let outside checkers work inside the company, and the same sentence "calls on governments to require other frontier companies to match". The steps from its safety plan of 2023 to its appeal to lawmakers of December 15, 2026, and 30 duties it backed or asked for, marked by two readers apart. Against it: Anthropic says all of it openly and such a law would bind Anthropic, too; OpenAI had let two outside testers in before; by both counts Anthropic had done fewer than half of the 30 duties before.
+
+Folder: [figures/anthropic_wants_a_law_that_makes_its_rivals_do_what_it_does/](figures/anthropic_wants_a_law_that_makes_its_rivals_do_what_it_does/) · [LIMITS](figures/anthropic_wants_a_law_that_makes_its_rivals_do_what_it_does/LIMITS.md)
+
 ### California made AI checkers optional. 89 days later, a bill by the same senator would make them mandatory.
 
 ![California's two sentences, one above the other, with their days and the key words marked yellow. Below them a row of 24 dots, one for each proposal that would force such checks, with one filled, Illinois](figures/california_made_ai_checkers_optional_89_days_later_a_bill_would_make_them_mandatory/CARD.png)

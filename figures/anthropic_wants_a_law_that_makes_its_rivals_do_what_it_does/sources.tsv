@@ -1,0 +1,24 @@
+document	address	file	day	sha256
+Dario Amodei, We Must Pace the Frontier	https://darioamodei.com/post/we-must-pace-the-frontier	essay_sep12.html	2026-09-12	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+Dario Amodei, We Must Pace the Frontier, Part 2	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay_nov30.html	2026-11-30	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+METR, report on Anthropic	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	metr_dec22.html	2026-12-22	4400c75f95ab010e6a4e2d294c9cd2c224b419b2f9649ebad645c1fda97bf5fa
+METR, on OpenAI	https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/	metr_oct22_openai.html	2026-10-22	c1afe1c6684fad24f692b8a750c570b5082c03448b427e595260497b0108b2e9
+METR, report of May 2026, its tester inside Anthropic in March	https://metr.org/blog/2026-05-19-frontier-risk-report/	metr_may19.html	2026-05-19	5f581c560d951c57d977dff863ffdd4193d9a77959e473a30bce3a56c8bdd658
+METR, About	https://metr.org/about	metr_about.html	2026-12-31	c156185762bccae2cff01ce5c2d2825d53e78d5ad32003bd6114aed9c3c7a712
+Anthropic, seven principles	https://www.anthropic.com/news/policy-principles-embedded-evaluators	anthropic_dec15.html	2026-12-15	4071ad4aba82d7fdda12b124e48e1eb017c3e408ae5cfa8b5274e98bbaa80ea8
+Anthropic, update on evaluators	https://www.anthropic.com/news/an-update-on-independent-evaluators	anthropic_oct15.html	2026-10-15	4ab7dd627ed35752e087f4204121ace9ae0bd12ee9cda68c766f0fa4c361796b
+Anthropic, safety plan	https://www.anthropic.com/news/anthropics-responsible-scaling-policy	rsp_2023.html	2023-09-19	a567b5131165c4c66db4d599675785362d371dca79eeb7e13218082797a0810a
+Dario Amodei at the British summit	https://www.anthropic.com/news/uk-ai-safety-summit	a_ukamsummit.html	2023-11-01	dff00e98757a3b2b3a53e88195b15a68b6f94aad8d24ef2f5e1d152fdfe17c38
+Anthropic, letter on SB 1047	https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf	saved_sb1047_letter_20240723.pdf	2024-07-23	51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae
+Anthropic, letter on SB 1047, its text	https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf	saved_sb1047_letter_20240723.txt	2024-07-23	5742dc0044c291f4b366db9677e886afe82b926aa381e8e2a09c88490b8809c6
+Anthropic, SB 53	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	a_sb53.html	2025-09-08	41245a29b1ebab8200b6e8491d5ae3021bd2c6a8fe5bf30525a7de2499b6e1a9
+Anthropic, its plan under SB 53	https://www.anthropic.com/news/compliance-framework-SB53	a_sb53compl.html	2025-12-19	7b06e450239d85492c1c2129cc75a8246ea49d0ca333f57fa46c876d29a3d5cc
+Anthropic, Advanced AI Framework	https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf	a_aaif.pdf	2026-06	188237ed8efe9c08f5411d941965b0ec14a722c67a1f1d964395da218ca2c751
+Anthropic, 2026 Public Benefit Report	https://www.anthropic.com/public-benefit-report	a_pbreport2026.pdf	2026	1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c
+Google, A Pragmatic Approach to AI Governance in America	https://publicpolicy.google/resources/a-pragmatic-approach-to-ai-governance-in-america.pdf	g_june26.pdf	2026-06-25	5f762f1d8b569134e92f45d62520c09f276847272873391495c2ab407bc84c31
+New York, S. 8828	https://legislation.nysenate.gov/pdf/bills/2025/S8828	ny_s8828.txt	2026-01-08	a348f24642eb432717fa48d51614f9de2c6384220ff8c5187f0bf49e88c98772
+Fortune, the AI safety groups	https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/	fortune_dec19.html	2026-12-19	6216206085fb7bd465b7d386689158a30614b2bb9e82586c50e0962150751190
+New York State Assembly, actions on S. 8828: signed March 27, 2026, chapter 96	https://nyassembly.gov/leg/?bn=S08828&term=2025&Summary=Y&Actions=Y	ny_s8828_history.html	2026-03-27	6d46c12472927b42577135f0dbca57da3c090990298ac9f15f7303d6347cb7d7
+Governor of New York, on signing the RAISE Act: 72 hours	https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models	ny_governor_20251219.html	2025-12-19	2daab6527cb79664a501808a494e7f6413d9389bf28118d55bdf615016dbd8d8
+Fortune, two AI bills in Illinois	https://fortune.com/2026/04/17/illinois-openai-anthropic-ai-catastrophe-liability-bills/	il_fortune.html	2026-04-17	d2bdb6ea665a2f27b2bf5b36166db53bbf831a14db48b003ef4b93959296a576
+Anthropic, Frontier model security	https://www.anthropic.com/news/frontier-model-security	frontier-model-security.html	2023-07-25	c55ce33e235398a9aaad78ba7267ee17e656a775d03374866782d1c0626f65a1
