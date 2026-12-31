@@ -1,0 +1,8 @@
+paper	address	file	day	sha256
+Lobbying register, our copy: every form that prints a job for one of the seven	https://lda.gov/filings/public/filing/search/	old_jobs_in_the_register.tsv	2026-12-31	d8ebedd857f908adad679d7ea4c992d29381696331d633f0416f0370255b9aff
+Lobbying register, our copy: the reports of the 44 for the companies	https://lda.gov/filings/public/filing/search/	reports_in_the_register.tsv	2026-12-31	23a83cb2caadfab9da1a40887d65ee921a586bd7506eb24111feef875b3d3ab2
+Lobbying register, our copy: the reports of Akin Gump for OpenAI, with subjects	https://lda.gov/filings/public/filing/search/	openai_reports_in_the_register.txt	2026-12-31	63d57fad847017c2388df7fc7a3edc21dc114c3dc000ec39557ca615a7a9c85d
+Akin Gump, reports for OpenAI and Microsoft, July to September 2026	https://lda.gov/api/v1/filings/?filing_year=2026&filing_period=third_quarter	two_reports_of_akin_2026_q3.jsonl	2026-10-20	687ccd081567da3874ca160dd4d78f443fee65ad130b462ff6cbba7232f34a78
+Bipartisan Senate AI Working Group, roadmap	https://www.schumer.senate.gov/imo/media/doc/Roadmap_Electronic1.32pm.pdf	roadmap_20240515.pdf	2024-05-15	7eb979e7568c758d19c4f75dc4ea7f11363203faf1d676ca992a96fc874d8fb9
+Senate, list of majority and minority leaders	https://www.senate.gov/about/parties-leadership/majority-minority-leaders.htm	senate_leaders.html	2026-12-31	a5f68509fd76f62c1653853b5ede6beb7ad845aaa144afe6e11bdf54de323399
+Leaders of both chambers since January 3, 2019, drawn from the congress-legislators files	https://github.com/unitedstates/congress-legislators	leaders_since_2019.tsv	2026-12-31	2857f3837d5aad6c0bbd635c56f19833faf4e3e4ddc0a55e83d2577e1a20656c

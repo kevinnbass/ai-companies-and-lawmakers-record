@@ -4,6 +4,22 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### All seven party leaders since 2019 have an ex-aide who lobbied for Big Tech.
+
+![Former aides of seven leaders of Congress, one box a person, with the companies and years. Schumer 11, McConnell 11, Pelosi 9, McCarthy 7, Thune 3, Jeffries 2, Johnson 1. Below, three old jobs as OpenAI's lobbying reports print them.](figures/all_seven_party_leaders_since_2019_have_an_ex_aide_who_lobbied_for_big_tech/CARD.png)
+
+All seven people who have led a party in the House or the Senate since 2019 have a former aide who was later named on lobbying reports for Google, Amazon, Microsoft, Meta, OpenAI or TikTok and its owner: at least 44 aides, 22 from each party, Schumer and McConnell 11 each. One law firm named for OpenAI former aides of the last three Senate majority leaders. What speaks against a big reading: it's legal, other industries do it, too, and a listing shows no contact with a leader and no effect.
+
+Folder: [figures/all_seven_party_leaders_since_2019_have_an_ex_aide_who_lobbied_for_big_tech/](figures/all_seven_party_leaders_since_2019_have_an_ex_aide_who_lobbied_for_big_tech/) · [LIMITS](figures/all_seven_party_leaders_since_2019_have_an_ex_aide_who_lobbied_for_big_tech/LIMITS.md)
+
+### At least eight members of the new Congress report a spouse on a tech payroll
+
+![Eight rows cut from House disclosure forms, each with the name of the member, the company and the words "Spouse Salary": YouTube, Uber, Pinterest, LinkedIn, Quality Technology Services, FarSight Technologies, micro1 and Shop My Shelf.](figures/members_of_the_new_congress_with_a_spouse_on_a_tech_payroll/CARD.png)
+
+At least eight members of the new Congress, six Democrats and two Republicans, list a spouse's salary from a tech company on their newest disclosure form: YouTube, Uber, Pinterest, LinkedIn, a data center company, micro1, ShopMy and a member's own software firms. With every row cut from the forms, 23 rows left out with the reason, and how much of the House and the Senate was read. It's legal, and the members reported it themselves; nothing here shows a favor.
+
+Folder: [figures/members_of_the_new_congress_with_a_spouse_on_a_tech_payroll/](figures/members_of_the_new_congress_with_a_spouse_on_a_tech_payroll/) · [LIMITS](figures/members_of_the_new_congress_with_a_spouse_on_a_tech_payroll/LIMITS.md)
+
 ### The AI checkers' trade group told California: "Mandates create the market."
 
 ![Title: The AI checkers' own letter: "Mandates create the market." Below, cuts of the letter with those words, "Voluntary approaches haven't produced enough demand" and "certainty of demand" marked yellow, and a line of three days.](figures/the_ai_checkers_trade_group_told_california_mandates_create_the_market/CARD.png)
