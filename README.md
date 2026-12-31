@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### The AI checkers' trade group told California: "Mandates create the market."
+
+![Title: The AI checkers' own letter: "Mandates create the market." Below, cuts of the letter with those words, "Voluntary approaches haven't produced enough demand" and "certainty of demand" marked yellow, and a line of three days.](figures/the_ai_checkers_trade_group_told_california_mandates_create_the_market/CARD.png)
+
+On November 11, 2026 PACT AI, the trade group of the outside AI checkers, wrote to California's governor that "voluntary approaches haven't produced enough demand" and that a mandatory requirement gives the checkers "certainty of demand". With the paragraph, three days from the law to a draft in Congress, and a table of 20 sellers of AI checks. Against it: steam boilers got inspection by law, too; buyers sit in the group; it asks for rules on its own members; only 2 of the 20 sellers show the whole pattern.
+
+Folder: [figures/the_ai_checkers_trade_group_told_california_mandates_create_the_market/](figures/the_ai_checkers_trade_group_told_california_mandates_create_the_market/) · [LIMITS](figures/the_ai_checkers_trade_group_told_california_mandates_create_the_market/LIMITS.md)
+
 ### Schumer asked about conflicts around OpenAI. He left out his daughter's job.
 
 ![The letter of December 20, 2026 to the Justice Department with the words "a conflict of interest" marked, the typed name Charles E. Schumer, and below it the public profile of Jessica Schumer, Head of Northeast Policy and Partnerships at OpenAI. 0 of 40 statements mention the job.](figures/schumer_asked_about_conflicts_around_openai_and_left_out_his_daughters_job/CARD.png)

@@ -1,0 +1,23 @@
+id	paper	address	file	sha256
+S1	PACT AI, letter to the governor of California with its recommendations, November 11, 2026	https://pactai.org/resources-news/pact-ai-recommendations-california-executive-order-n-9-26	pact_ca2.html	d6e4b0c72675e270efc2ed2cc5aa9cffe09693f7f4bdeb75aecfb6cc986406aa
+S2	Center for AI Safety, Form 990 for 2023, list of officers	https://projects.propublica.org/nonprofits/organizations/881751310	cais990_202511609349300741.xml	a072e1dac6fde87491332a692a1663148b40cd9bdf7462e2438a00aea4231781
+S3	Center for AI Safety, Form 990 for 2024, list of officers	https://projects.propublica.org/nonprofits/organizations/881751310	cais990_202503219349323615.xml	ade9e023932ea03e5382186c1ef395ce8af76387d4a43466172c7593e374e02a
+S4	"Center for AI Safety, ""Statement on AI Extinction Risk"", May 2023"	https://safe.ai/work/statement-on-ai-extinction-risk	cais_statement.html	dbcf4c062de5c081dc8158ca3d7c0e04e2a2e01f4e83af98269c035335400b41
+S5	California, SB 813, Chapter 179 of 2026, Government Code section 8898.4(a)(3)	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813	ca-20252026-SB813.txt	6db058967ebacc28a465f3584f63540ad357a5488c32b76ce94aac5560d7cf1f
+S6	PACT AI on the updated FRONTIER Act, December 16, 2026	https://pactai.org/resources-news/pact-ai-trahan-updated-frontier-act	pact_frontier.html	0637a43281bc5f8a87b30a932767920f87bfbc7d9b368df0f3d98faab04e13f0
+S7	Fathom, press release on SB 813, August 31, 2026	https://www.prnewswire.com/news-releases/california-legislature-overwhelmingly-passes-fathom-sponsored-bill-to-spur-independent-verification-of-ai-safety-302864945.html	fathom_prn.html	00aa57846bf35d88b3d21c0a7f83927787d056bca8b40f0a8a6d54ccd5d74d24
+S8	Fathom, its team page	https://fathom.org/about	fathom_about.html	ddab24c24dca329ac9efcecfb0ea048442c8e0c810ccbc99aad708fad69d30d3
+S9	"Los Alamos National Laboratory, ""Toward More Effective Regulation"", 2000, pages 2 and 3"	https://www.osti.gov/biblio/769089	hsb_osti.txt	8c0b148a546a7d96b3a48764ed02ab4e03af9a9e9ae01e5b4d6aba4a628ab4d2
+S10	PACT AI, press release on the letter, November 13, 2026	https://pactai.org/resources-news/pact-ai-submits-recommendations-california-independent-verification-marketplace	pact_ca.html	c0d2bbc9081a979c1b6ca03035a456d18f8e5a3969565b825677fb7dd6ae92ad
+S11	"PACT AI, ""Who Evaluates the Evaluators?"", July 21, 2026"	https://pactai.org/resources-news/who-evaluates-the-evaluators-ai-assurance-needs-infrastructure.-here%E2%80%99s-how-to-build-it	pact_who.html	c776069c44fbe65b0e3363da17ed431ae99d1d3f98c02329c27d051f13aa04dd
+S12	PACT AI, launch, August 26, 2026	https://pactai.org/resources-news/introducing-pact-ai	pact_intro.html	4cc3ba67893100257782094823f9217cde214c05a1a759ff93dde075f678e820
+S13	PACT AI, membership page, as it stood on December 31, 2026	https://pactai.org/membership	pact_membership.html	c12b635b98802e2006188461ad68b4a05b0e83f7505f1b219c1d69785fecaaf4
+S14	"California Government Operations Agency, ""AI Safety in 2026 and Beyond"", November 16, 2026"	https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf	govops.txt	3e3c534bf05e329773c52733be6c70252ad5397e5035f675c70ed2ab1019aaed
+S15	California Legislature, history of SB 813	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813	CAH2025.tsv	983f9704582bb30ad715ec8eb5239e279cbee800bbfc7bc673afbffa8b3e4012
+S16	AIUC, essay of July 15, 2025	https://underwriting-superintelligence.com/	aiuc_uw.html	16fe0aa0903190280e98cad9afc487d7f2c55f3c24cec2f26fbdb768413fd4bf
+S17	"Apollo Research, ""Apollo Research is becoming a PBC"""	https://www.apolloresearch.ai/blog/apollo-research-is-becoming-a-pbc	apollo_pbc.html	3e13c21f29b946b93f55c7d8d45d018cbc1656d868a9c4cebffe293d8649763a
+S18	Gray Swan AI on SB 1047, July 2024	https://www.grayswan.ai/news/sb1047	grayswan_1047.html	bf9900724e73f0dcdf0900f87b3444b8c63a658461a9c69c59da4f6ad6df4013
+S19	LNE, France, on its certificate for AI	https://www.lne.fr/en/service/certification/certification-processes-ai	lne_ai2.html	3dfe0f4d0141e35a04f35341b57342e16ba194f872f0169825d5b8cddf9cc248
+S20	AIUC-1, its site with the companies that have the certificate	https://www.aiuc-1.com/	aiuc1.html	2b564749f8082c396b856081d37e9cd64759fc3c98812138a9463da8a888a5a7
+S21	Congressional Record, 2016, Senate page 7520, on Hartford Steam Boiler	https://www.govinfo.gov/content/pkg/CRECB-2016-pt6/html/CRECB-2016-pt6-Pg7520-2.htm	hsb_crec.html	ae23ac9b1cd9b87954cf0ea78b1d40c27c8d0deb5c045b6b2a3eec9b8ccd7dd8
+S22	Rep. Lori Trahan, release on the FRONTIER Act 2.0, December 16, 2026	https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886	trahan2.html	ba15e5a235a8f84dcd939124befccfca5644768662b9084adae947d682126d3c

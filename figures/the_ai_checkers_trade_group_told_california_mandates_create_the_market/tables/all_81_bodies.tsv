@@ -1,0 +1,82 @@
+body	lists	sells_a_check	why
+AIUC	A,B,C	yes	seller
+Apollo Research	A,B	yes	seller
+Gray Swan AI	A,B,C	yes	seller
+Goodfire	B,C	yes	seller
+Irregular (Pattern Labs)	A	yes	seller
+Haize Labs	A,B,C	yes	seller
+Attestable	C	yes	seller
+Lucid Computing	B,C	yes	seller
+EquiStamp	A	yes	seller
+Faculty	A	yes	seller
+LNE	A	yes	seller
+Signature Science	A	yes	seller
+Accenture	A	yes	seller
+Schellman	E	yes	seller
+Mastermind	E	yes	seller
+Sensiba	E	yes	seller
+A-LIGN	E	yes	seller
+Grant Thornton	E	yes	seller
+BDO	E	yes	seller
+Coalfire	E	yes	seller
+Kradle	B,C	unclear	its page doesn't settle it, or gave no answer
+Isochronic	B	unclear	its page doesn't settle it, or gave no answer
+Fabric Security	B	unclear	its page doesn't settle it, or gave no answer
+Lightspeed	B	unclear	its page doesn't settle it, or gave no answer
+Musubi Labs	B	unclear	its page doesn't settle it, or gave no answer
+Modaic	B	unclear	its page doesn't settle it, or gave no answer
+Scale AI / SEAL	A	unclear	its page doesn't settle it, or gave no answer
+LMArena	A	unclear	its page doesn't settle it, or gave no answer
+Deloitte	A	unclear	its page doesn't settle it, or gave no answer
+Capgemini	A	unclear	its page doesn't settle it, or gave no answer
+Wavestone	A	unclear	its page doesn't settle it, or gave no answer
+Andon Labs	C	unclear	its page doesn't settle it, or gave no answer
+MLCommons	A	unclear	its page doesn't settle it, or gave no answer
+Nemesys Insights	A	unclear	its page doesn't settle it, or gave no answer
+SecureBio	A	unclear	its page doesn't settle it, or gave no answer
+Confident Security	C	unclear	its page doesn't settle it, or gave no answer
+Epoch AI	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Princeton Holistic Agent Leaderboard	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+RAND (Canary)	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Stanford NLP	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+US CAISI	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Center for AI Safety	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Collective Intelligence Project	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+FAR.AI	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Hugging Face Open Alignment	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+METR	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Transluce	A,C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+EU AI Office	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+GovAI	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Palisade Research	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+UK AI Security Institute	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+ARC	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+AVERI	A,C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+OpenMined	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Redwood Research	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+SaferAI	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+CeSIA	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Meridian Labs	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+WIK-Consult	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Technopolis	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+TNO	A	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+All Purpose	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Axiom Math	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Asymmetric Security	B,C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Alien	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Recurrent Research	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Humanis	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Workshop Labs	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+FutureSearch	B	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Softmax	B,C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Hadrian	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Theorem	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+depthfirst	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Red Queen Bio	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+SMET	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Abundant Security	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Thinking Machines	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Robocurve	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Golden Gate Institute	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Constellation	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
+Archia	C	no	nonprofit, government office, research, or a business in something else; sorted by its kind
