@@ -8,11 +8,11 @@
 
 After Jan. 6, 2021, eight tech companies on our list of AI companies said their political action committees (PACs) would not give to members of Congress who had voted against certifying the election. All eight PACs have since paid some of those members, reports filed to Nov. 23, 2026, show.
 
-The 147 are 139 House members and eight senators, all Republicans. In 2019–20 they got 18.0% of what the eight PACs gave to candidates. In 2021–22 it was 3.9%. Since 2023 it has been 19.5%: $1.35 million of $6.95 million, to 90 of the 147.
+The 147 are 139 House members and eight senators, all Republicans. In 2019–20 they got 17.9% of what the eight PACs gave to candidates. In 2021–22 it was 4.0%. Since 2023 it has been 19.5%: $1.35 million of $6.92 million, to 91 of the 147.
 
-**Three set an end date and kept to it.** None of them paid any of the 147 in 2021–22. Microsoft stopped "for the duration of the 2022 election cycle." Google promised no gifts "this cycle." Texas Instruments set at least that two-year cycle, The Dallas Morning News reported.
+**Three named a period and kept to it.** None of them paid any of the 147 in 2021–22. Microsoft stopped "for the duration of the 2022 election cycle." Google promised no gifts "this cycle." Texas Instruments set at least that two-year cycle, The Dallas Morning News reported.
 
-**Five gave no end date that we found.**
+**Five named no end date in the statements below.**
 
 | PAC | What the company said in 2021 | First gift after the vote |
 |---|---|---|
@@ -22,9 +22,9 @@ The 147 are 139 House members and eight senators, all Republicans. In 2019–20 
 | Meta | gifts resume, "but not to any members of Congress who voted against certifying" | June 28, 2023 |
 | Cisco | no gifts "to any of the 147" | Dec. 18, 2023 |
 
-Intel and Oracle paid other candidates before those dates, but none of the 147. Their 2021–22 shares are high because they paid many of the 147 afterwards. Intel paid the most before that cycle ended: $99,500 to 30 of them. Intel and Amazon later told reporters that they had resumed. We found no such notice from Meta or Cisco.
+Intel and Oracle paid other candidates before those dates, but none of the 147. Their 2021–22 shares are high because they paid many of the 147 afterwards. Intel paid the most before that cycle ended: $94,500 to 29 of them. Intel and Amazon later told reporters that they had resumed. No such notice from Meta or Cisco is on record here.
 
-**Other PACs show the same dip.** At six other tech PACs where we found no announced stop, the share went from 11.1% to 2.4% and then to 17.7%. Three of them paid none of the 147 in 2021–22. SpaceX, also with no announced stop found, went the other way: 22.1%, 26.9%, 30.8%. So the promises alone do not explain the drop.
+**Three other PACs show a dip, too.** At five other tech PACs with no announced stop on record here, taken together, the share went from 11.5% to 2.5% and then to 18.0%. One by one it fell at three: HPE (13.2% to 4.7%), Samsung (15.0% to 0%) and Qualcomm (3.5% to 0%), where it hangs on one gift of $5,000 in 2020. At Broadcom it rose, and SAP paid none of the 147 until 2023. SpaceX, also with no announced stop on record here, went the other way: 20.9%, 27.0%, 30.7%. All six together, SpaceX included: 14.8%, 12.1%, 25.3%. So the comparison does not settle how much of the drop came from the promises.
 
 Dell suspended gifts to members whose "statements and activities" did not fit its principles, without naming the vote. In that cycle it paid one of the 147, Jim Banks: $5,000.
 
@@ -32,7 +32,7 @@ Dell suspended gifts to members whose "statements and activities" did not fit it
 
 ## How it was counted
 
-We matched the votes on the two objections with each PAC's payments to candidates' campaign committees, less voided gifts. The comparison group is every other PAC on our list that gave candidates $25,000 or more in both 2019–20 and 2021–22, with SpaceX shown apart. Left out are Dell, whose statement did not name the vote, and three that stopped gifts to all candidates for Congress: Salesforce, and Micron and Applied Materials, which told CNN so in 2021. We checked 23 payments in the original reports; all matched.
+We matched the votes on the two objections with each PAC's payments to candidates' campaign committees, less voided and refunded gifts. The comparison group is every other PAC on our list that gave candidates $25,000 or more in both 2019–20 and 2021–22, with SpaceX shown apart. Left out are Dell, whose statement did not name the vote, and three that stopped gifts to all candidates for Congress: Salesforce, and Micron and Applied Materials, which told CNN so in 2021. Also left out is Infineon, which gave candidates $24,000 in 2021–22. We checked 23 payments in the original reports; all matched. We also looked up all 1,940 payments of HPE, Samsung, Qualcomm, SAP, Broadcom and Infineon in those PACs' 238 reports; all matched. Eleven gifts to campaigns, $36,000 in all, were missing because the FEC file or the report has an old or a wrong committee number. They are in the table now, with a note. As filed, none went to one of the 147. SpaceX's $2,000 to "Alan Bergman for Congress" may have been meant for Jack Bergman, who is one of them; SpaceX's first share would then be 21.3%.
 
 ## Sources
 

@@ -15,9 +15,21 @@ https://www.governing.com/now/tech-firms-resume-financial-support-for-election-d
 https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2019-2020, the PACs counted (our copy)	4c2dd2d56e3fc3af50ad2b2c330a353967c43fd21ddf6afa7c86b84d6fcbbf4f
 https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2021-2022, the PACs counted (our copy)	84781ded35af97ca4af3be13a4459353bc43988d763a9e0828656c89786386f0
 https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2023-2024, the PACs counted (our copy)	22c7c7b230fccf53bac691c6aaa8d9d29e258b48806662029c6c4b5bfeaa22f0
-https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC candidate numbers of members our copy	6724374d2f75ac84c982f2880977b657cfef20252dea3652e92c03c7f45fd347
-https://docquery.fec.gov/	2025-2026	PAC reports 2025-26, from the our copy; report address in each row of table.csv	6dd39455f21cb7cefeb373a67f68854e07d20c2d0fbd80e2325d407501e6a3c5
+https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC candidate numbers of members (our copy)	6724374d2f75ac84c982f2880977b657cfef20252dea3652e92c03c7f45fd347
+https://docquery.fec.gov/	2019-2026	PAC reports: the address stands in each row of tables/pac_payments.csv; the hash is that of the table	ca959dae1d036b6bd0c9c9456a155cf88ba318bd5a84d28d2f20cce9df88ab0a
 https://www.cnn.com/interactive/2021/01/business/corporate-pac-suspensions/	2021-02-05	CNN survey of Fortune 500 companies on PAC gifts after Jan. 6, 2021: page and method	49f402eef53a896d71a18de31f39822cb37ad1e187373c1dce5935fb27f1a7c9
 https://www.cnn.com/interactive/2021/01/business/corporate-pac-suspensions/js/corp-donations-objectors.js?v=050221418	2021-02-05	the answers: Micron, all candidates for Congress, indefinitely; Applied Materials, all federal candidates, six months or less; Hewlett Packard Enterprise, undecided; Texas Instruments, Google, Microsoft, objectors, through the 2022 election	dfe2491693c66ea7b07552eacc2e42ab73306c95077ed778bf0fa93787543a52
 https://docquery.fec.gov/dcdev/posted/1589447.fec	2022	Intel PAC report: C00350520, Issa for Congress, is Darrell Issa, H0CA48024	
 https://docquery.fec.gov/dcdev/posted/1645498.fec	2022	the same, gift of Sept. 21, 2022	
+https://docquery.fec.gov/dcdev/posted/1363279.fec	2019-11	Texas Instruments PAC report: $1,000 to Paul Tonko, not in the FEC file	55fda45fd6d7494c0a2aa809ce81ac1739d09efb40a56c5baf1b1214eab5a0a2
+https://docquery.fec.gov/dcdev/posted/1869296.fec	2025-01	Oracle PAC report: two gifts in kind to Rosa DeLauro, not in the FEC file	de4a008f062a1d219a3bd35fdb751b2bb934aeb1a542981fc43a2113dab83e30
+https://docquery.fec.gov/dcdev/posted/1752113.fec	2022	Infineon PAC report: gifts that stand twice in the FEC file, here once	2f74e5e77cfb6f37e3eedee0f1ad9953ab336f6ea0636a429fb7c4d4c5097bf5
+https://docquery.fec.gov/dcdev/posted/1752212.fec	2022	Infineon PAC report: the same	4a29e50e224ebc58c316362d308220dbc47e5a69dc90b8a40a2ca236b77fbbdd
+https://docquery.fec.gov/dcdev/posted/1344005.fec	2019	Intel PAC report: Buck for Colorado, candidate H4CO04090	06513754244d7ac328eea1c3e069cb66fc886abf80645f7758a6888b8eb7c717
+https://docquery.fec.gov/dcdev/posted/1374607.fec	2019	Intel PAC report: the same	c1c99e1d3364fe8536a8438e31cdbb7a1ce2e89ff2f727c8b2e52a5a465aafef
+https://docquery.fec.gov/dcdev/posted/1455665.fec	2020	Intel PAC report: the same	f108ff2513c29358556fcce50197a8353c56296b58d27dd2099d789d0f8d0b1c
+https://docquery.fec.gov/dcdev/posted/1530803.fec	2021	Intel PAC report: the same; $15,000 to the House Republicans' committee	adff6f5c4b69a1c5dd9bd87d00106a5e5f69e66c882eb2967c0cb3dc5c074233
+https://docquery.fec.gov/dcdev/posted/1423808.fec	2020	Oracle PAC report: Marco Rubio for US Senate	7277def12a6f367f2bca2adfd3174b89160c3b0a8ef278284dd381102cfb21e4
+https://docquery.fec.gov/dcdev/posted/1327923.fec	2019-04	Samsung PAC report: Tim Scott for Senate, C00540302	952e6ee3e2adda06f96347f46a7042ae2f32a72934e8625d137b23e91de15ed0
+https://docquery.fec.gov/dcdev/posted/1444699.fec	2020	SpaceX PAC report: Jackie Speier; Alan Bergman	4a967f9b96c66e1c492ab3c2e1d213899576ca996b1cd6679e5ef17067bc3eb5
+https://docquery.fec.gov/dcdev/posted/1530116.fec	2021	SpaceX PAC report: Crenshaw for Congress Campaign	84c9bb22ba4251f6973bccf6d74293fa88a9c4abb8b04362002cb405b187439d
