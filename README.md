@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Anthropic locked up its hacking AI. 148 days later, China's was downloadable.
+
+![Two rows of ten squares: Claude Mythos 5 got all the way through a British test network in 2 of 10 tries, Kimi K3.1 Pro in 3 of 10. Below them a line of 148 days from June 9 to November 4, 2026. Below that the testers' sentence, marked yellow: "the capabilities at the frontier in June 2026 are now openly available".](figures/anthropic_locked_up_its_hacking_ai_148_days_later_chinas_was_downloadable/CARD.png)
+
+In June 2026 Anthropic gave its strongest hacking AI, Claude Mythos 5, to a small group of partners. 148 days later anybody could download a Chinese model that did about as well on three test networks of the British government's AI institute. Against it: the same test says that the Chinese model refused none of the hacking tasks, better American models exist, the download is 1.56 terabytes, and one Chinese company holds its own newest model back.
+
+Folder: [figures/anthropic_locked_up_its_hacking_ai_148_days_later_chinas_was_downloadable/](figures/anthropic_locked_up_its_hacking_ai_148_days_later_chinas_was_downloadable/) · [LIMITS](figures/anthropic_locked_up_its_hacking_ai_148_days_later_chinas_was_downloadable/LIMITS.md)
+
 ### AI you can download could have to wait 15 days longer. The sponsors' guide doesn't say so.
 
 ![Two lines from the same notice to the government. Use it online: 30 days, at most 45. Download it: 30, 45, at most 60 days. Below them the draft's own print on the second extension, its condition marked yellow.](figures/ai_you_can_download_could_have_to_wait_15_days_longer/CARD.png)

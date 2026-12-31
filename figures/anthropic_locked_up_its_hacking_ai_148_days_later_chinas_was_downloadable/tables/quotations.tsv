@@ -1,0 +1,24 @@
+file	words
+aisi_kimi.html	Our results indicate that the capabilities at the frontier in June 2026 are now openly available.
+aisi_kimi.html	Kimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10 attempts
+aisi_kimi.html	Kimi K3.1 Pro solved the range 1/10 times, while Claude Mythos 5 reached step 21/23 on its best attempts
+aisi_kimi.html	Claude Mythos 5 was evaluated with system-level safeguards disabled to measure maximal capabilities.
+aisi_kimi.html	Kimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it.
+aisi_kimi.html	we cannot rule out modest differences between the two models
+aisi_kimi.html	We also cannot confirm whether Kimi K3.1 Pro performs comparably to Claude Mythos 5 on other kinds of cyber tasks, such as exploit development.
+aisi_kimi.html	once a model is released, its safeguards can be removed and it cannot be recalled
+aisi_kimi.html	Neither model could complete Zero Energy, our harder range.
+aisi_kimi.html	we used the model as released, accessed via API
+aisi_astra.html	GPT-6 Astra and GPT-6.2 Astra solved it in every completed run
+anthropic_fable5_mythos5.html	Claude Mythos 5 is restricted to Glasswing partners (with cyber safeguards lifted)
+anthropic_fable5_mythos5.html	our classifiers prevent Fable from making any progress on these tasks
+anthropic_redeploy.html	Claude Mythos 5 can be used to find and exploit software vulnerabilities more effectively than any other model
+anthropic_cvp.html	operators of critical infrastructure of any size, such as regional hospitals or municipal utilities
+anthropic_cvp.html	We expect many organizations conducting defensive cybersecurity work to qualify for this tier. We aim to respond to applications within a few days.
+anthropic_expanding.html	roughly 50 initial partners had access to Claude Mythos Preview
+anthropic_expanding.html	extending the partnership to approximately 150 new organizations
+kimi_blog.html	remains behind that of frontier proprietary models
+runtimewire.html	released the model weights for Kimi K3.1 Pro on November 4th, 2026, completing a promise the Beijing company made
+anthropic_fable5_mythos5.html	a small group of cyberdefenders and infrastructure providers
+kimi_blog.html	identified and removed cyber-related data
+minimax_aiaffairs.html	its weights remain withheld from public release
