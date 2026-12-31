@@ -48,7 +48,7 @@ def check(args):
     b = rows(ROOT/'tables/the_bills.tsv')
     need(len(b) == 8 and len({r['bill'] for r in b}) == 8, 'eight different bills')
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need(page.startswith('# Eight AI bills get harder to obey once people download the AI\n') and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
+    need(page.startswith('# Eight AI bills are harder on AI that you download\n') and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
     for r in b:
         need(len(r['words'].split()) <= 25, 'more than 25 words: '+r['bill'])
         need(all(r[k] in page for k in ('bill', 'words', 'who_rents_out', 'who_lets_you_download', 'the_other_reading', 'who_is_covered')), 'not on the page: '+r['bill'])

@@ -4,7 +4,15 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
-### Eight AI bills get harder to obey once people download the AI
+### Seven AI bills touch open-source AI. Their announcements don't say so.
+
+![A bar for each of eight AI bills: how many words the authors' offices published about it, and how often those words mention open-source AI. Seven bills: 0. One bill: 2. Below, a sentence of the AI Safety Commission Act on open distribution of model weights.](figures/seven_ai_bills_reach_open_source_ai_and_their_announcements_do_not_say_so/CARD.png)
+
+Every announcement and summary that we hold from the authors of eight AI bills, 22 documents, and what each says on open-source AI, with what speaks against our reading.
+
+Folder: [figures/seven_ai_bills_reach_open_source_ai_and_their_announcements_do_not_say_so/](figures/seven_ai_bills_reach_open_source_ai_and_their_announcements_do_not_say_so/) · [LIMITS](figures/seven_ai_bills_reach_open_source_ai_and_their_announcements_do_not_say_so/LIMITS.md)
+
+### Eight AI bills are harder on AI that you download
 
 ![A list of the eight bills. Each row has the number of the bill, its sponsor with the party, and a few words of one rule, the key words marked yellow.](figures/eight_ai_bills_have_a_rule_that_is_harder_to_keep_for_ai_you_can_download/CARD.png)
 

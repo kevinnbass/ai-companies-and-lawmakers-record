@@ -1,4 +1,4 @@
-# Eight AI bills get harder to obey once people download the AI
+# Eight AI bills are harder on AI that you download
 
 ![A list of the eight bills. Each row has the number of the bill, its sponsor with the party, and a few words of one rule, the key words marked yellow.](CARD.png)
 
@@ -6,7 +6,7 @@
 
 Open-source AI, also called an open model, is AI whose file, the model weights, anybody can download and run. Other AI stays on the company's servers, and people rent it.
 
-Eight different AI bills of this Congress have at least one rule that is harder to keep once people have downloaded the AI than when they only rent it. None of the eight is a ban on open-source AI. None is law, and all of them end with this Congress on January 3, 2027.
+Eight different AI bills of this Congress have at least one rule that is harder on AI that people download than on AI that they rent. None of the eight is a ban on open-source AI. None is law, and all of them end with this Congress on January 3, 2027.
 
 ## The eight bills, one rule each
 

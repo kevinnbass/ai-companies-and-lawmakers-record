@@ -6,7 +6,7 @@
 
 **All AI bills.** The readers went through a selection of bills on AI models. Congress has many more bills on AI. So eight is a number of bills found, not a share.
 
-**A bill that is harder as a whole.** "Eight AI bills get harder to obey" means that each has at least one rule of this kind. Many other rules in these bills are the same for both.
+**A bill that is harder as a whole.** "Eight AI bills are harder on AI that you download" means that each has at least one rule of this kind. Many other rules in these bills are the same for both.
 
 **How much harder.** The card only lists the rules. No document used here puts a price or a number on it.
 

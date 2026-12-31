@@ -76,8 +76,8 @@ def draw():
                 text(at, y, s, n, 500, ink, True)
             at += f.getlength(s)
 
-    text(L, 270, 'Eight AI bills get harder to obey', 172, 640, ink, True)
-    text(L, 450, 'once people download the AI.', 172, 640, ink, True)
+    text(L, 270, 'Eight AI bills are harder', 172, 640, ink, True)
+    text(L, 450, 'on AI that you download.', 172, 640, ink, True)
     text(L, 572, 'On your computer, you can change the AI, and its maker can’t watch, fix or stop it without you.', 64, 450, sec)
 
     n, lead, y = 92, 108, 650
