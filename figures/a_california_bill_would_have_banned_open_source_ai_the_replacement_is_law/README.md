@@ -1,8 +1,10 @@
-# A California bill would have banned open-source AI. The replacement is law.
+# California can sue you for $5,000 a day if the AI you built doesn't mark its pictures
 
-![Three parts. Above, a passage of the Assembly's analysis of April 2024: the bill was "effectively banning the release of open-source GenAI systems in California." In the middle, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. Below, a passage of the Senate's analysis of April 2026: the duty should "also fall on those who download and modify open-source systems."](CARD.png)
+![Three parts. Above, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. In the middle, a passage of the Senate's analysis of April 2026: the duty should "also fall on those who download and modify open-source systems." Below, a passage of the Assembly's analysis of April 2024 on a harder bill that never became law: it was "effectively banning the release of open-source GenAI systems in California."](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
+
+If you build an AI that makes pictures and share it online, California law says it has to put a hidden mark in them, as far as that is technically feasible. A violation costs $5,000, and each day counts as a new one. Until September 30, 2026 that was only for AI with more than 1 million users a month.
 
 Open-source AI is AI that anybody can download, change and run on their own computer.
 

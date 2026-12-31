@@ -4,11 +4,11 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
-### A California bill would have banned open-source AI. The replacement is law.
+### California can sue you for $5,000 a day if the AI you built doesn't mark its pictures
 
-![Three parts. Above, a passage of the Assembly's analysis of April 2024: the bill was "effectively banning the release of open-source GenAI systems in California." In the middle, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. Below, a passage of the Senate's analysis of April 2026: the duty should "also fall on those who download and modify open-source systems."](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/CARD.png)
+![Three parts. Above, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. In the middle, a passage of the Senate's analysis: the duty should "also fall on those who download and modify open-source systems." Below, a passage of the Assembly's analysis of a harder bill of 2024: "effectively banning the release of open-source GenAI systems in California."](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/CARD.png)
 
-In 2024 a California bill said that nobody may give out an AI whose hidden mark others can take out. The Assembly's staff wrote that this was "effectively banning the release of open-source GenAI systems in California." The sentence was struck, a rule for download sites came in, and the bill died. A rule like it is law and starts on January 1, 2027. Since September 30, 2026 the law reaches AI with any number of users. Against it: the mark is owed only as far as that is technically feasible.
+If you build an AI that makes pictures and share it online, California law says it has to hide a mark in them, as far as that is technically feasible. Until September 30, 2026 that was only for AI with more than 1 million users a month. The Senate's staff wrote that the duty should "also fall on those who download and modify open-source systems". In 2024 a harder bill on the same mark would have banned open-source AI, by the Assembly staff's own words. It never became law.
 
 Folder: [figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/) · [LIMITS](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/LIMITS.md)
 

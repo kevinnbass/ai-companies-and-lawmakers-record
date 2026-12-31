@@ -25,7 +25,7 @@ def check():
         rows = list(csv.DictReader(f, delimiter='\t'))
     need([r['day'] for r in rows] == sorted(r['day'] for r in rows) and len(rows) == 8, 'the days')
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need(page.startswith('# A California bill would have banned open-source AI. The replacement is law.\n') and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
+    need(page.startswith("# California can sue you for $5,000 a day if the AI you built doesn't mark its pictures\n") and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
     said = plain(page)
     for r in rows:
         w = plain(r['words'])

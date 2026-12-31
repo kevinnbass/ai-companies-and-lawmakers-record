@@ -62,22 +62,16 @@ def draw():
         boxes.append((L, y, R, y+c.height))
         return y+c.height
 
-    text(L, 170, 'A California bill would have banned open-source AI.', 168, 650, ink, True, limit=R-L)
-    text(L, 340, 'The replacement is law.', 168, 650, rust, True)
-    text(L, 440, 'Open-source AI is AI that anybody can download, change and run at home.', 54, 500, sec, limit=R-L)
-    line(482)
-
-    text(L, 578, 'First, the legislature’s own staff called it a ban', 78, 740)
-    text(L, 642, 'Assembly Privacy Committee, analysis of bill AB 3211 for April 16, 2024', 48, 520, sec)
-    e = page(676, 'assembly_2024.png', ((300, 62, 1634, 113),))
-    text(L, e+76, 'Two days later the sentence was out of the bill, and a rule for download sites was in.', 54, 640, limit=R-L)
-    y = e+122
+    text(L, 170, 'California can sue you for $5,000 a day', 168, 650, ink, True, limit=R-L)
+    text(L, 340, 'if the AI you built doesn’t mark its pictures.', 168, 650, rust, True, limit=R-L)
+    text(L, 440, 'If you build an AI that makes pictures and share it online, it has to hide a mark in them that names the AI and you.', 54, 500, sec, limit=R-L)
+    y = 482
     line(y)
 
     # the chart
-    text(L, y+94, 'Then the law came for the small ones', 78, 740)
-    text(L, y+158, 'Users a month an AI needs before its maker has to mark what it makes, by the law as signed', 48, 520, sec)
-    top, bottom = y+270, y+980
+    text(L, y+94, 'The law was for giants. Now it’s for anybody who builds an AI.', 78, 740, limit=R-L)
+    text(L, y+158, 'Users a month an AI needs before its maker has to put the mark in, by the law as signed', 48, 520, sec)
+    top, bottom = y+230, y+940
     x0, x1 = L+20, 2560
     a, z = date(2024, 9, 19), date(2027, 1, 31)
     X = lambda d: x0+(d-a).days/(z-a).days*(x1-x0)
@@ -85,35 +79,36 @@ def draw():
     g.rectangle((x0, top, s, bottom), fill='#eadfd6')
     g.line([(x0, top), (s, top), (s, bottom), (x1, bottom)], fill=rust, width=16, joint='curve')
     g.line((x0, bottom+10, x1, bottom+10), fill=ink, width=3)
-    text(x0+44, top+150, '1,000,000', 150, 740, rust)
-    text(x0+48, top+226, 'users a month', 54, 560, sec)
-    text(x0+48, top+380, 'Only the biggest makers', 58, 640)
+    text(x0+44, top+190, '1,000,000', 190, 740, rust)
+    text(x0+48, top+276, 'users a month', 60, 560, sec)
+    text(x0+48, top+560, 'Only the biggest AI makers', 62, 640)
     text(R, bottom-20, '0', 300, 740, rust, align='r')
-    d = X(date(2025, 10, 13))
-    for xx, yy in ((d, top+300), (t, top+60)):
-        g.line((xx, yy, xx, bottom+10), fill=ink, width=5)
-    text(d+22, top+500, 'Oct. 13, 2025', 46, 700)
-    text(d+22, top+556, 'The rule for download', 46, 560, sec)
-    text(d+22, top+608, 'sites becomes law', 46, 560, sec)
+    g.line((t, top+60, t, bottom+10), fill=ink, width=5)
     text(t+20, top+90, 'Jan. 1, 2027', 46, 700)
-    text(t+20, top+146, 'Download sites may', 46, 560, sec)
-    text(t+20, top+198, 'not “knowingly”', 46, 560, sec)
-    text(t+20, top+250, 'offer an AI', 46, 560, sec)
-    text(t+20, top+302, 'without the mark', 46, 560, sec)
+    text(t+20, top+146, 'Websites may not', 46, 560, sec)
+    text(t+20, top+198, '“knowingly” offer', 46, 560, sec)
+    text(t+20, top+250, 'an AI that doesn’t', 46, 560, sec)
+    text(t+20, top+302, 'put the mark in', 46, 560, sec)
     for dd, lab, al in ((a, 'Sept. 2024', 'l'), (date(2025, 9, 30), 'Sept. 2025', 'm'), (date(2026, 9, 30), 'Sept. 30, 2026', 'm')):
         text(X(dd), bottom+66, lab, 44, 560, sec, align=al)
     y = bottom+110
     line(y)
 
-    text(L, y+94, 'And the staff wrote down whom that should reach', 78, 740)
+    text(L, y+94, 'Why? The Senate’s own staff named open source', 78, 740)
     text(L, y+158, 'Senate Privacy Committee, analysis of bill SB 1000 for April 13, 2026', 48, 520, sec)
     e = page(y+192, 'senate_2026.png', ((666, 58, 1690, 116), (0, 117, 1690, 175), (0, 176, 905, 234)))
-    text(L, e+84, 'A closed company puts the mark in on its own computers. An open model runs on yours.', 60, 640, limit=R-L)
-    y = e+124
+    text(L, e+80, 'A closed AI runs on the company’s computers. Open-source AI runs on yours, and you can change it.', 60, 640, limit=R-L)
+    y = e+122
     line(y)
-    text(L, y+60, 'It covers pictures, video and sound, not text, “to the extent it is technically feasible”. $5,000 a violation, for makers every day. In force since Aug. 2, 2026.', 48, 560, sec, limit=R-L)
-    text(L, y+116, 'What “feasible” means for a model that anybody can change, the law doesn’t say.', 48, 560, sec, limit=R-L)
-    text(L, y+172, 'Sources   California Legislature: AB 3211 (2024, not passed), SB 942, AB 853, SB 1000, and its staff’s analyses.', 43, 500, muted, limit=R-L)
+
+    text(L, y+94, 'In 2024 a harder bill on the same mark was called a ban', 78, 740, limit=R-L)
+    text(L, y+158, 'Assembly Privacy Committee, analysis of bill AB 3211 for April 16, 2024. The bill never became law.', 48, 520, sec, limit=R-L)
+    e = page(y+192, 'assembly_2024.png', ((300, 62, 1634, 113),))
+    y = e+46
+    line(y)
+    text(L, y+60, 'The law covers pictures, video and sound, not text, “to the extent it is technically feasible”. $5,000 a violation, and for makers each day is one.', 48, 560, sec, limit=R-L)
+    text(L, y+116, 'What “feasible” means for an AI that anybody can change, the law doesn’t say.', 48, 560, sec, limit=R-L)
+    text(L, y+172, 'Sources   California Legislature: SB 942, AB 853, SB 1000, AB 3211 (2024, not passed), and its staff’s analyses.', 43, 500, muted, limit=R-L)
     end = y+206
     need(end <= H, 'too high '+str(end))
     print('end', end) if '--write' in sys.argv else None
