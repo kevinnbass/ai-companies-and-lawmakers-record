@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Better locks, more computing power. Anthropic is for that law.
+
+![Three parts. Above, Dario Amodei on X on December 30, 2026: Anthropic is "broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards". In the middle, what Anthropic says of its own security work: over 18,000 problems fixed, its next AI put off by at least six weeks, over 100 more people moved. Below, a table: the files of a closed model are locked up, those of an open model are with everybody.](figures/better_locks_more_computing_power_anthropic_is_for_that_law/CARD.png)
+
+On December 30, 2026 Dario Amodei wrote that Anthropic is "broadly supportive" of legislation that ties computing power for AI research to security milestones. In November he liked another way better. The page has both passages, what Anthropic says of its own security work, and what such a test could mean for an open model. Against it: he wants such rules only for companies at or near the front, and no bill is named.
+
+Folder: [figures/better_locks_more_computing_power_anthropic_is_for_that_law/](figures/better_locks_more_computing_power_anthropic_is_for_that_law/) · [LIMITS](figures/better_locks_more_computing_power_anthropic_is_for_that_law/LIMITS.md)
+
 ### California can sue you for $5,000 a day if the AI you built doesn't mark its pictures
 
 ![Three parts. Above, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. In the middle, a passage of the Senate's analysis: the duty should "also fall on those who download and modify open-source systems." Below, a passage of the Assembly's analysis of a harder bill of 2024: "effectively banning the release of open-source GenAI systems in California."](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/CARD.png)
