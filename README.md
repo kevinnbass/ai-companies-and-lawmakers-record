@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Schumer asked about conflicts around OpenAI. He left out his daughter's job.
+
+![The letter of December 20, 2026 to the Justice Department with the words "a conflict of interest" marked, the typed name Charles E. Schumer, and below it the public profile of Jessica Schumer, Head of Northeast Policy and Partnerships at OpenAI. 0 of 40 statements mention the job.](figures/schumer_asked_about_conflicts_around_openai_and_left_out_his_daughters_job/CARD.png)
+
+Senator Chuck Schumer and three other Democrats asked the Justice Department on December 20, 2026 whether Nvidia's role as financier to the AI industry poses "a conflict of interest". The letter's example is OpenAI. His daughter Jessica Schumer is Head of Northeast Policy and Partnerships at OpenAI, and neither the letter nor any of 40 statements by him and his office on AI, chips or data centers from September 9 to December 23, 2026 mentions her job. What speaks against a big reading: no Senate rule made him tell, the letter is hard on OpenAI, her work is with the states, and the job was in the news in September.
+
+Folder: [figures/schumer_asked_about_conflicts_around_openai_and_left_out_his_daughters_job/](figures/schumer_asked_about_conflicts_around_openai_and_left_out_his_daughters_job/) · [LIMITS](figures/schumer_asked_about_conflicts_around_openai_and_left_out_his_daughters_job/LIMITS.md)
+
 ### 253 AI rules that hit open models harder: what is law and what is not
 
 ![Four columns by time: law now 13, starts January 1, 2027 3, can pass in 2027 42, ends January 3, 2027 61, each with the names of its sharpest rules. Below, a passage of the FRONTIER Act 2.0 draft with the words "an emergency order applies to any model produced by modification" marked yellow.](figures/253_ai_rules_that_hit_open_models_harder_what_is_law_and_what_is_not/CARD.png)
