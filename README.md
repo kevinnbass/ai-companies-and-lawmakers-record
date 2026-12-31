@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### 253 AI rules that hit open models harder: what is law and what is not
+
+![Four columns by time: law now 13, starts January 1, 2027 3, can pass in 2027 42, ends January 3, 2027 61, each with the names of its sharpest rules. Below, a passage of the FRONTIER Act 2.0 draft with the words "an emergency order applies to any model produced by modification" marked yellow.](figures/253_ai_rules_that_hit_open_models_harder_what_is_law_and_what_is_not/CARD.png)
+
+253 of the 1,347 duties of the page below are harder on open models, AI that you can download and run yourself. Here they are sorted by what they are: 16 are law on December 31, 2026, 42 stand in drafts and State bills that can still pass in 2027, 61 in bills of the Congress that ends on January 3, 2027, the other 134 are old texts, codes, company rules and advice. With statute and section of each, the five sharpest with their words and their way out, two readers' rankings and two counts of kinds. Against it: nothing here outlaws open models as a kind; most open models are far below the size lines; the sponsor of the FRONTIER Act 2.0 says that it puts no additional obligations on developers that merely want to release the weights.
+
+Folder: [figures/253_ai_rules_that_hit_open_models_harder_what_is_law_and_what_is_not/](figures/253_ai_rules_that_hit_open_models_harder_what_is_law_and_what_is_not/) · [LIMITS](figures/253_ai_rules_that_hit_open_models_harder_what_is_law_and_what_is_not/LIMITS.md)
+
 ### Anthropic wants a law that makes its rivals do what Anthropic does
 
 ![Title: Anthropic let checkers in and wants a law making others do it. A cut of Dario Amodei's essay with the words "calls on governments to require other frontier companies to match" marked yellow. Below, a line of days from September 12 to December 15, 2026.](figures/anthropic_wants_a_law_that_makes_its_rivals_do_what_it_does/CARD.png)

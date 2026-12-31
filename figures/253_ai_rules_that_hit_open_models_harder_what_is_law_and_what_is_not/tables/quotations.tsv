@@ -1,0 +1,47 @@
+rule	place	words	file
+FRONTIER Act 2.0	section 15(a)(1), page 116	The Secretary may issue an emergency order suspending or restricting a frontier developer’s development, deployment, or internal use of a foundation model upon finding that such development, deployment, or internal use of that model presents an imminent risk.	W68c4119.pdf
+FRONTIER Act 2.0	section 2(14), page 11	a present or impending substantial risk to national security, public health, public safety, or critical infrastructure	W68c4119.pdf
+FRONTIER Act 2.0	section 15(d)(2), page 120	any other person who, with actual notice of the order, acts in concert or participation with such developer	W68c4119.pdf
+FRONTIER Act 2.0	section 15(d)(3)(A), page 120	Unless the order provides otherwise, an emergency order applies to any model produced by modification of the weights or parameters of a foundation model identified in the order under subsection (c)(1), including by fine-tuning, reinforcement learning, quantization, pruning, or merging with another model.	W68c4119.pdf
+FRONTIER Act 2.0	section 15(d)(3)(B), pages 120 and 121	an emergency order also applies to any model developed after service of the order that is trained, in substantial part, on the outputs, weights, or internal representations of a foundation model identified in the order.	W68c4119.pdf
+FRONTIER Act 2.0	section 15(e)(3)(A), page 122	the date that is 45 days after the date of service of the provisional order on the frontier developer	W68c4119.pdf
+FRONTIER Act 2.0	section 15(l)(1), page 131	a civil penalty of not more than $10,000,000 per violation	W68c4119.pdf
+FRONTIER Act 2.0, sponsor	release of December 16, 2026	Nothing in the bill creates a licensing regime or additional obligations on developers that merely want to release the weights.	W946a210.html
+SAFE AI Act	section 205(b)(8), page 37	the capability thresholds beyond which the covered developer will not release the model weights of a frontier model to any person outside the covered developer and its affiliates	JACOBS.pdf
+SAFE AI Act	section 207(b)(1), page 40	A modification described in this paragraph shall not take effect until approved by the Director	JACOBS.pdf
+SAFE AI Act	section 207(b)(1)(A), page 40	raises a capability threshold or a model-weight release threshold	JACOBS.pdf
+SAFE AI Act	section 202(g)(2)	Nothing in this subsection authorizes a restriction on the release of model weights that is not based on the capabilities of the model within a covered risk domain.	JACOBS.pdf
+SAFE AI Act	section 703, page 84	the covered developer may not release the model weights of that model such that it could not thereafter prevent their further use until the Director has accepted a remediation plan	JACOBS.pdf
+Missouri SB 543	section 407.4004.1, page 4	Any person who knowingly creates, develops, owns, operates, or deploys an artificial intelligence model, as defined in section 407.4018, shall be strictly liable for any injury, damage, or loss proximately caused by such model	MOSB543.pdf
+Missouri SB 543	section 407.4004.3, page 5	Knew or reasonably could have foreseen that such conduct would occur	MOSB543.pdf
+Missouri SB 543	section 407.4004.3, page 5	Acted negligently or recklessly in creating, developing, owning, operating, or deploying the artificial intelligence model.	MOSB543.pdf
+Missouri SB 543	section 407.4004.10, page 7	No limitation based upon the computing power, training expenditures, gross revenues, size, or classification of an artificial intelligence model or its developer shall apply to a cause of action brought under this section.	MOSB543.pdf
+Missouri SB 543	section 407.4004.12, page 7	Nothing in this section shall be construed to impose liability for constitutionally protected speech or other constitutionally protected conduct.	MOSB543.pdf
+Missouri SB 543	section 407.4002.2, page 1	knowingly creates or owns an artificial intelligence model capable of intentionally causing the death of a human being	MOSB543.pdf
+Missouri SB 226	section 407.3709.2(3), page 14	the model weights are not made publicly available unless the pre-deployment evaluation shows that the frontier model remains below every catastrophic capability threshold even after its safeguards are removed or altered through fine-tuning	MOSB226.pdf
+California AB 1	section 22757.12.3(b)(4)	Promptly suspend the use and release of a frontier model upon discovering that the likelihood of a catastrophic risk materializing is not negligible	CAAB1.lob
+California AB 1	section 22757.12.3(b)(1)	implement adequate mitigations to ensure the likelihood of a catastrophic risk materializing is negligible before using or releasing the frontier model	CAAB1.lob
+California AB 1	section 22757.13.7(b)	may require a person to take any action reasonably necessary to reduce the likelihood or severity of a critical safety incident	CAAB1.lob
+California AB 1	section 22757.11(d)(1)	A frontier model materially contributing to the death of, or serious injury to, at least one person	CAAB1.lob
+California AB 1	section 22757.11(w)	researched, developed, assessed, stored, or used through systems or services maintained by, or on behalf of, a frontier developer or its affiliates	CAAB1.lob
+California SB 13	section 8898.11(a)	enables it to shut down and contain its frontier models in an emergency	CASB13.lob
+California SB 6	section 653.80(b)	A person shall not develop an artificial intelligence model or system that the person knows or reasonably should know is potentially able to be or is potentially able to become incapable of human control.	CASB6.lob
+Europe's AI Act	Article 93(1)	Where necessary and appropriate, the Commission may request providers to	EUA.html
+Europe's AI Act	Article 93(1)(c)	restrict the making available on the market, withdraw or recall the model.	EUA.html
+Europe's AI Act	Article 101(1)	not exceeding 3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 000, whichever is higher	EUA.html
+California SB 1000	section 22757.3(b)(3)	shall modify the licensed GenAI system to be in compliance with this chapter or cease using or making available the licensed GenAI system, including a copy or modified version of the GenAI system and shall report which of those actions it took to the covered provider within 96 hours of receipt of the notice.	CA1000.lob
+California AB 853	section 22757.3.2(a)	A GenAI system hosting platform shall not knowingly make available a GenAI system that does not place disclosures pursuant to Section 22757.3.	CA853.lob
+New York RAISE Act	section 1428(1), page 8	no large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in New York state, without having a current disclosure statement filed with the office and paying the required share.	NY96.html
+Illinois SB 315	section 18(a)	no large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in this State, without having a current disclosure statement filed with the Agency and paying the required fee.	ILSB315.html
+New York S6954B	section 1551(3), page 3	Synthetic content creations system hosting platforms shall not make available a synthetic content creations system where the hosting platform knows	NYS6954.pdf
+S. 5493	section 9(b)	No person may deploy (either internally or externally), release, transfer, or import an artificial intelligence system, including any elements sufficient to reconstruct the system’s capabilities, that may be foreseeably modified to produce artificial superintelligence or superintelligence precursor characteristics.	S5493.xml
+H.R. 11301	section 2(a)(1)	the name, country, affiliation, and verified email and phone number, and payment information (if applicable).	HR11301.xml
+S. 2937	section 101(d)(1)(A)	the developer exercised all possible care in the design or distribution of the covered product	S2937.xml
+S. 5856	section 10(c)(5)	restrict transfer or dissemination of model weights	S5856.xml
+S. 321	section 3(a)	the importation into the United States of artificial intelligence or generative artificial intelligence technology or intellectual property developed or produced in the People's Republic of China is prohibited.	S321.xml
+H.R. 9925	section 8(d)(3)	an emergency order applies to any model produced by modification of the weights or parameters of a frontier model identified in the order	HR9925.xml
+H.R. 11497	section 5(d)(1)	shall obtain from the Director a license with respect to such model to make such model available to the public.	HR11497.xml
+New Jersey A5864	section 14(b)	prevent, or authorize the authority to prevent, the open source release of a frontier model	NJ5864.pdf
+Missouri SB 543	section 407.4006.2, page 8	shall not be required to establish that the defendant intended or knew of such capabilities	MOSB543.pdf
+Missouri SB 543	section 407.4006.4, page 9	such intention shall be established by evidence of the artificial intelligence model's objectives, decisions, outputs, actions, or other relevant conduct	MOSB543.pdf
+S. 5493	section 12(b)	No person may develop or distribute an advanced artificial intelligence model without a charter	S5493.xml
