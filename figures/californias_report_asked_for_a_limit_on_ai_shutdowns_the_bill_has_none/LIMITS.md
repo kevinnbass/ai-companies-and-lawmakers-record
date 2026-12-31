@@ -4,7 +4,11 @@
 
 **A duty to call back copies.** The bill doesn’t say that a developer must shut down copies that others run. It doesn’t say the opposite, either. That gap is the finding.
 
-**A number of copies.** The drawing doesn’t measure anything: how often "on" stands there is no count of downloads or of running copies, and no such shutdown has been tried here.
+**A number of copies.** The page has no count of downloads or of running copies, and no such shutdown has been tried here. The rows of "on" in the other version of the card are a drawing, not a count.
+
+**Every AI.** "Downloaded AI" on the card means open models, and "can’t" is the report’s finding for a model "that others host and deploy." The maker can still stop what it runs itself.
+
+**The whole page of the report.** The card shows six whole lines of page 10, so its first and last sentence are cut off. The yellow is ours. The bill’s sentence is complete and set in our type.
 
 **A reason.** The page sets two texts and their days side by side. It doesn’t show who read the report before the bill was written, or why the limit isn’t there.
 

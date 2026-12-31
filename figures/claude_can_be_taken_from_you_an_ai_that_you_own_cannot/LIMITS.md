@@ -1,6 +1,8 @@
 # What this page does not show
 
-**A measurement.** The card is a drawing. The size of the discs, the length of the thread and the height of the lift stand for no number, and it doesn’t say that anybody has lost Claude.
+**That anybody has lost Claude.** The card shows two passages, not an event. Under the framework's option an agency could order such a restriction; the passage doesn't name Claude. That Anthropic can carry it out for Claude, and that no company can for a copy on your computer, is our reading of the two passages together.
+
+**The whole of page 11.** Between the heading and the remedies the card leaves out, at the mark [...], who reviews and which four findings count as a violation. The yellow is ours. Amodei's words are from a web page, so the card sets them in our type. They are part of a sentence on why open models "do potentially present a higher risk than closed models".
 
 **A demand for this one power.** The framework says that there "should also be a way to block or deter deployment of models that pose significant catastrophic risks." For how to do it, it offers "a range of options for policymakers." The power over models that are already out is the third of three remedies under the heading "Possible approaches". It is for "extreme cases".
 

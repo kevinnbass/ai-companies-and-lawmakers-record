@@ -1,6 +1,6 @@
 # Claude can be taken from you. An AI that you own cannot.
 
-![A black disc, Claude, hangs on a thread from Anthropic, lifted off the line marked “You”; an empty dashed circle stays behind. A rust-red disc, open-source AI that you downloaded, rests on the line with no thread.](CARD.png)
+![The print of page 11 of Anthropic’s framework of June 2026. Marked yellow in the last of three remedies: “restrict usage of, and access to, already-deployed models”. Below it Dario Amodei in July 2026: “once weights are released they cannot be withdrawn”.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -61,4 +61,6 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-It needs Python 3.11 or later and [Pillow](build/requirements.txt), and compares the saved card with a freshly drawn one. To draw the card and its two previews again, run `python3 -IB build/draw_card.py`; the words are in that file and the fonts are in `build/fonts`. With `--papers FOLDER`, the folder of the saved documents named in [sources.tsv](sources.tsv), it finds every quotation in its document and counts how often the framework names open models. That step needs `pdftotext`. Success ends with `count: PASS`.
+It needs Python 3.11 or later and [Pillow](build/requirements.txt), and compares the saved card with a freshly drawn one. To draw the card and its two previews again, run `python3 -IB build/draw_card.py`; our words and Amodei's are in that file, the fonts are in `build/fonts`, and the passage is two cuts from the print of page 11, [the heading](build/page11_heading.png) and [the remedies](build/page11_remedies.png). `python3 -IB build/draw_card.py --cut FRAMEWORK.pdf` cuts them out of the PDF again (it needs `pdftoppm`). With `--papers FOLDER`, the folder of the saved documents named in [sources.tsv](sources.tsv), it finds every quotation in its document and counts how often the framework names open models. That step needs `pdftotext`. Success ends with `count: PASS`.
+
+Another version of the card: [CARD_v2.png](CARD_v2.png), [in words](ALT_v2.txt), [its program](build/draw_card_v2.py).

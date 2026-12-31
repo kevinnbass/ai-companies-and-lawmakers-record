@@ -1,5 +1,5 @@
-"""Draws CARD.png and two previews from tables/duties.tsv and the fonts beside this file.
-Two piles of paper: one sheaf is one duty in article 53(1) of Europe's AI law. The pile of a free open model lacks the two spared ones.
+"""Draws CARD.png and two previews from the two tables and the fonts beside this file.
+The passage is article 53(2) of Europe's AI law, word for word. The two bars count the duties in article 53(1).
 python3 -I build/draw_card.py --write"""
 import csv
 import sys
@@ -7,24 +7,30 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-W, H, L, R = 3000, 3120, 130, 2870
-PAPER, SHEET, INK, SEC, MUTED, RUST = '#faf9f5', '#ffffff', '#141413', '#4a4843', '#77736a', '#9a3e20'
-GROUND = 2470                       # the lowest edge of both piles
-WIDE, DEEP, SHIFT = 1110, 390, 150  # a sheet: width, depth and slant in pixels
-SHEETS, THIN, STEP = 5, 16, 342     # lines under the top sheet, their distance, distance of the sheaves
-SCALE = 2                           # shapes are drawn larger and made smaller, for clean edges
+W, H, L, R = 3000, 3360, 130, 2870
+PAPER, SHEET, INK, SEC, MUTED, RUST = '#faf9f5', '#ffffff', '#141413', '#4a4843', '#6b675f', '#9a3e20'
+GRAY, EDGE, YELLOW = '#a39c8d', '#a39c8d', '#ffe27a'
 TITLE = ('Even Brussels goes easier', 'on open-source AI.')
-UNDER = 'What Europe’s AI law asks of the maker of a general-purpose AI model'
-LABELS = (('A technical file', 'for regulators'), ('Documentation for', 'companies that build on it'),
-          ('A policy to follow', 'copyright law'), ('A public summary', 'of the training data'))
-PILES = ((L, 'closed_model', INK, 'AI you rent', 4, ('Owes all four duties.',)),
-         (R-WIDE-SHIFT, 'free_open_model', RUST, 'AI you can download', 2, ('Owes two, if it’s free and open', 'and not one of the most powerful.')))
-FOOT = 'Each sheaf is a duty, not a measure of work. The most powerful owe all four and more, open or closed. EU AI Act, articles 53 and 55.'
+UNDER = 'The European Union’s AI law of June 13, 2024. These duties have applied since August 2, 2025.'
+BARS = (('closed_model', 4, GRAY, 'What the maker of a closed general-purpose AI model owes'),
+        ('free_open_model', 2, RUST, 'What the maker of a free open one owes, below the most powerful'))
+DUTY, THICK = 480, 130              # a duty on the bar in pixels, height of a bar
+HEAD = 'The law’s words, article 53(2)'
+POINTS = 'Points (a) and (b) are technical files: for regulators, and for companies that build on the model.'
+MARKED = 'shall not apply to providers of AI models that are released under a free and open-source licence'
+SIZE, LEAD, PAD = 110, 170, 64      # the passage: type, line distance, margin inside its frame
+FOOT = ('We count the list in article 53(1). The most powerful models, those “with systemic risks,” owe all four and more, open or closed.',
+        'Source: European Union, AI Act, Regulation (EU) 2024/1689, articles 53, 55 and 113. The passage is set in our type.')
 
 
 def need(ok, what):
     if not ok:
         raise ValueError(what)
+
+
+def rows(name):
+    with (ROOT/'tables'/name).open(encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f, delimiter='\t'))
 
 
 def font(n, w, serif=False):
@@ -34,62 +40,54 @@ def font(n, w, serif=False):
 
 
 def draw():
-    with (ROOT/'tables/duties.tsv').open(encoding='utf-8', newline='') as f:
-        four = [d for d in csv.DictReader(f, delimiter='\t') if d['article'].startswith('53(1)')]
-    need([d['duty'] for d in four] == [' '.join(t) for t in LABELS], 'names of the duties')
-
-    big = Image.new('RGB', (W*SCALE, H*SCALE), PAPER)
-    g = ImageDraw.Draw(big)
-
-    def sheet(x, y, c, thick):
-        p = [(a*SCALE, b*SCALE) for a, b in ((x, y), (x+WIDE, y), (x+WIDE+SHIFT, y-DEEP), (x+SHIFT, y-DEEP))]
-        g.polygon(p, fill=SHEET)
-        g.line(p+p[:2], fill=c, width=round(thick*SCALE), joint='curve')
-
-    names = []
-    for x, key, c, _, n, _ in PILES:
-        owed = [i for i, d in enumerate(four) if d[key] == 'owes']
-        need(len(owed) == n, 'count of the pile '+key)
-        for level, i in enumerate(reversed(owed)):
-            low = GROUND-level*STEP
-            for j in range(SHEETS):
-                sheet(x, low-j*THIN, c, 2.5)
-            sheet(x, low-SHEETS*THIN, c, 6)
-            names.append((x, low-SHEETS*THIN, c, LABELS[i]))
-    im = big.resize((W, H), Image.Resampling.LANCZOS)
+    four = [d for d in rows('duties.tsv') if d['article'].startswith('53(1)')]
+    passage = next(r['words'] for r in rows('the_words.tsv') if r['where'] == 'article 53(2)')
+    need(passage.count(MARKED) == 1, 'marked words')
+    im = Image.new('RGB', (W, H), PAPER)
     g = ImageDraw.Draw(im)
-
-    f, k = font(84, 600, True), SHIFT/DEEP
-    for x, y, c, two in names:          # the name lies on its sheet, with the slant of the sheet
-        m = Image.new('L', (1300, 300))
-        q = ImageDraw.Draw(m)
-        for a, s in enumerate(two):
-            need(q.textlength(s, font=f) < WIDE-80, 'too wide '+s)
-            q.text((4, 170+a*90), s, font=f, fill=255, anchor='ls')
-        m = m.transform((1500, 300), Image.Transform.AFFINE, (1, k, -k*300, 0, 1, 0), Image.Resampling.BICUBIC)
-        im.paste(c, (x+48, y-310), m)
-
-    boxes = []
 
     def text(x, y, s, n, w, c, serif=False):
         f = font(n, w, serif)
-        t = Image.new('L', (3400, 500))  # the ink, not the box, stands on the edge
-        ImageDraw.Draw(t).text((100, 300), s, font=f, anchor='ls', fill=255)
-        x -= t.point(lambda v: 255*(v > 100)).getbbox()[0]-100
         b = g.textbbox((x, y), s, font=f, anchor='ls')
         need(n >= 44 and b[0] >= L-20 and b[2] <= R+4 and b[3] <= H-60, f'out of bounds {s} {b}')
-        need(not any(b[2] > o[0] and b[0] < o[2] and b[3] > o[1] and b[1] < o[3] for o in boxes), 'overlap '+s)
-        boxes.append(b)
         g.text((x, y), s, font=f, anchor='ls', fill=c)
 
-    text(L, 306, TITLE[0], 236, 650, INK, True)
-    text(L, 550, TITLE[1], 236, 650, RUST, True)
-    text(L, 704, UNDER, 74, 450, SEC)
-    for x, _, c, name, _, under in PILES:
-        text(x, GROUND+178, name, 128, 650, c, True)
-        for a, s in enumerate(under):
-            text(x, GROUND+284+a*90, s, 70, 450, SEC)
-    text(L, H-104, FOOT, 44, 450, MUTED)
+    text(L-7, 270, TITLE[0], 214, 650, INK, True)
+    text(L-7, 484, TITLE[1], 214, 650, INK, True)
+    text(L, 614, UNDER, 62, 450, SEC)
+
+    y = 762
+    for key, n, c, label in BARS:
+        need(sum(d[key] == 'owes' for d in four) == n, 'count of '+key)
+        text(L, y, label, 68, 650, INK)
+        g.rectangle((L, y+36, L+n*DUTY-1, y+36+THICK-1), fill=c)
+        text(L+n*DUTY+40, y+36+THICK-24, f'{n} duties', 128, 650, INK, True)
+        y += 268
+
+    text(L, 1348, HEAD, 68, 650, INK)
+    text(L, 1428, POINTS, 56, 450, SEC)
+    f, room = font(SIZE, 500, True), R-L-2*PAD
+    lines, start = [], 0                # each line with the place of its first letter in the passage
+    for word in passage.split(' '):
+        if lines and g.textlength(lines[-1][1]+' '+word, font=f) <= room:
+            lines[-1][1] += ' '+word
+        else:
+            lines.append([start, word])
+        start += len(word)+1
+    need(' '.join(s for _, s in lines) == passage, 'words of the passage')
+    top = 1464
+    bottom = top+2*PAD+len(lines)*LEAD-30
+    g.rectangle((L, top, R, bottom), fill=SHEET, outline=EDGE, width=4)
+    a = passage.index(MARKED)
+    for i, (at, s) in enumerate(lines):
+        x, base = L+PAD, top+PAD+104+i*LEAD
+        p, q = max(a, at)-at, min(a+len(MARKED), at+len(s))-at
+        if p < q:
+            g.rectangle((x+g.textlength(s[:p], font=f)-10, base-106, x+g.textlength(s[:q], font=f)+10, base+40), fill=YELLOW)
+        g.text((x, base), s, font=f, anchor='ls', fill=INK)
+    need(bottom < H-200 and bottom-1280 > H/2, f'height of the passage {len(lines)} {bottom}')
+    for i, s in enumerate(FOOT):
+        text(L, H-146+i*64, s, 44, 450, MUTED)
     return im
 
 

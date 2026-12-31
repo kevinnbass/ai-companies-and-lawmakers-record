@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Eight AI bills get harder to obey once people download the AI
+
+![A list of the eight bills. Each row has the number of the bill, its sponsor with the party, and a few words of one rule, the key words marked yellow.](figures/eight_ai_bills_have_a_rule_that_is_harder_to_keep_for_ai_you_can_download/CARD.png)
+
+One rule from each of eight bills in the 119th Congress, in the bill's own words, who has a harder time with it and why, counted by two readers, with what speaks against our reading.
+
+Folder: [figures/eight_ai_bills_have_a_rule_that_is_harder_to_keep_for_ai_you_can_download/](figures/eight_ai_bills_have_a_rule_that_is_harder_to_keep_for_ai_you_can_download/) · [LIMITS](figures/eight_ai_bills_have_a_rule_that_is_harder_to_keep_for_ai_you_can_download/LIMITS.md)
+
 ### Change a free AI and cut jobs: a bill would tax you
 
 ![The bill's tax rate against unemployment, drawn as one solid shape that rises to the right: flat at 2% up to 5% unemployment, a slow climb to 7%, a jump there, then a steep climb through 12% at 10% unemployment and on past the edge of the picture.](figures/a_bill_in_congress_would_tax_a_company_that_changes_a_free_ai_and_cuts_jobs_with_it/CARD.png)
@@ -14,7 +22,7 @@ Folder: [figures/a_bill_in_congress_would_tax_a_company_that_changes_a_free_ai_a
 
 ### Claude can be taken from you. An AI that you own cannot.
 
-![A black disc, Claude, hangs on a thread from Anthropic, lifted off the line marked “You”; an empty dashed circle stays behind. A rust-red disc, open-source AI that you downloaded, rests on the line with no thread.](figures/claude_can_be_taken_from_you_an_ai_that_you_own_cannot/CARD.png)
+![The print of page 11 of Anthropic’s framework of June 2026. Marked yellow in the last of three remedies: “restrict usage of, and access to, already-deployed models”. Below it Dario Amodei in July 2026: “once weights are released they cannot be withdrawn”.](figures/claude_can_be_taken_from_you_an_ai_that_you_own_cannot/CARD.png)
 
 Anthropic's framework of June 2026, its list of ways to stop a dangerous AI, and what its CEO wrote in July about AI that people have downloaded.
 
@@ -22,7 +30,7 @@ Folder: [figures/claude_can_be_taken_from_you_an_ai_that_you_own_cannot/](figure
 
 ### A top Democrat warned California about AI kill switches. Now they’re back.
 
-![An arch of black stones whose rust-red keystone, marked “the AI,” is being pulled out. In its opening stands Rep. Zoe Lofgren's sentence of August 2024 on building a product around an AI system. Above it, the new California bill of December 2026.](figures/a_top_democrat_warned_california_about_the_ai_kill_switch_in_2024/CARD.png)
+![Nine printed lines from page 2 of Rep. Zoe Lofgren's letter of August 7, 2024. One sentence is marked yellow: that no entrepreneur would want to build a product around an AI system if the developer could pull the plug at any time. Under them, smaller, a line of California's new bill SB 13, with the words on shutting down and containing marked.](figures/a_top_democrat_warned_california_about_the_ai_kill_switch_in_2024/CARD.png)
 
 Rep. Zoe Lofgren's letter of August 7, 2024 on California's SB 1047, how that bill changed and ended, and the emergency shutdown in the new SB 13.
 
@@ -30,7 +38,7 @@ Folder: [figures/a_top_democrat_warned_california_about_the_ai_kill_switch_in_20
 
 ### California’s own report asked for a limit. The bill has none.
 
-![After an emergency shutdown: one black “off” for what the maker of an AI runs itself, and under it row after row of a red “on” for the copies that people downloaded.](figures/californias_report_asked_for_a_limit_on_ai_shutdowns_the_bill_has_none/CARD.png)
+![Six printed lines from page 10 of the report, with the sentence on open models marked yellow, and under them SB 13’s sentence on the emergency shutdown.](figures/californias_report_asked_for_a_limit_on_ai_shutdowns_the_bill_has_none/CARD.png)
 
 California's report on AI safety of November 16, 2026, and Senate Bill 13 of December 7: what each says about copies that other people run.
 
@@ -38,7 +46,7 @@ Folder: [figures/californias_report_asked_for_a_limit_on_ai_shutdowns_the_bill_h
 
 ### Google wanted a line: past it, AI isn't given away.
 
-![Eight circles in a row, each larger than the one before, for AI models with more and more risk. Up to an upright red line they are solid: you could own them. Past the line they are only outlines: you could only rent them.](figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/CARD.png)
+![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 243 people who wrote in for themselves, 169 wanted open models kept open and 19 wanted a binding limit on them.](figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/CARD.png)
 
 Google's letter to the Commerce Department of March 27, 2024, and what 243 people and 42 companies asked for in the same docket.
 
@@ -46,7 +54,7 @@ Folder: [figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_no
 
 ### Two Senate bills get open-source AI right
 
-![A black beam, open-source AI, rests on the word "support", set huge and solid. Above it stands the word "regulate" in the same size, hollow, and touches nothing. One bill gives no such power. The other bill orders the support.](figures/two_senate_bills_get_open_source_ai_right/CARD.png)
+![Two passages from two Senate bills, with the key words marked yellow. S. 5953, by Jim Banks, Republican, and Andy Kim, Democrat, gives the Commerce Secretary no power to regulate open-weight models. S. 5896, by Tom Cotton and Mike Rounds, both Republicans, tells the Secretary to support qualified open models.](figures/two_senate_bills_get_open_source_ai_right/CARD.png)
 
 S. 5953 by Banks and Kim and S. 5896 by Cotton and Rounds: what each says about open-source AI, word for word, and what each does besides.
 
@@ -54,7 +62,7 @@ Folder: [figures/two_senate_bills_get_open_source_ai_right/](figures/two_senate_
 
 ### Even Brussels goes easier on open-source AI.
 
-![Two piles of paper, one sheaf for each duty in article 53 of Europe's AI law. The pile of the AI that you rent is four sheaves high. The pile of the AI that you can download is two sheaves high: a copyright policy and a public summary of the training data.](figures/even_brussels_goes_easier_on_open_source_ai/CARD.png)
+![Article 53(2) of Europe's AI law in large type, with the words marked that spare free and open-source models two duties, and the sentence that ends the break at systemic risk. Above it two bars: four duties for the maker of a closed general-purpose model, two for the maker of a free open one below the most powerful.](figures/even_brussels_goes_easier_on_open_source_ai/CARD.png)
 
 The EU's AI law, article 53: four duties for the maker of a general-purpose AI model, and which two a free and open one is spared, with the exception for the most powerful.
 
@@ -62,7 +70,7 @@ Folder: [figures/even_brussels_goes_easier_on_open_source_ai/](figures/even_brus
 
 ### Biden's report kept an option open: no more downloads of some AI
 
-![A line runs from your computer into a black field, somebody else's computers, around the AI and back: you type, it answers, and the file stays with them. The report's words: "allowing public access only to hosted models."](figures/bidens_report_kept_an_option_open_no_more_downloads_of_some_ai/CARD.png)
+![A cut-out of page 45 of the report, one sentence marked: "A less extreme step would involve restricting the open sharing of model weights and allowing public access only to hosted models." Below, smaller, the advice on page 36: the government "should not restrict" model weights "at this time."](figures/bidens_report_kept_an_option_open_no_more_downloads_of_some_ai/CARD.png)
 
 A report of the Commerce Department under President Biden, July 2024, on AI that anybody can download: the option it listed, the advice it gave, and what it kept open, with pages.
 
@@ -70,7 +78,7 @@ Folder: [figures/bidens_report_kept_an_option_open_no_more_downloads_of_some_ai/
 
 ### Anthropic backs a law that could hold back AI you can download.
 
-![Dario Amodei's sentence of December 30, 2026 as a staircase. Upward: "the amount of available AI R&D compute". To the right: "clear security milestones or standards". At the top AI you rent, whose files the company can lock up. On the lowest step AI you can download, whose files are public, on purpose. Between them: computing power at stake.](figures/better_locks_more_computing_power_anthropic_is_for_that_law/CARD.png)
+![Three parts. Above, Dario Amodei on X on December 30, 2026: Anthropic is "broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards". In the middle, what Anthropic says of its own security work: over 18,000 problems fixed, its next AI put off by at least six weeks, over 100 more people moved. Below, a table: the files of a closed model are locked up, those of an open model are with everybody.](figures/better_locks_more_computing_power_anthropic_is_for_that_law/CARD.png)
 
 On December 30, 2026 Dario Amodei wrote that Anthropic is "broadly supportive" of legislation that ties computing power for AI research to security milestones. In November he liked another way better. The page has both passages, what Anthropic says of its own security work, and what such a test could mean for an open model. Against it: he wants such rules only for companies at or near the front, and no bill is named.
 
@@ -78,7 +86,7 @@ Folder: [figures/better_locks_more_computing_power_anthropic_is_for_that_law/](f
 
 ### California can sue you for $5,000 a day if the AI you built doesn't mark its pictures
 
-![The law's own words on who must add the mark, set very large: "a person that creates, codes, or otherwise produces a generative artificial intelligence system that has over 1,000,000 monthly visitors or users and is publicly accessible within the geographic boundaries of the state". The words "has over 1,000,000 monthly visitors or users and" are red and struck through: they went out on September 30, 2026.](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/CARD.png)
+![Three parts. Above, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. In the middle, a passage of the Senate's analysis of April 2026: the duty should "also fall on those who download and modify open-source systems." Below, a passage of the Assembly's analysis of April 2024 on a harder bill that never became law: it was "effectively banning the release of open-source GenAI systems in California."](figures/a_california_bill_would_have_banned_open_source_ai_the_replacement_is_law/CARD.png)
 
 If you build an AI that makes pictures and share it online, California law says it has to hide a mark in them, as far as that is technically feasible. Until September 30, 2026 that was only for AI with more than 1 million users a month. The Senate's staff wrote that the duty should "also fall on those who download and modify open-source systems". In 2024 a harder bill on the same mark would have banned open-source AI, by the Assembly staff's own words. It never became law.
 

@@ -1,6 +1,6 @@
 # California’s own report asked for a limit. The bill has none.
 
-![After an emergency shutdown: one black “off” for what the maker of an AI runs itself, and under it row after row of a red “on” for the copies that people downloaded.](CARD.png)
+![Six printed lines from page 10 of the report, with the sentence on open models marked yellow, and under them SB 13’s sentence on the emergency shutdown.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -71,4 +71,12 @@ python3 -IB build/draw_card.py --write
 python3 -IB build/draw_card.py --write FOLDER
 ```
 
+The report’s lines on the card are a cut from its PDF, saved as [report_page10.png](build/report_page10.png). To cut them again (this needs `pdftoppm` from Poppler):
+
+```sh
+python3 -IB build/draw_card.py --cut REPORT.pdf
+```
+
 Both programs need Python 3.11 or later and [Pillow](build/requirements.txt). The check draws the card again and compares every pixel. With `--papers FOLDER`, a folder with the documents of [the source list](sources.tsv), `count.py` finds every quotation on its page and counts the words in the bill again. Success ends with `count: PASS`.
+
+Another version of the card: [CARD_v2.png](CARD_v2.png), [in words](ALT_v2.txt), drawn by [draw_card_v2.py](build/draw_card_v2.py).

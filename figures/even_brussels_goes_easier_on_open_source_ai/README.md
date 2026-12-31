@@ -1,6 +1,6 @@
 # Even Brussels goes easier on open-source AI.
 
-![Two piles of paper, one sheaf for each duty in article 53 of Europe's AI law. The pile of the AI that you rent is four sheaves high. The pile of the AI that you can download is two sheaves high: a copyright policy and a public summary of the training data.](CARD.png)
+![Article 53(2) of Europe's AI law in large type, with the words marked that spare free and open-source models two duties, and the sentence that ends the break at systemic risk. Above it two bars: four duties for the maker of a closed general-purpose model, two for the maker of a free open one below the most powerful.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -49,4 +49,6 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-It needs Python 3.11 or later and [Pillow](build/requirements.txt), counts the duties again and draws the card again. To draw the card and its previews once more from [the table of duties](tables/duties.tsv): `python3 -IB build/draw_card.py --write`. With `--papers FOLDER`, a folder with the saved documents of [the source list](sources.tsv), it also reads article 53 itself: it counts the duties in paragraph 1, takes the spared ones from paragraph 2, and finds every quotation. Success ends with `count: PASS`.
+It needs Python 3.11 or later and [Pillow](build/requirements.txt), counts the duties again and draws the card again. To draw the card and its previews once more from [the table of duties](tables/duties.tsv) and [the law's words](tables/the_words.tsv): `python3 -IB build/draw_card.py --write`. With `--papers FOLDER`, a folder with the saved documents of [the source list](sources.tsv), it also reads article 53 itself: it counts the duties in paragraph 1, takes the spared ones from paragraph 2, and finds every quotation. Success ends with `count: PASS`.
+
+Another version of the card: [two piles of paper, one sheaf for each duty](CARD_v2.png), [in words](ALT_v2.txt), [its program](build/draw_card_v2.py).

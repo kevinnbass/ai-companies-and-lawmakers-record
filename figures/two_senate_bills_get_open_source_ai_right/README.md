@@ -1,6 +1,6 @@
 # Two Senate bills get open-source AI right
 
-![A black beam, open-source AI, rests on the word "support", set huge and solid. Above it stands the word "regulate" in the same size, hollow, and touches nothing. One bill gives no such power. The other bill orders the support.](CARD.png)
+![Two passages from two Senate bills, with the key words marked yellow. S. 5953, by Jim Banks, Republican, and Andy Kim, Democrat, gives the Commerce Secretary no power to regulate open-weight models. S. 5896, by Tom Cotton and Mike Rounds, both Republicans, tells the Secretary to support qualified open models.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -63,7 +63,7 @@ S. 5896 lists six kinds of help: one point of contact, a review of the Secretary
 python3 -B build/draw_card.py --write
 ```
 
-It writes the card and both previews. The two big words, the sections and the days come out of [the table of the two sentences](tables/the_two_sentences.tsv), the letters out of `build/fonts`.
+It writes the card and both previews. The two passages, the sponsors, the sections and the days come out of [the table of the two sentences](tables/the_two_sentences.tsv), the letters out of `build/fonts`. The words are the bills' own, set in our type with our line breaks. The yellow is ours.
 
 ## How to check it
 
@@ -73,3 +73,5 @@ sha256sum -c MANIFEST.sha256
 ```
 
 With `--papers FOLDER` it also finds every quotation in the saved bills, and reads the sponsors, the vote and the six kinds of help there again. It needs Python 3.11 or later and [Pillow](build/requirements.txt). Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).
+
+Another version of the card: [the words "regulate" and "support" as a drawing](CARD_v2.png), [in words](ALT_v2.txt), drawn by `build/draw_card_v2.py`.

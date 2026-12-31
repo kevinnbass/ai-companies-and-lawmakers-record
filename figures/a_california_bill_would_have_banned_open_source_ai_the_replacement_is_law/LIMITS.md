@@ -8,7 +8,7 @@
 
 **OpenAI's reason.** The report of August 27, 2024 quotes OpenAI's letter on elections and on where content comes from. The ban was out of the bill since April 18, 2024. No paper here ties the letter to the rule for download sites.
 
-**The struck words on the card.** The red line, the red color and the larger type are our marking; the words are the law's. The card shows the law as signed. The duty itself began on August 2, 2026, so the million was in force for about two months. The two staff passages of 2024 and 2026, the bill that died and the rule for download sites are no longer on the card; they stand on the page.
+**The line on the card.** It shows the number of users in the law as signed. The duty itself began on August 2, 2026, so the million was in force for about two months.
 
 **Who has to act.** The law reaches makers whose AI is publicly accessible in California. A maker may point to somebody else's checking tool. Games that show only their maker's own content are out, and tools for people with disabilities until 2029.
 

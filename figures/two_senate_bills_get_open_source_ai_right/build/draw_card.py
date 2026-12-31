@@ -1,15 +1,28 @@
-"""Draws CARD.png and two previews: a beam, open-source AI, stands on the solid word "support"; the word "regulate" above it is hollow.
+"""Draws CARD.png and two previews: the two sentences of the two bills, word for word, with the key words marked yellow.
 Run python3 -B build/draw_card.py --write. It needs Pillow, build/fonts and tables/the_two_sentences.tsv."""
 import csv
+import re
 import sys
 from datetime import date
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
-W, H, L, R, SS = 3000, 2800, 130, 2870, 3
-paper, ink, sec, muted, rust = '#faf9f5', '#141413', '#4a4843', '#77736a', '#9a3e20'
-NO, BEAM0, BEAM1, YES = 1400, 1698, 1908, 2265       # baseline of the hollow word, the beam, baseline of the solid word
-BIG = 730                                            # one size for both words
+W, H, L, R = 3000, 2930, 130, 2870
+PAD, SIZE, LEAD = 56, 122, 172                       # room inside a box, size of the passage, line to line
+paper, ink, sec, line, yellow = '#faf9f5', '#141413', '#4a4843', '#a39b8b', '#ffe27a'
+PARTY = {'R': 'Republican', 'D': 'Democrat'}
+# The line breaks are ours. The words are checked against the table.
+BREAKS = {
+    'S. 5953': ['Nothing in this Act shall be construed to— ...',
+                'authorize the Secretary to regulate the',
+                'development, release, distribution, modification,',
+                'or use of open-weight models'],
+    'S. 5896': ['The Secretary shall take any of the following',
+                'actions as appropriate to support the adoption',
+                'and use of qualified open models in interstate',
+                'and foreign commerce']}
+# "Nothing in this Act" is marked too: without it the yellow words alone would say the opposite.
+ALSO = {'S. 5953': 'Nothing in this Act'}
 
 
 def need(ok, what):
@@ -23,7 +36,13 @@ def font(n, w, serif=False):
     return f
 
 
-def source(r):
+def who(r):
+    p = [(n, PARTY[a]) for n, a in re.findall(r'([^,(]+) \((\w)-[^)]+\)', r['sponsors'].replace('), ', '),'))]
+    (a, x), (b, y) = p
+    return f'{a} and {b}, both {x}s' if x == y else f'{a}, {x}, and {b}, {y}'
+
+
+def where(r):
     d = date.fromisoformat(r['day'])
     return f"{r['bill']}, section {r['section']}, {d:%B} {d.day}, {d.year}"
 
@@ -31,41 +50,53 @@ def source(r):
 def draw():
     with (ROOT/'tables/the_two_sentences.tsv').open(encoding='utf-8', newline='') as f:
         rows = {r['bill']: r for r in csv.DictReader(f, delimiter='\t')}
-    a, b = rows['S. 5953'], rows['S. 5896']
-    no, yes = a['marked'].split()[0], b['marked'].split()[0]
-    need((no, yes) == ('regulate', 'support') and a['words'].startswith('Nothing in this Act shall') and b['words'].startswith('The Secretary shall'), 'the two sentences')
-
-    big = Image.new('RGB', (W*SS, H*SS), paper)
-    d, f = ImageDraw.Draw(big), font(BIG*SS, 640, True)
-
-    def left(s):
-        t = Image.new('L', (W*SS, H*SS))                 # the ink itself, not the letter's box, stands on the left edge
-        ImageDraw.Draw(t).text((L*SS, NO*SS), s, font=f, fill=255, anchor='ls')
-        return 2*L*SS-t.getbbox()[0]
-    line = 5*SS
-    d.text((left(no)+line, NO*SS), no, font=f, fill=paper, stroke_width=line, stroke_fill=sec, anchor='ls')
-    x = left(yes)
-    d.text((x, YES*SS), yes, font=f, fill=rust, anchor='ls')
-    end = x+d.textlength(yes[:-1], font=f)-4*SS          # the beam lies on six letters; the last one stands up behind it
-    d.rectangle([L*SS, BEAM0*SS, round(end), BEAM1*SS-1], fill=ink)
-    im = big.resize((W, H), Image.Resampling.LANCZOS)
+    im = Image.new('RGB', (W, H), paper)
     g = ImageDraw.Draw(im)
 
     def text(x, y, s, n, w=450, c=ink, serif=False):
         f = font(n, w, serif)
         q = g.textbbox((x, y), s, font=f, anchor='ls')
-        need(n >= 44 and q[0] >= L-12 and q[2] <= R+12 and q[3] <= H-60, 'out of the card: '+s+str(q))
+        need(n >= 44 and q[0] >= L-12 and q[2] <= R+6 and q[3] <= H-60, 'out of the card: '+s+str(q))
         g.text((x, y), s, font=f, fill=c, anchor='ls')
 
-    text(L, 290, 'Two Senate bills get', 232, 640, ink, True)
-    text(L-4, 530, 'open-source AI ', 232, 640, ink, True)
-    text(L-4+g.textlength('open-source AI ', font=font(232, 640, True)), 530, 'right.', 232, 640, rust, True)
-    text(L, 676, 'What they tell the Commerce Secretary about AI that you can download and own', 68, 430, sec)
-    text(1600, NO+165, 'One bill gives no such power.', 96, 600, ink, True)
-    text(L+60, BEAM1-58, 'open-source AI', 150, 600, paper, True)
-    text(1600, YES+165, 'The other bill orders it.', 96, 600, rust, True)
-    text(L, 2640, 'Neither is law; both end with this Congress on January 3, 2027. The order is for American models; the Secretary picks the steps.', 44, 420, muted)
-    text(L, 2708, 'Sources: '+source(a)+'; '+source(b)+'.', 44, 420, muted)
+    def passage(r, y, says):
+        """What it says, who, where, and the sentence in a white box; y is the baseline of the first line. Gives the lower edge."""
+        text(L, y, says, 80, 690)
+        text(L, y+86, who(r), 58, 560)
+        text(R-g.textlength(where(r), font=font(50, 430)), y+86, where(r), 50, 430, sec)
+        lines, top = BREAKS[r['bill']], y+126
+        whole = ' '.join(lines)
+        need(whole == r['words'], 'the passage is not the sentence in the table: '+r['bill'])
+        end = top+2*PAD+LEAD*(len(lines)-1)+110
+        g.rectangle([L, top, R, end], fill='#ffffff', outline=line, width=4)
+        spans = [(whole.index(m), whole.index(m)+len(m)) for m in (r['marked'], ALSO.get(r['bill'])) if m]
+        f, x0, at = font(SIZE, 480, True), L+PAD, 0
+        quote = g.textlength('“', font=f)
+        for i, s in enumerate(lines):
+            base = top+PAD+92+i*LEAD
+            x = x0+quote
+            for a, b in spans:
+                a, b = max(a, at), min(b, at+len(s))
+                if a < b:
+                    u, v = x+g.textlength(s[:a-at], font=f), x+g.textlength(s[:b-at], font=f)
+                    g.rectangle([round(u)-12, base-102, round(v)+12, base+38], fill=yellow)
+            if i == 0:
+                g.text((x0-12, base), '“', font=f, fill=ink, anchor='ls')
+            stop = x+g.textlength(s, font=f)
+            need(stop <= R-PAD+20, 'line too long: '+s)
+            g.text((x, base), s, font=f, fill=ink, anchor='ls')
+            if i == len(lines)-1:
+                g.text((stop+(14 if whole.endswith(r['marked']) else 0), base), '”', font=f, fill=ink, anchor='ls')
+            at += len(s)+1
+        return end
+
+    text(L-4, 250, 'Two Senate bills get', 210, 640, ink, True)
+    text(L-4, 466, 'open-source AI right.', 210, 640, ink, True)
+    text(L, 606, 'Neither is law. Both end with this Congress on January 3, 2027.', 68, 450, sec)
+    e = passage(rows['S. 5953'], 800, 'One gives the Commerce Secretary no power to regulate it.')
+    e = passage(rows['S. 5896'], e+150, 'The other tells the Secretary to support it.')
+    text(L, e+104, 'The first sentence limits only its own bill. The second is for American models, and the Secretary picks the steps.', 48, 430, sec)
+    text(L, e+172, 'Source: the two bills as introduced, govinfo.gov. Their words, set in our type.', 48, 430, sec)
     return im
 
 

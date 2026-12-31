@@ -1,21 +1,26 @@
-"""Draws CARD.png and two previews from the words below and the fonts in build/fonts.  python3 -IB build/draw_card.py --write [folder]
-After an emergency shutdown: one "off" for what the maker runs itself, an "on" for every copy that other people run. The number of "on" is no count."""
+"""Draws CARD.png and two previews from the words below, build/report_page10.png and the fonts in build/fonts.
+python3 -IB build/draw_card.py --write [folder]
+python3 -IB build/draw_card.py --cut REPORT.pdf    cuts build/report_page10.png out of the report again (needs pdftoppm)"""
+import csv
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-W, H, L, R = 3000, 2950, 130, 2870
-PAPER, INK, SEC, MUTED, RUST = '#faf9f5', '#141413', '#4a4843', '#77736a', '#9a3e20'
-TITLE = ('AI makers can’t shut down your copy.', 'A California bill doesn’t say so.')
-UNDER = 'The state’s own report did, three weeks before this emergency shutdown bill.'
-WHEN = 'After an emergency shutdown'
-OWN = 'what the maker runs itself'
-COPIES = 'copies that people downloaded'
-FOOT = ('A drawing, not a count. SB 13, only a bill, doesn’t say if it means these copies. Another bill, AB 1, draws the line.',
-        'Sources: California Government Operations Agency, Nov. 16, 2026, page 10; SB 13 as introduced, Dec. 7, 2026.')
-COLS, ROWS, SIZE, STEP = 10, 7, 212, 206      # the field: "off" stands above ROWS rows of "on"
-TOP, LAST, LABEL, GAP = 1070, 4, 100, 64       # line of "off", words in the last row, size of the two labels and their distance
+W, L, R = 3000, 90, 2910
+PAPER, INK, SEC, MUTED, RUST, YELLOW, RULE = '#faf9f5', '#141413', '#4a4843', '#6b6860', '#9a3e20', '#ffe27a', '#cfcabd'
+TITLE = ('Makers can’t shut down downloaded AI.', 'A California bill doesn’t say so.')
+UNDER = 'The state’s own report did, three weeks before the bill.'
+REPORT = ('The report', 'California Government Operations Agency, to the governor, November 16, 2026, page 10')
+BILL = ('The bill', 'SB 13 by State Senator Jerry McNerney, December 7, 2026, section 8898.11(a)')
+FOOT = ('SB 13 is only a bill and doesn’t say if it means copies that others run. AB 1, another bill, limits its shutdown to what the maker controls.',
+        'Sources: “AI Safety in 2026 and Beyond”, cut from the PDF; SB 13 as introduced, set in our type. Yellow marks are ours.')
+# the print: six whole lines of the report's page 10 (sheet 11), in points of the page
+CUT, SCALE, SHEET = (70, 110.5, 539, 228.2), (R-L)/464.1, 11
+MARKS = ((389.2, 480.8, 170.55), (72, 534.2, 190.26), (72, 143.3, 209.97))      # left, right, top of the words marked yellow
+SAID = 'shut down and contain its frontier models in an emergency,'
 
 
 def font(n, w, serif=False):
@@ -24,47 +29,85 @@ def font(n, w, serif=False):
     return f
 
 
-def ink(s, f):
-    """left and right edge of the ink of s, seen from its starting point"""
-    t = Image.new('L', (3600, 900))
-    ImageDraw.Draw(t).text((200, 600), s, font=f, anchor='ls', fill=255)
-    b = t.point(lambda v: 255*(v > 100)).getbbox()
-    return b[0]-200, b[2]-200
+def cut(pdf):
+    """the page at 800 dots an inch, the six lines out of it, brought to the size of the card"""
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run(['pdftoppm', '-f', str(SHEET), '-l', str(SHEET), '-r', '800', '-gray', '-png', str(pdf), t+'/p'], check=True)
+        page = Image.open(next(Path(t).glob('*.png'))).convert('L')
+    x0, y0, x1, y1 = CUT
+    box = [v*800/72 for v in CUT]
+    size = (round((x1-x0)*SCALE), round((y1-y0)*SCALE))
+    page.resize(size, Image.Resampling.LANCZOS, box=box).save(HERE/'report_page10.png', optimize=True)
 
 
 def draw():
-    im = Image.new('RGB', (W, H), PAPER)
+    im = Image.new('RGB', (W, 3600), PAPER)
     g = ImageDraw.Draw(im)
-    boxes = []
 
     def text(x, y, s, n, w, c, serif=False):
-        """the ink, not the box, stands on x"""
         f = font(n, w, serif)
-        a, b = ink(s, f)
-        box = g.textbbox((x-a, y), s, font=f, anchor='ls')
-        if n < 44 or x < L or x+b-a > R+1 or box[3] > H-60:
-            raise ValueError(f'out of bounds: {s} {x+b-a}')
-        if any(box[2] > o[0] and box[0] < o[2] and box[3] > o[1] and box[1] < o[3] for o in boxes):
-            raise ValueError('overlap: '+s)
-        boxes.append(box)
-        g.text((x-a, y), s, font=f, anchor='ls', fill=c)
-        return x+b-a
+        if n < 44 or x+f.getlength(s) > R+4:
+            raise ValueError(f'out of bounds: {s} {x+f.getlength(s)}')
+        g.text((x, y), s, font=f, anchor='ls', fill=c)
+        return x+f.getlength(s)
 
-    text(L, 280, TITLE[0], 161, 650, INK, True)
-    text(L, 464, TITLE[1], 161, 650, RUST, True)
-    text(L, 598, UNDER, 70, 450, SEC)
-    text(L, 806, WHEN, 64, 450, SEC)
-    a, b = ink('on', font(SIZE, 500, True))
-    cell = [L+round(c*(R-L-(b-a))/(COLS-1)) for c in range(COLS)]
-    end = text(L, TOP, 'off', SIZE, 700, INK, True)
-    text(end+GAP, TOP, OWN, LABEL, 650, INK, True)
-    for r in range(1, ROWS+1):
-        for x in cell if r < ROWS else cell[:LAST]:
-            text(x, TOP+r*STEP, 'on', SIZE, 500, RUST, True)
-    text(cell[LAST-1]+b-a+GAP, TOP+ROWS*STEP, COPIES, LABEL, 650, RUST, True)
-    text(L, H-172, FOOT[0], 46, 450, MUTED)
-    text(L, H-104, FOOT[1], 46, 450, MUTED)
-    return im
+    def label(y, two):
+        end = text(L, y, two[0], 62, 700, INK)
+        text(end+34, y, two[1], 54, 450, SEC)
+
+    text(L-4, 180, TITLE[0], 146, 650, INK, True)
+    text(L-4, 338, TITLE[1], 146, 650, RUST, True)
+    text(L, 440, UNDER, 64, 450, SEC)
+
+    # the report: a strip of its page, from edge to edge
+    top = 512
+    with Image.open(HERE/'report_page10.png') as p:
+        printed = p.convert('RGB')
+    at = top+290
+    bottom = at+printed.height+166
+    g.rectangle((0, top, W, bottom), fill='white')
+    g.line((0, top, W, top), fill=RULE, width=4)
+    g.line((0, bottom, W, bottom), fill=RULE, width=4)
+    label(top+158, REPORT)
+    marks = Image.new('RGB', printed.size, 'white')
+    for a, b, y in MARKS:
+        m = ImageDraw.Draw(marks)
+        m.rectangle([round((a-CUT[0]-1)*SCALE), round((y+.6-CUT[1])*SCALE), round((b-CUT[0]+1)*SCALE), round((y+17.4-CUT[1])*SCALE)], fill=YELLOW)
+    im.paste(ImageChops.multiply(printed, marks), (L-round(2*SCALE), at))
+
+    # the bill, in our type
+    y = bottom+108
+    label(y, BILL)
+    with (HERE.parent/'tables'/'the_words.tsv').open(encoding='utf-8', newline='') as f:
+        words = next(r['words'] for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE) if r['id'] == 'sb13')
+    n, step = 67, 96
+    f = font(n, 450, True)
+    lines, line = [], ''
+    for w in words.split():
+        if w == 'shut' or f.getlength((line+' '+w).strip()) > R-L:      # the marked words stay on one line
+            lines.append(line)
+            line = w
+        else:
+            line = (line+' '+w).strip()
+    lines.append(line)
+    whole = '\n'.join(lines)
+    a = whole.replace('\n', ' ').index(SAID)
+    b = a+len(SAID)
+    y += 110
+    pos = 0
+    for line in lines:
+        s, e = max(a, pos), min(b, pos+len(line))
+        if s < e:
+            g.rectangle((L+f.getlength(line[:s-pos])-8, y-61, L+f.getlength(line[:e-pos])+8, y+22), fill=YELLOW)
+        text(L, y, line, n, 450, INK, True)
+        pos += len(line)+1
+        y += step
+    y += 22
+    text(L, y, FOOT[0], 44, 450, MUTED)
+    text(L, y+64, FOOT[1], 44, 450, MUTED)
+    if 2*(bottom-top) < y+130:
+        raise ValueError(f'the report takes less than half of the card: {bottom-top} of {y+130}')
+    return im.crop((0, 0, W, y+64+66))
 
 
 def pictures():
@@ -74,7 +117,9 @@ def pictures():
         yield f'preview{w}.png', im.resize((w, round(im.height*w/im.width)), Image.Resampling.LANCZOS)
 
 
-if __name__ == '__main__' and '--write' in sys.argv:
+if __name__ == '__main__' and '--cut' in sys.argv:
+    cut(Path(sys.argv[2]))
+elif __name__ == '__main__' and '--write' in sys.argv:
     to = Path(sys.argv[2]) if len(sys.argv) > 2 else HERE.parent if HERE.name == 'build' else HERE
     for name, picture in pictures():
         picture.save(to/name, optimize=True)

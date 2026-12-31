@@ -1,6 +1,6 @@
 # Biden's report kept an option open: no more downloads of some AI
 
-![A line runs from your computer into a black field, somebody else's computers, around the AI and back: you type, it answers, and the file stays with them. The report's words: "allowing public access only to hosted models."](CARD.png)
+![A cut-out of page 45 of the report, one sentence marked: "A less extreme step would involve restricting the open sharing of model weights and allowing public access only to hosted models." Below, smaller, the advice on page 36: the government "should not restrict" model weights "at this time."](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -24,7 +24,7 @@ When? The same page: "the government should maintain the ability to undertake in
 | Why? | 40 | "there is not sufficient evidence on the marginal risks of dual-use foundation models with widely available model weights to conclude that restrictions on model weights are currently appropriate, nor that restrictions will never be appropriate in the future." |
 | Later? | 40 | "This recommendation preserves the option to restrict the wide availability of certain future classes of model weights if the U.S. government assesses that the risks of their wide availability sufficiently outweigh the benefits (option 1)." |
 
-[Every quotation with its page](tables/the_words.tsv)
+[Every quotation with its page](tables/the_words.tsv) · [The words of the two cut-outs with their places](tables/the_passages.tsv)
 
 ## What speaks against a big reading
 
@@ -46,4 +46,6 @@ python3 -IB build/count.py --check --papers FOLDER
 sha256sum -c MANIFEST.sha256
 ```
 
-It needs Python 3.11 or later and [Pillow](build/requirements.txt). The first line draws the card and its two previews from this folder alone: the fonts in `build/fonts` and the quotations in the table. The second finds each quotation of the card and of this page in the table, draws the card again and compares every pixel. With `--papers` it also finds every quotation on its page of the report; FOLDER holds the two documents and `NTIA.pdf.txt`, made with `pdftotext -layout`. Success ends with `count: PASS`. The page numbers are the printed ones; in the PDF add two. [Addresses, dates and file hashes](sources.tsv).
+It needs Python 3.11 or later and [Pillow](build/requirements.txt). The first line draws the card and its two previews from this folder alone: the fonts in `build/fonts`, the two cut-outs in `build/crops` and the tables. The cut-outs are whole lines of the print, unchanged; the yellow is ours. `python3 -IB build/cut_passages.py NTIA.pdf` cuts them out of the report again and needs poppler. The second line finds each quotation of the card and of this page in the table, draws the card again and compares every pixel. With `--papers` it also finds every quotation and the words of both cut-outs on their pages of the report; FOLDER holds the two documents and `NTIA.pdf.txt`, made with `pdftotext -layout`. Success ends with `count: PASS`. The page numbers are the printed ones; in the PDF add two. [Addresses, dates and file hashes](sources.tsv).
+
+Another version of the card: [a drawing of the way from your computer to somebody else's and back](CARD_v2.png), with [its words](ALT_v2.txt) and [its program](build/draw_card_v2.py).

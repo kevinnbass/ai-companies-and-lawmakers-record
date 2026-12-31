@@ -1,6 +1,6 @@
 # Google wanted a line: past it, AI isn't given away.
 
-![Eight circles in a row, each larger than the one before, for AI models with more and more risk. Up to an upright red line they are solid: you could own them. Past the line they are only outlines: you could only rent them.](CARD.png)
+![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 243 people who wrote in for themselves, 169 wanted open models kept open and 19 wanted a binding limit on them.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -67,7 +67,13 @@ Google and OpenAI are among the seven companies under "wait, or be ready". Anthr
 python3 -IB build/draw_card.py --write
 ```
 
-It writes `CARD.png` and the two previews from the words in the program and the two fonts in `build/fonts`. The circles are a drawing. [What it doesn't measure](LIMITS.md).
+It writes `CARD.png` and the two previews from the words in the program, the two fonts in `build/fonts` and [four lines of page 17 as they stand in the letter](build/google_page_17.png). The program cuts these lines between the words and sets the pieces in shorter lines. Each letter is the letter's own print, the line breaks are ours. With the PDF of the letter and the program pdftoppm it cuts the four lines out again:
+
+```sh
+python3 -IB build/draw_card.py --cut N0255.pdf --write
+```
+
+[What the card leaves out](LIMITS.md).
 
 ## How to check it
 
@@ -77,3 +83,5 @@ sha256sum -c MANIFEST.sha256
 ```
 
 It needs Python 3.11 or later and [Pillow](build/requirements.txt), counts the comments again, finds each quotation of this page in the table and draws the card again. With `--papers FOLDER` and the program pdftotext it also finds every quotation on its page in the three letters. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).
+
+Another version of the card: [the line as a drawing](CARD_v2.png), [in words](ALT_v2.txt), [its program](build/draw_card_v2.py). Its circles are our drawing and measure nothing.

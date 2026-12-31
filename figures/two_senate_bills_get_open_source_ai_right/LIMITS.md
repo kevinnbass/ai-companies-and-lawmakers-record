@@ -14,4 +14,6 @@
 
 **"A twin."** Sections 2 and 4 of H.R. 10152 and S. 5896 are the same, word for word. A few words differ elsewhere, for example in the end date of the reports.
 
-**A measure in the drawing.** The size of the words and the length of the beam measure nothing: they don't say how strong either sentence is or how much support would come.
+**A picture of the printed bills.** The card sets the bills' words in our type. The line breaks and the yellow are ours. The three dots in the first passage stand for paragraphs (1) and (2) of section 10. In the bill a semicolon and "or" follow the first passage, and a colon with the six kinds of help follows the second.
+
+**A measure in the other version of the card.** In [that drawing](CARD_v2.png) the size of the words and the length of the beam measure nothing: they don't say how strong either sentence is or how much support would come.

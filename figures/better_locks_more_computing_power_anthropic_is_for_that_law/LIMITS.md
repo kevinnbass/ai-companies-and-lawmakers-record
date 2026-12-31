@@ -8,6 +8,6 @@
 
 **That Anthropic would pass, or that it is safer than others.** The numbers are its own, from its own essay, and the post says: "we know that our security needs to get much, much stronger in the near future." They don't compare it with another company.
 
-**The staircase.** It is our drawing of "ties the amount of available AI R&D compute to clear security milestones or standards". The number and height of the steps are made up; the sentence gives none. That a download stands on the lowest step is our conclusion for a test that asks for locked files. A test could ask for other things, too, and an open maker could climb with those.
+**The staircase on the second card.** It is our drawing of "ties the amount of available AI R&D compute to clear security milestones or standards". The number and height of the steps are made up; the sentence gives none. That a download stands on the lowest step is our conclusion for a test that asks for locked files. A test could ask for other things, too, and an open maker could climb with those.
 
 **"Backs a law"** means that Amodei is "broadly supportive" of legislation of this kind. There is no text of a law here.

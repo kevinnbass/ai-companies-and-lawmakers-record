@@ -71,6 +71,8 @@ def check(args):
         need((ROOT/link).is_file(), 'local link '+link)
     import draw_card
     need(plain(' '.join(draw_card.QUOTE)).strip('"') in ' '.join(plain(r['words']) for r in words), 'the quotation on the card')
+    for line in draw_card.PASSAGE:
+        need(any(r['words'] == line and r['place'] == 'page 11' for r in words), 'the passage on the card: '+line[:50])
     for name, im in draw_card.pictures():
         with Image.open(ROOT/name) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: '+name)

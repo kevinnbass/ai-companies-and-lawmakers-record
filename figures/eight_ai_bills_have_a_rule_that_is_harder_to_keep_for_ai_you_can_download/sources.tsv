@@ -1,0 +1,27 @@
+paper	address	file	day	sha256
+Table, the eight bills	tables/the_bills.tsv	the_bills.tsv	2026-12-30	2213b94e9be3b9a455d1064c374bc8db106df885136bca4938ed034cfbd79be0
+Status file, H.R. 10152	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10152.xml	BSHR10152.xml	2026-12-30	b6d53ec37f005b6910a629b5ac44e898568f779c9a22697ef4358333365f2365
+Status file, H.R. 10538	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10538.xml	BSHR10538.xml	2026-12-30	e5d5e9402befdd0323aef582eaf73867edd4b3ea3531750d783d21f0377e6ddd
+Status file, H.R. 11453	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11453.xml	BSHR11453.xml	2026-12-30	edf93452541dd07acf98cea8076ecca3ec8717a51a21cadda8eab1b412acd4d3
+Status file, H.R. 9619	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9619.xml	BSHR9619.xml	2026-12-30	fe70ee12626ccc8d93edb288862aaacd0d4369d850d7738398759251097ca048
+Status file, H.R. 9925	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml	BSHR9925.xml	2026-12-30	92b6d60643574b10dca8f97975336b283b2659692f45b0d6e9ede7c537fd9ec3
+Status file, S. 2937	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2937.xml	BSS2937.xml	2026-12-30	652ff430765e33c039f8eea21452974ed4ad8d7d524a88492eab0e806e65e5f9
+Status file, S. 5471	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5471.xml	BSS5471.xml	2026-12-30	1a67d4cd2396293a9f3ae4b9d79f7606d2e3227f77e28b6bad84a7d7ff712e8e
+Status file, S. 5493	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5493.xml	BSS5493.xml	2026-12-30	527a1b8170fbfdc9a34a27efcd24f854695e93a588027f693d62d7b1c95800e2
+Status file, S. 5856	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5856.xml	BSS5856.xml	2026-12-30	81483db28bede596d14a49d3f17bbbb08628d925410895ece6b0d055b61385f8
+Status file, S. 5896	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml	BSS5896.xml	2026-12-30	2775d4112dffd7a181af2ae2eb45b35766384ffe9ec1f84ee8907316cff0b8d0
+Status file, S. 5953	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5953.xml	BSS5953.xml	2026-12-30	4c945ad70f0156b85941fdbff1ac47fd9f8a97f021d44886dcb23755be00e342
+Status file, S. 6004	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6004.xml	BSS6004.xml	2026-12-30	a68aa7311c9bf322c721bf81cc6329612a6c261b21b286d053d0183df0e817a8
+Text as introduced, H.R. 10152	https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/xml/BILLS-119hr10152ih.xml	HR10152.xml	2026-08-27	815fe7f45aeaf3ff9ab6defca9b1ffdec43df0cd39bfdbb06100e630ea9c818c
+Text as introduced, H.R. 10538	https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/xml/BILLS-119hr10538ih.xml	HR10538.xml	2026-09-24	0104ee1f26bcf7b894c1d3606633facd114b3e628659e38537a412db4a284021
+Text as introduced, H.R. 11453	https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/xml/BILLS-119hr11453ih.xml	HR11453.xml	2026-12-15	68af6fe3a5957c901156455e0eb71e9d7792075237d7366b5475da7562be0146
+Text as introduced, H.R. 9619	https://www.govinfo.gov/content/pkg/BILLS-119hr9619ih/xml/BILLS-119hr9619ih.xml	HR9619.xml	2026-07-09	1bea3ac878c5c5a8bee65d6ca2227ee3047e706355037f02edbbab9727e5aabb
+Text as introduced, H.R. 9925	https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/xml/BILLS-119hr9925ih.xml	HR9925.xml	2026-07-23	6dbe3a958f11bdb623dbdd0759ad38da27fe1c32eb220755c898dbbb4c7c9a9f
+Text as introduced, S. 2937	https://www.govinfo.gov/content/pkg/BILLS-119s2937is/xml/BILLS-119s2937is.xml	S2937.xml	2025-09-29	ea7188601cf8da8544d272f2e880d2cf4ad166fc3a9f48519043b16d34068ac5
+Text as introduced, S. 5471	https://www.govinfo.gov/content/pkg/BILLS-119s5471is/xml/BILLS-119s5471is.xml	S5471.xml	2026-09-23	f18d64d2d4e7e7cbebd29896246f5a97b240f1b1686caf9346334632590cd5f5
+Text as introduced, S. 5493	https://www.govinfo.gov/content/pkg/BILLS-119s5493is/xml/BILLS-119s5493is.xml	S5493.xml	2026-09-23	f9aa51a990e7340188e01f26392b904dd77d0403b9b558b4ab9080dab2c4aa1c
+Text as introduced, S. 5856	https://www.govinfo.gov/content/pkg/BILLS-119s5856is/xml/BILLS-119s5856is.xml	S5856.xml	2026-12-03	9d562c63e87e4dbc0108732281870d4652c213e96eaf2d7006418ce08544c1c1
+Text as introduced, S. 5896	https://www.govinfo.gov/content/pkg/BILLS-119s5896is/xml/BILLS-119s5896is.xml	S5896.xml	2026-12-10	372a6cd8208956ef3d33d0de3bd991cd24d28ff3b057f420a6cf5a46e77cfe86
+Text as introduced, S. 5953	https://www.govinfo.gov/content/pkg/BILLS-119s5953is/xml/BILLS-119s5953is.xml	S5953.xml	2026-12-14	2277beea6ca1a58608abf5d9264aa719edb857375ead45fa195507191c32034d
+Text as introduced, S. 6004	https://www.govinfo.gov/content/pkg/BILLS-119s6004is/xml/BILLS-119s6004is.xml	S6004.xml	2026-12-16	1d9d9c4036bdc5b6d8bf5c23caeb46c2bf37638336ac3ef90285fce11cc49a5a
+UK AI Security Institute, how far behind are open models	https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber	UK.html	2026-07-17	0c6c6e15125fbde2dfeffd085f7c61f8727520d77fec203ca50c24060dc21067

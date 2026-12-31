@@ -1,6 +1,6 @@
 # A top Democrat warned California about AI kill switches. Now they’re back.
 
-![An arch of black stones whose rust-red keystone, marked “the AI,” is being pulled out. In its opening stands Rep. Zoe Lofgren's sentence of August 2024 on building a product around an AI system. Above it, the new California bill of December 2026.](CARD.png)
+![Nine printed lines from page 2 of Rep. Zoe Lofgren's letter of August 7, 2024. One sentence is marked yellow: that no entrepreneur would want to build a product around an AI system if the developer could pull the plug at any time. Under them, smaller, a line of California's new bill SB 13, with the words on shutting down and containing marked.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -71,4 +71,6 @@ It needs Python 3.11 or later and [Pillow](build/requirements.txt), finds each q
 python3 -IB build/draw_card.py --write
 ```
 
-It writes the card and both previews. The sentence in the arch comes from [the table of quotations](tables/the_words.tsv), the letters from the fonts in `build/fonts`.
+It writes the card and both previews. [The passage of the letter](build/crops/letter_page2.png) is a cut-out from page 2 of the PDF, nine whole lines at 432 dots an inch; only the yellow is ours. The PDF names the typeface Times New Roman without bringing it along, so every computer shows its own closest one. The words of SB 13 come from [the table of quotations](tables/the_words.tsv) and are set in our type, with our line breaks, from the fonts in `build/fonts`. The three dots at their end stand for the rest of the sentence, which takes in AI systems that work on improving AI.
+
+Another version of the card: [an arch with its keystone pulled out](CARD_v2.png), [in words](ALT_v2.txt), [its program](build/draw_card_v2.py).

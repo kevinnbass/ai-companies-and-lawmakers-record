@@ -1,6 +1,6 @@
 # What this page does not show
 
-**A measurement.** The card is a drawing: the size of the black field, the length of the line and the empty space on the left measure nothing.
+**The whole page of the report.** The card shows eleven lines of page 45 and five of page 36, cut at whole lines, so the last sentence of each runs on in the report. The yellow is ours. Read the pages around them in [the report](https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf).
 
 **A plan.** The page shows one option in one report. It does not show that anybody in the government worked on it, and the report did not recommend it.
 

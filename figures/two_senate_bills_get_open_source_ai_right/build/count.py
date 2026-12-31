@@ -40,6 +40,8 @@ def bill(p):
 
 
 def check(args):
+    import draw_card
+    import draw_card_v2
     two, more, src = rows(T/'the_two_sentences.tsv'), rows(T/'what_each_bill_would_do.tsv'), rows(ROOT/'sources.tsv')
     need([r['bill'] for r in two] == list(STATUS), 'the three bills')
     need(all(r['marked'] in r['words'] for r in two), 'marked words')
@@ -48,6 +50,7 @@ def check(args):
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith('# Two Senate bills get open-source AI right\n') and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
     for r in two:
+        need(r['bill'].startswith('H.R.') or draw_card.who(r) in alt, 'sponsors not in the alt text: '+r['bill'])
         need(r['words'] in page and r['words'] in alt and r['address'] in page, 'not on the page: '+r['bill'])
     if args.papers:
         text = {f: bill(args.papers/f) for f in {r['file'] for r in two+more}}
@@ -84,15 +87,14 @@ def check(args):
             need(digest(T/r['file']) == r['sha256'], r['file'])
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
-    import draw_card
-    for name, im in draw_card.pictures():
+    for name, im in [*draw_card.pictures(), *draw_card_v2.pictures()]:
         with Image.open(ROOT/name) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: '+name)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, n = line.split('  ', 1)
         need(digest(ROOT/n) == h, n)
     print('Two Senate bills, one House twin, six kinds of help.')
-    print('Card, previews and manifest match.')
+    print('Card, other version, previews and manifest match.')
     print('count: PASS')
 
 

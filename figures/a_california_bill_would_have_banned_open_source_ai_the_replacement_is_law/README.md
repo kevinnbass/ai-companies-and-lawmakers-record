@@ -1,6 +1,6 @@
 # California can sue you for $5,000 a day if the AI you built doesn't mark its pictures
 
-![The law's own words on who must add the mark, set very large: "a person that creates, codes, or otherwise produces a generative artificial intelligence system that has over 1,000,000 monthly visitors or users and is publicly accessible within the geographic boundaries of the state". The words "has over 1,000,000 monthly visitors or users and" are red and struck through: they went out on September 30, 2026.](CARD.png)
+![Three parts. Above, the number of monthly users an AI needs before the law reaches its maker: 1,000,000 until September 30, 2026, then none. In the middle, a passage of the Senate's analysis of April 2026: the duty should "also fall on those who download and modify open-source systems." Below, a passage of the Assembly's analysis of April 2024 on a harder bill that never became law: it was "effectively banning the release of open-source GenAI systems in California."](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -44,4 +44,8 @@ The Assembly's staff in 2024, on what a ban would have done: "Banning the use of
 
 ## How to check it
 
-`python3 -B build/count.py --check` compares the table, the page and every pixel of the card. The bills and analyses are on the Legislature's site under the addresses above. For the older versions of AB 3211 choose the version of March 21 or April 18, 2024 there. The struck words on the card are the difference between the law of 2024 and the law of 2026 in the table; `build/draw_card.py` works it out and stops if anything else differs. The two staff passages are saved in `pages/`, cut out of the staff's own files as the Legislature publishes them.
+`python3 -B build/count.py --check` compares the table, the page and every pixel of the card. The bills and analyses are on the Legislature's site under the addresses above. For the older versions of AB 3211 choose the version of March 21 or April 18, 2024 there. The two passages on the card are cut out of the staff's own files as the Legislature publishes them.
+
+## Another version of the card
+
+[CARD_v2.png](CARD_v2.png) shows the law's own sentence with the million struck out, with its words in [ALT_v2.txt](ALT_v2.txt). The red line is our marking. The program is [build/draw_card_v2.py](build/draw_card_v2.py).

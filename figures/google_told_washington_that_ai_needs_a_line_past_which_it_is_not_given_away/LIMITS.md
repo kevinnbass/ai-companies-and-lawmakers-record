@@ -1,6 +1,10 @@
 # What this page does not show
 
-**A measurement.** The circles stand for no particular models: their number, their sizes and the place of the line are our drawing, "larger" means more risk and not a bigger model, and Google's letter puts no number on the line.
+**The page as it lies in the letter.** The card shows one sentence of page 17 in the letter's own print, but in shorter lines, so that it can be read on a phone. The line breaks and the yellow are ours. The sentence begins in the middle of a line, and [the four lines as they stand](build/google_page_17.png) are here, too.
+
+**A number for the line.** Google's letter puts none on it.
+
+**A vote on Google's sentence.** The 243 people wrote in the same docket. They weren't asked about Google's letter. Google itself isn't counted under "a binding limit". The card's "other 55" are the 49 people with no clear side and the six under "wait, or be ready".
 
 **A ban.** Google's letter doesn't ask the government to forbid open models. It says that labs and experts should consult with governments on thresholds, "including thresholds beyond which the model weights should not be openly shared."
 

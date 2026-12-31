@@ -1,6 +1,8 @@
 # What this page does not show
 
-**A measurement.** The arch is a picture of Lofgren's sentence; the number and size of its stones and how far the keystone is out stand for no number, and no product is shown to have failed.
+**The whole letter.** The card shows nine lines of three pages. The first and the last line are cut in the middle of a sentence, and the yellow is ours. No product is shown to have failed.
+
+**That the kill switch of 2024 reached every copy.** The version of SB 1047 in force on the day of the letter counted copies only if the developer controlled them. The card doesn't say so; [the page does](README.md).
 
 **A word of Lofgren's on the new bill.** The letter is from August 7, 2024 and is about SB 1047. What Lofgren thinks of SB 13 isn't on this page.
 

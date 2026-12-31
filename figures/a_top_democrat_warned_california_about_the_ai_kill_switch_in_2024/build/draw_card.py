@@ -1,22 +1,22 @@
-"""Draws CARD.png and two previews: an arch, the product built around an AI, whose keystone, the AI, is pulled out.
-python3 -IB build/draw_card.py --write   The sentence in the arch comes from tables/the_words.tsv, the fonts from build/fonts."""
-import csv, math, sys
+"""Draws CARD.png and two previews: nine printed lines of a letter of 2024, one sentence marked, and under them a line of the new bill.
+python3 -IB build/draw_card.py --write   The letter is build/crops/letter_page2.png, cut from page 2 of the PDF; the bill's words come from tables/the_words.tsv."""
+import csv, sys
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
-W, H, L, R = 3000, 3300, 130, 2870
-PAPER, INK, SEC, MUTED, RUST = '#faf9f5', '#141413', '#4a4843', '#77736a', '#9a3e20'
-TITLE = ('A top Democrat warned California', 'about AI kill switches.', 'Now they’re back.')
-UNDER = ('In December 2026 another Democrat, State Senator Jerry McNerney,',
-         'brought a bill: makers of the biggest AI models would need an emergency shutdown plan.')
-SENTENCE = ('No entrepreneur', 'would want to build', 'a product around', 'an AI system', 'if the developer could', 'pull the plug', 'at any time.')
-HOT = 5                              # from this line on the sentence is rust, like the stone
-WHO = 'Rep. Zoe Lofgren, letter of August 7, 2024'
-STONE = 'the AI'
-FOOT = 'The letter is about SB 1047, vetoed in 2024, and not about SB 13, the new bill. SB 13 doesn’t say if it means copies that others run.'
-CX, CY = W//2, 2700                  # middle of the arch, height of its spring line
-OUT, IN, N, LIFT = R-W//2, 980, 13, 330  # outer and inner radius, stones, how far the keystone is out
-PIER, JOINT = 262, 14                # height of the two feet, width of the joints
+W, L, R = 3000, 87, 2913
+PAPER, INK, SEC, MUTED, EDGE, YELLOW = '#faf9f5', '#141413', '#4a4843', '#706c64', '#a39b8b', '#ffe27a'
+TITLE = ('A top Democrat warned California', 'about AI kill switches. Now they’re back.')
+UNDER = 'Rep. Zoe Lofgren, top Democrat on the House science committee, letter of August 7, 2024'
+LAW = 'The new bill, SB 13, by State Senator Jerry McNerney, a Democrat, December 7, 2026'
+BILL = ('A frontier developer shall create and maintain a risk containment protocol that', 'enables it to shut down and contain its frontier models in an emergency')
+HOT = 'shut down and contain'
+FOOT = ('The letter is about SB 1047, vetoed in 2024, not about SB 13. SB 13 doesn’t say if it means copies that others run.',
+        'Letter to State Senator Scott Wiener, page 2. SB 13, section 8898.11(a), set in our type.')
+# the cut: its left and top edge on the page in points of the PDF, and pixels a point
+X0, Y0, K = 70, 216.4, 6
+SENTENCE = 'No entrepreneur would want to build a product around an AI system if the developer could pull the plug at any time.'
+MARKS = ((288.6, 291.0, 518, 305.3), (70.4, 305.3, 402.2, 319.6))   # where that sentence stands: left, top, right, bottom
 
 
 def font(n, w, serif=False):
@@ -25,61 +25,47 @@ def font(n, w, serif=False):
     return f
 
 
-def stones(k=4):
-    """the arch, drawn k times as large and made small again for clean edges"""
-    im = Image.new('RGB', (W, H), PAPER)
-    for color in (INK, RUST):
-        m = Image.new('L', (W*k, H*k), 0)
-        g = ImageDraw.Draw(m)
-        for i in range(N):
-            key = i == N//2
-            if key != (color == RUST):
-                continue
-            up = LIFT if key else 0
-            a, b = math.pi*i/N, math.pi*(i+1)/N
-            p = []
-            for r, back in ((OUT, False), (IN, True)):
-                d = math.asin(JOINT/2/r)     # joints of one width from the inside to the outside
-                arc = [a+d+(b-a-2*d)*j/180 for j in range(181)]
-                p += [(k*(CX-r*math.cos(t)), k*(CY-up-r*math.sin(t))) for t in (arc[::-1] if back else arc)]
-            g.polygon(p, fill=255)
-        if color == INK:
-            for x in (CX-OUT, CX+IN):
-                g.rectangle((k*x, k*(CY+JOINT//2), k*(x+OUT-IN)-1, k*(CY+PIER)-1), fill=255)
-        im.paste(color, (0, 0), m.resize((W, H), Image.Resampling.LANCZOS))
-    return im
-
-
 def draw():
     with (ROOT/'tables/the_words.tsv').open(encoding='utf8', newline='') as f:
-        if ' '.join(SENTENCE) not in [r['words'] for r in csv.DictReader(f, delimiter='\t') if 'page 2' in r['place']]:
-            raise ValueError('the sentence is not in the table')
-    im = stones()
+        words = [(r['place'], r['words']) for r in csv.DictReader(f, delimiter='\t')]
+    for place, s in (('page 2', SENTENCE), ('8898.11(a)', ' '.join(BILL))):
+        if not any(place in p and s in w for p, w in words):
+            raise ValueError('not in the table: '+s)
+    im = Image.new('RGB', (W, 3600), PAPER)
     g = ImageDraw.Draw(im)
-    boxes = []
 
-    def text(x, y, s, n, w, c, serif=False, align='l'):
+    def text(y, s, n, w, c, serif=False):
         f = font(n, w, serif)
-        b = g.textbbox((x, y), s, font=f, anchor=align+'s')
-        if n < 44 or b[0] < L-20 or b[2] > R+4 or b[3] > H-60:
-            raise ValueError(f'out of bounds {s} {b}')
-        if any(b[2] > o[0] and b[0] < o[2] and b[3] > o[1] and b[1] < o[3] for o in boxes):
-            raise ValueError('overlap '+s)
-        boxes.append(b)
-        g.text((x, y), s, font=f, anchor=align+'s', fill=c)
+        if n < 44 or g.textbbox((L, y), s, font=f, anchor='ls')[2] > R:
+            raise ValueError('too small or too wide: '+s)
+        g.text((L, y), s, font=f, anchor='ls', fill=c)
 
-    text(L, 270, TITLE[0], 172, 650, INK, True)
-    text(L, 460, TITLE[1], 172, 650, INK, True)
-    text(L, 650, TITLE[2], 172, 650, RUST, True)
-    for i, s in enumerate(UNDER):
-        text(L, 780+i*88, s, 66, 450, SEC)
-    for i, s in enumerate(SENTENCE):
-        s = ('“' if i == 0 else '')+s+('”' if i == len(SENTENCE)-1 else '')
-        text(CX, 2010+i*135, s, 132, 540, RUST if i >= HOT else INK, True, 'm')
-    text(CX, CY+PIER, WHO, 54, 450, SEC, align='m')
-    text(L, H-110, FOOT, 46, 450, MUTED)
-    text(CX+230, CY-LIFT-OUT+225, STONE, 132, 600, RUST, True)
-    return im
+    text(178, TITLE[0], 150, 650, INK, True)
+    text(344, TITLE[1], 150, 650, INK, True)
+    text(444, UNDER, 58, 560, SEC)
+    # the printed letter, a strip of the page from edge to edge
+    with Image.open(ROOT/'build/crops/letter_page2.png') as c:
+        c = c.convert('RGB')
+    m = Image.new('RGB', c.size, 'white')
+    d = ImageDraw.Draw(m)
+    for a, t, b, u in MARKS:
+        d.rectangle([round(v) for v in ((a-X0)*K, (t-Y0)*K, (b-X0)*K, (u-Y0)*K-1)], fill=YELLOW)
+    y, pad = 490, 96
+    end = y+c.height+2*pad
+    g.rectangle((0, y, W, end), fill='white')
+    im.paste(ImageChops.multiply(c, m), (L-12, y+pad))
+    for z in (y, end):
+        g.line((0, z, W, z), fill=EDGE, width=4)
+    y = end+94
+    text(y, LAW, 54, 720, INK)
+    f = font(74, 480, True)
+    at = L+g.textlength(BILL[1][:BILL[1].index(HOT)], font=f)
+    g.rectangle((at-8, y+184-62, at+g.textlength(HOT, font=f)+8, y+184+22), fill=YELLOW)
+    text(y+92, '“'+BILL[0], 74, 480, INK, True)
+    text(y+184, BILL[1]+' …”', 74, 480, INK, True)
+    text(y+288, FOOT[0], 46, 450, MUTED)
+    text(y+348, FOOT[1], 46, 450, MUTED)
+    return im.crop((0, 0, W, y+406))
 
 
 def pictures():
