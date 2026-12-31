@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### 243 of 1,347 AI duties hit open models harder. 79 go easier.
+
+![One square for each of 1,347 duties in AI laws, bills, drafts, proposals and company practices. 10 could stop the release of an open model and say so. 243 are harder for open models. 79 are easier or exempt them. 949 make no difference. 66 are unclear.](figures/243_of_1347_ai_duties_hit_open_models_harder_79_go_easier/CARD.png)
+
+1,347 single duties out of AI laws, bills, older versions, drafts, proposals, recommendations and company practices, each held against an AI that you can download and own: 243 are harder on it, 79 easier or don't apply, 949 make no difference, 66 are unclear and 10 could stop a release under conditions. What speaks against a big reading: one reader coded it, none of the 10 is law, and some of the 243 can hold back a particular download without naming open models.
+
+Folder: [figures/243_of_1347_ai_duties_hit_open_models_harder_79_go_easier/](figures/243_of_1347_ai_duties_hit_open_models_harder_79_go_easier/) · [LIMITS](figures/243_of_1347_ai_duties_hit_open_models_harder_79_go_easier/LIMITS.md)
+
 ### Under a draft law, the most powerful AI could have to wait longer if you can download it than if you rent it
 
 ![Two bars on one scale. To sell you access: 30 days plus 15, 45 days. To let you download it: 30 days plus 15 plus 15 more, 60 days. Below them the draft's rule on the last 15 days, with two passages marked.](figures/ai_you_download_could_have_to_wait_longer_than_ai_you_rent_under_a_draft_law/CARD.png)
