@@ -16,7 +16,7 @@ https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file o
 https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2021-2022, the PACs counted (our copy)	84781ded35af97ca4af3be13a4459353bc43988d763a9e0828656c89786386f0
 https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC file of committee payments, 2023-2024, the PACs counted (our copy)	22c7c7b230fccf53bac691c6aaa8d9d29e258b48806662029c6c4b5bfeaa22f0
 https://www.fec.gov/data/browse-data/?tab=bulk-data	pulled 2026-12-30	FEC candidate numbers of members (our copy)	6724374d2f75ac84c982f2880977b657cfef20252dea3652e92c03c7f45fd347
-https://docquery.fec.gov/	2019-2026	PAC reports: the address stands in each row of tables/pac_payments.csv; the hash is that of the table	ca959dae1d036b6bd0c9c9456a155cf88ba318bd5a84d28d2f20cce9df88ab0a
+https://docquery.fec.gov/	2019-2026	PAC reports: the address stands in each row of tables/pac_payments.csv; the hash is that of the table	dff6874796d7e1e61b1570e6138d656573ee66ff3dc03a2661506715785f83e5
 https://www.cnn.com/interactive/2021/01/business/corporate-pac-suspensions/	2021-02-05	CNN survey of Fortune 500 companies on PAC gifts after Jan. 6, 2021: page and method	49f402eef53a896d71a18de31f39822cb37ad1e187373c1dce5935fb27f1a7c9
 https://www.cnn.com/interactive/2021/01/business/corporate-pac-suspensions/js/corp-donations-objectors.js?v=050221418	2021-02-05	the answers: Micron, all candidates for Congress, indefinitely; Applied Materials, all federal candidates, six months or less; Hewlett Packard Enterprise, undecided; Texas Instruments, Google, Microsoft, objectors, through the 2022 election	dfe2491693c66ea7b07552eacc2e42ab73306c95077ed778bf0fa93787543a52
 https://docquery.fec.gov/dcdev/posted/1589447.fec	2022	Intel PAC report: C00350520, Issa for Congress, is Darrell Issa, H0CA48024	
@@ -30,6 +30,26 @@ https://docquery.fec.gov/dcdev/posted/1374607.fec	2019	Intel PAC report: the sam
 https://docquery.fec.gov/dcdev/posted/1455665.fec	2020	Intel PAC report: the same	f108ff2513c29358556fcce50197a8353c56296b58d27dd2099d789d0f8d0b1c
 https://docquery.fec.gov/dcdev/posted/1530803.fec	2021	Intel PAC report: the same; $15,000 to the House Republicans' committee	adff6f5c4b69a1c5dd9bd87d00106a5e5f69e66c882eb2967c0cb3dc5c074233
 https://docquery.fec.gov/dcdev/posted/1423808.fec	2020	Oracle PAC report: Marco Rubio for US Senate	7277def12a6f367f2bca2adfd3174b89160c3b0a8ef278284dd381102cfb21e4
-https://docquery.fec.gov/dcdev/posted/1327923.fec	2019-04	Samsung PAC report: Tim Scott for Senate, C00540302	952e6ee3e2adda06f96347f46a7042ae2f32a72934e8625d137b23e91de15ed0
+https://docquery.fec.gov/dcdev/posted/1327923.fec	2019-04	Samsung PAC report: Tim Scott for Senate, C00540302; the receivers’ reports say otherwise, see 1339176	952e6ee3e2adda06f96347f46a7042ae2f32a72934e8625d137b23e91de15ed0
 https://docquery.fec.gov/dcdev/posted/1444699.fec	2020	SpaceX PAC report: Jackie Speier; Alan Bergman	4a967f9b96c66e1c492ab3c2e1d213899576ca996b1cd6679e5ef17067bc3eb5
 https://docquery.fec.gov/dcdev/posted/1530116.fec	2021	SpaceX PAC report: Crenshaw for Congress Campaign	84c9bb22ba4251f6973bccf6d74293fa88a9c4abb8b04362002cb405b187439d
+https://docquery.fec.gov/dcdev/posted/1326026.fec	2019-04	Buck for Colorado, C00573378: Intel’s PAC, $5,000, March 4, 2019	7ab9c6cdfef8a3cdc1d9c3de56199598487b1c9a8b9fd79a456915cf3339a5c5
+https://docquery.fec.gov/dcdev/posted/1340280.fec	2019-07	Buck for Colorado: Intel’s PAC, $3,000, May 31, 2019	583b0276150cca8490b4785c15a6933a20b511a27aa3f1d9195280e343c52273
+https://docquery.fec.gov/dcdev/posted/1378485.fec	2020-01	Buck for Colorado: Intel’s PAC, $1,000, Dec. 31, 2019	9031cc66c4326ab9226cb567e10bf212131ac8c3be4a01b45d91d4dfbd71fabb
+https://docquery.fec.gov/dcdev/posted/1478774.fec	2020-12	Buck for Colorado: Intel’s PAC, $1,000, Nov. 2, 2020	6003b0e77dfaf7d650513983fc277e68209a5d3cc54a5de442e7e2a8c9f4111c
+https://docquery.fec.gov/dcdev/posted/1543387.fec	2021-10	Buck for Colorado: Intel’s PAC, two gifts of $5,000, primary and general, July 21, 2021	12b2b4e724dc1f089392e028016e653c7a336fc76c363c939eb6555a976fa84e
+https://docquery.fec.gov/dcdev/posted/1422766.fec	2020-07	Marco Rubio for Senate, C00620518: Oracle’s PAC, $1,500, June 29, 2020	fc4fe78991a34f6b774c9809c0c932038631da953a5d2c4645c241a2386017c2
+https://docquery.fec.gov/dcdev/posted/1452185.fec	2020-10	Jackie Speier for Congress, C00443705: SpaceX’s PAC, $5,000, Sept. 8, 2020	974854d8fba45f8fdb8e32814d1de3bab690c5d2b409539177c0937bd9ef8224
+https://docquery.fec.gov/dcdev/posted/1541485.fec	2021-10	BergmanforCongress, C00614214 (Jack Bergman): SpaceX’s PAC, $2,000, Sept. 30, 2020	f43e27b374b3c7efb984d60c5d9810eceecb71f0811f66a906bef0170da2e611
+https://docquery.fec.gov/dcdev/posted/1555574.fec	2022-01	Dan Crenshaw for Congress, C00660795: SpaceX’s PAC, $2,500, June 29, 2021	398c85ca8e1d1b3814ff5e1bc870b4bfbdd8a30e06c636c86c13a42fda030bd0
+https://docquery.fec.gov/dcdev/posted/1339176.fec	2019-07	Tomorrow Is Meaningful PAC, C00495887 (Tim Scott’s leadership PAC): Samsung’s PAC, $5,000, March 20, 2019	b80c987ccafd881ff4e734c551a224c2993fed1840d5f72ef31b8df5c26c5b0d
+https://docquery.fec.gov/dcdev/posted/1324835.fec	2019-04	Tim Scott for Senate, January to March 2019: no gift of Samsung’s PAC	6a52d81f010454c86e59a479ea4cbc9c922e2ed6543a2acc488f568e48dc43d4
+https://docquery.fec.gov/dcdev/posted/1339184.fec	2019-07	Tim Scott for Senate, April to June 2019: no gift of Samsung’s PAC	c6b9cd2d14296ff783c270b2bc21ac937c2c7506b85d2d96b7ef0b8f1507406f
+https://docquery.fec.gov/dcdev/posted/1611820.fec	2022-07	Crapo Victory Committee, C00649574: Intel’s PAC, $2,500, June 30, 2022	935b7f316b398552a57e9e73e1e5e721067153ae569ea4f2a305ec3fbbee8b70
+https://docquery.fec.gov/dcdev/posted/1719511.fec	2023-07	Rosen for Nevada: transfer of Jacky Rosen Victory Fund, C00772517, with Intel’s PAC behind it	6b7c23720468d4e211a1ae3c13ff9db2facb1d0539ad54076e7b909d6a6098f3
+https://docquery.fec.gov/dcdev/posted/1725567.fec	2023-07	Pete Aguilar for Congress: transfer of Aguilar Leadership Fund, C00747840, with Intel’s PAC behind it	d89167a1556d1d55b862e4e11895a059f435d2d0f48f8e35911dbb909947e56e
+https://docquery.fec.gov/dcdev/posted/1566370.fec	2022-01	PAC for America, C00772434: Qualcomm’s PAC, $5,000, Dec. 14, 2021	9fee19f6dffa50a4cc626047ff7573372b22bdaef6c18edb933a916da6d0274a
+https://docquery.fec.gov/dcdev/posted/1612227.fec	2022-07	McConnell for the Majority, C00548651: Infineon’s PAC, $2,500	91629fea9906536665edeac7f208014d2477ca68527be9b154dcbaf603100ae6
+https://docquery.fec.gov/dcdev/posted/1729857.fec	2023-10	Johnson for Congress, C00476820 (Bill Johnson, Ohio): Infineon’s PAC, $500, Aug. 25, 2023	ee8d9fef556f804cba67933b5bc7877ca137d67ffa34b77630d7e75e97dc2562
+https://docquery.fec.gov/dcdev/posted/1872015.fec	2025-01	Ted Budd for Senate, C00614776: Cisco’s PAC, $2,500, Oct. 14, 2024	ea8034f4d7a2867e43cdc66895b61b9f993fcbc0516c2df10de4b3c5b6200f5e
+https://docquery.fec.gov/dcdev/posted/1825996.fec	2024-10	Wicker Victory Committee, C00572099: SpaceX’s PAC, $15,000, Sept. 30, 2024	c1106d66357d69faf61f2ffd3a742418ecb1243b228fb1ba2e51f628793f0bb9
