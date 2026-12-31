@@ -1,0 +1,24 @@
+who	file	where	shows	exact_words
+California	CA_SB53_2025-09-29_law.xml	22757.11(c)(1)	the size	the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property
+California	CA_SB53.html	22757.11(c)(2)	what does not count	does not include a foreseeable and material risk from any of the following
+California	CA_SB53.html	22757.11(c)(2)(B)	what does not count	Lawful activity of the federal government.
+California	CA_SB53_2025-09-29_law.xml	22757.12(a)(3)	what a company must publish	Applying mitigations to address the potential for catastrophic risks
+New York	NY_S8828.pdf	pages 2 and 3	the size	injury to, more than fifty people or more than one billion dollars in damage to, or loss of, property
+New York	NY_S8828.pdf	page 3	what does not count	"Catastrophic risk" does not include a foreseeable and material risk from any of the following
+New York	NY_S8828.pdf	page 3	what does not count	lawful activity of the federal government
+New York	NY_S8828.pdf	section 1421	what a company must publish	applying mitigations to address the potential for catastrophic risks
+Connecticut	CT_PA26-15.pdf	page 3	the size	more than fifty individuals, or more than one billion dollars in damage to covered property, or the loss of more than one billion dollars of covered property
+Connecticut	CT_PA26-15.pdf	page 3	what does not count	does not include any foreseeable and material
+Connecticut	CT_PA26-15.pdf	page 4	what does not count	any lawful activity of the federal government
+Illinois	IL_PA104-0538.pdf	page 1	the size	more than 50 people or more than $1,000,000,000 in damage to, or loss of, property
+Illinois	IL_PA104-0538.pdf	page 2	what does not count	"Catastrophic risk" does not include a foreseeable and material risk from any of the following
+Illinois	IL_PA104-0538.pdf	page 2	what does not count	lawful activity of the federal government
+Illinois	IL_PA104-0538.pdf	section 10	what a company must publish	applying mitigations to address the potential for catastrophic risks
+California	CA_SB53_history.dat	September 5, 2025	the days	2025-09-05 00:00:00 `Read third time and amended.`
+California	CA_SB53_history.dat	September 13, 2025	the days	`Assembly amendments concurred in. (Ayes 29. Noes 8.
+California	CA_SB53_committee_2025-09-11.docx	the summary	why it was changed	To address opposition concerns, the bill has since been narrowed in several significant ways
+California	CA_SB53_committee_2025-09-11.docx	the summary	why it was changed	and lawful activity of the federal government.
+California	CA_SB53_2025-09-29_law.xml	section 5(d)	the other line on Washington	This act shall not apply to the extent that it strictly conflicts with the terms of a contract between a federal government entity and a frontier developer.
+California	CA_SB53_2025-09-02.xml	section 5(d)	the other line on Washington	This act shall not apply to the extent that it strictly conflicts with the terms of a contract between a federal government entity and a large developer.
+Louisiana	LA_SB474_original.txt	page 3	the bill that went further	Lawful activity of the state or federal government.
+Supreme Court	SCOTUS_21-404.html	opinion, part III	against	state laws that either regulate the United States directly or discriminate against the Federal Government or its contractors

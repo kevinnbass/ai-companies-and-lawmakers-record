@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Four AI laws: what Washington lawfully does isn't a "catastrophic risk"
+
+![Lines cut from the four laws, one under the other. Marked yellow in all four: "does not include" and "lawful activity of the federal government".](figures/four_ai_laws_do_not_count_lawful_federal_activity_as_a_catastrophic_risk/CARD.png)
+
+California, New York, Connecticut and Illinois have laws on catastrophes from the strongest AI: more than 50 people dead or badly hurt, or over $1 billion in damage. All four leave "lawful activity of the federal government" out of what counts as a "catastrophic risk", and 27 of 55 state bills in 12 states carry the line. Against it: the Supreme Court says that states can't regulate the federal government directly, and unlawful federal activity isn't left out.
+
+Folder: [figures/four_ai_laws_do_not_count_lawful_federal_activity_as_a_catastrophic_risk/](figures/four_ai_laws_do_not_count_lawful_federal_activity_as_a_catastrophic_risk/) · [LIMITS](figures/four_ai_laws_do_not_count_lawful_federal_activity_as_a_catastrophic_risk/LIMITS.md)
+
 ### Anthropic locked up its hacking AI. 148 days later, China's was downloadable.
 
 ![Two rows of ten squares: Claude Mythos 5 got all the way through a British test network in 2 of 10 tries, Kimi K3.1 Pro in 3 of 10. Below them a line of 148 days from June 9 to November 4, 2026. Below that the testers' sentence, marked yellow: "the capabilities at the frontier in June 2026 are now openly available".](figures/anthropic_locked_up_its_hacking_ai_148_days_later_chinas_was_downloadable/CARD.png)

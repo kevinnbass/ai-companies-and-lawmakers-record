@@ -1,0 +1,14 @@
+file	what	address	sha256
+CA_SB53.html	California, SB 53 as signed, in the CalCompute Research Library	https://research.californiacompute.org/raw/legislative/sb-53-chaptered-2025-09-29/	0b9c26c2fc10b278c5543bb657c69fb67a12b24265d23e3ec372244372996230
+CA_SB53_2025-09-02.xml	California, SB 53, version of September 2, 2025, from the Legislature's bulk file (pubinfo_2025.zip)	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	b28b48ef5b53090b534ccf3f843a5cd8690eb0cc3c7ca39180d127befc98184e
+CA_SB53_2025-09-05.xml	California, SB 53, version of September 5, 2025, from the Legislature's bulk file	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	92da975d3d7d81b904145a9ec4745a94699f12b2ac86e91c166d9edd5bddcd20
+CA_SB53_2025-09-29_law.xml	California, SB 53 as signed on September 29, 2025, from the Legislature's bulk file	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c
+CA_SB53_history.dat	California, history of SB 53, from the Legislature's bulk file	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	f17aa996a3746e9da77ce7f37c1ea446b5f30a0754b27e4c5d4c90bb04b70fcd
+CA_SB53_committee_2025-09-11.docx	California Assembly, Committee on Privacy and Consumer Protection, report on SB 53 for the hearing of September 11, 2025	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB53	33806e07379c7fb13135076bbb6862deae43cc168401bbe4d1b17520d37d0663
+NY_S8828.pdf	New York, S 8828, signed March 27, 2026, chapter 96	https://legislation.nysenate.gov/pdf/bills/2025/S8828	06a66ecc292506c8403b3e2fbb4b91b5774642d97f8c0d84d35a722dea789065
+NY_S8828_history.html	New York, S 8828, history of the bill	https://nyassembly.gov/leg/?bn=S08828&term=2025	6d46c12472927b42577135f0dbca57da3c090990298ac9f15f7303d6347cb7d7
+IL_PA104-0538.pdf	Illinois, Public Act 104-0538 (SB 315), signed July 6, 2026	https://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf	f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f
+IL_SB315_history.html	Illinois, SB 315, history of the bill	https://ilga.gov/Legislation/BillStatus?DocNum=315&GAID=18&DocTypeID=SB&LegId=157797&SessionID=114	cf733752caa614dd2f7d5018aeeeb680e2aad3613edc61d15e5787101ff9b200
+CT_PA26-15.pdf	Connecticut, Public Act 26-15 (SB 5), signed May 27, 2026	https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF	98052c119778bff6d594a94c4a9f927f75212a2d814cf27afcf30d9274c11fbf
+LA_SB474_original.txt	Louisiana, SB 474 of 2026, original text	https://www.legis.la.gov/Legis/BillInfo.aspx?i=251408	b0ad7aa95206401282e40619155cd927fa33595d2fbdf1cf1f674a215860fbfb
+SCOTUS_21-404.html	Supreme Court, United States v. Washington, No. 21-404, June 21, 2022	https://www.law.cornell.edu/supremecourt/text/21-404	df7c59a24c56eb8b6a5fd33cb20252fbc4f129da99ec7e8dccd74c04d1158e88
