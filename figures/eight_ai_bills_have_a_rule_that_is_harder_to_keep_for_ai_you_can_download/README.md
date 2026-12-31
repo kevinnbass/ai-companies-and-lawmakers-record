@@ -2,6 +2,12 @@
 
 ![A list of the eight bills. Each row has the number of the bill, its sponsor with the party, and a few words of one rule, the key words marked yellow.](CARD.png)
 
+**A second card, one point only:**
+
+![Eight AI bills are harder on AI that you download](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 Open-source AI, also called an open model, is AI whose file, the model weights, anybody can download and run. Other AI stays on the company's servers, and people rent it.

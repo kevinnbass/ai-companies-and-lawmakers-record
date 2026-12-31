@@ -1,0 +1,4 @@
+Anthropic backs a law that could hold back AI you can download.
+CEO Dario Amodei on X, December 30, 2026
+In plain words: better locks, more computing power. An AI you can download isn't locked up: "Anthropic is also broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards, as a way of incentivizing stronger security across the industry." Marked yellow: "ties the amount of available AI R&D compute to clear security milestones".
+What it means for downloads is our conclusion. He names no bill, and in November wanted such rules only for companies at or near the front. A security test could also ask for things that an open model can meet. Anthropic says it has never advocated for a ban on open models. Set in our type. The yellow is ours.

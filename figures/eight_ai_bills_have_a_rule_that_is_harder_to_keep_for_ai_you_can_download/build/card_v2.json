@@ -1,0 +1,17 @@
+{
+ "title": "Eight AI bills are harder on *AI that you download*",
+ "sub": "Harder than on AI that you rent, in at least one rule each. One example: S. 5471, Senator Coons and three others, September 23, 2026.",
+ "passage": [
+  {
+   "label": "What the makers of widely used AI would have to publish",
+   "text": "an overview of ==how often the model refuses== a prohibited prompt [...]"
+  },
+  {
+   "label": "Why that's harder once people have a copy: the UK's AI Security Institute, July 17, 2026",
+   "text": "Once open weight models are released [...] copies can be downloaded, redistributed, and ==run on private systems beyond monitoring.=="
+  }
+ ],
+ "foot": [
+  "None of the eight is a ban on open-source AI, and none is law. What counts as harder is our reading. For this rule, tests or reports of others may be enough. The institute wrote about open models, not about the bill. Set in our type. The yellow is ours."
+ ]
+}
