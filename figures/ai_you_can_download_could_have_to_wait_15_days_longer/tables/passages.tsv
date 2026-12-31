@@ -1,0 +1,21 @@
+what	paper	page	words
+First period	safe_ai_act.pdf	46	Until a rule under paragraph (1) first takes effect, the applicable notice period is 30 days.
+First extension	safe_ai_act.pdf	46	The Director may extend a notice period once, by not more than 15 days, for cause stated in writing to the covered developer.
+Second extension	safe_ai_act.pdf	46	Where the deployment would release the model weights of a frontier model such that the covered developer could not thereafter prevent their further use, the Director may extend the notice period a second time, by not more than 15 days, for cause stated in writing. This paragraph does not apply to a notice under subsection (d).
+No approval	safe_ai_act.pdf	47	Nothing in this section conditions a deployment, or the commencement of an activity, on the approval of CAISI.
+Section 703	safe_ai_act.pdf	84	Where CAISI has transmitted a findings letter under section 702 concerning a frontier model, the covered developer may not release the model weights of that model such that it could not thereafter prevent their further use until the Director has accepted a remediation plan under that title addressing each finding concerning that model, or has determined in writing that the findings do not bear on the risks presented by the release.
+Guide on the wait	safe_ai_act_section_by_section.docx		The default notice period is 30 days, with bounded extensions.
+Guide on approval	safe_ai_act_section_by_section.docx		Developers must wait out the applicable period, but deployment does not require CAISI approval.
+Guide on section 703	safe_ai_act_section_by_section.docx		Prevents irreversible release of model weights after a relevant findings letter until the Director accepts a remediation plan or determines that the findings do not bear on release risks.
+Guide on rules for a release	safe_ai_act_section_by_section.docx		Rules for releasing model weights must account for foreseeable modification, the durability of safeguards, and the difficulty of reversing a release
+Hospital: why	bonn.pdf	2	require data to leave the hospital network
+Hospital: who uses it	bonn.pdf	3	now a permanent service for over 10,000 University Hospital Bonn employees
+Limit: another first period	safe_ai_act.pdf	46	The applicable notice period is the period prescribed by the Director by rule, which shall be not less than 15 days and which may differ among covered risk domains, classes of frontier models or covered systems, and types of deployment or activity.
+Limit: compute	safe_ai_act.pdf	8	not less than 10^26 integer or floating-point operations
+Limit: spending	safe_ai_act.pdf	8	spent not less than $100,000,000 in the aggregate on the training of artificial intelligence models
+Limit: changed models	safe_ai_act.pdf	9	has spent not less than $10,000,000, as adjusted under section 6(2), in the aggregate on the production of that model
+Limit: start	safe_ai_act.pdf	105	Title III shall apply beginning on the date on which examinations begin
+Limit: size	bonn.pdf	3	equipped with eight NVIDIA A100 80 GB PCIe graphics processing units (GPUs)
+Limit: later release	safe_ai_act.pdf	6	or to the manner in which it is deployed
+Limit: adequacy notice	safe_ai_act.pdf	59	the Director may issue a written adequacy notice
+Limit: 90 days	safe_ai_act.pdf	60	after the date that is 90 days after the first issuance of such a notice or objection

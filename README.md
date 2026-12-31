@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### AI you can download could have to wait 15 days longer. The sponsors' guide doesn't say so.
+
+![Two lines from the same notice to the government. Use it online: 30 days, at most 45. Download it: 30, 45, at most 60 days. Below them the draft's own print on the second extension, its condition marked yellow.](figures/ai_you_can_download_could_have_to_wait_15_days_longer/CARD.png)
+
+A discussion draft by three House members could make a new top AI model wait 30 days before release, 45 for written cause, and a second extension to 60 only where the model can be downloaded; the sponsors' guide says "30 days, with bounded extensions". What speaks against a big reading: it is a draft without a vote, each extension needs written cause, both kinds can come out on the same day, and other sections could hold either kind for longer.
+
+Folder: [figures/ai_you_can_download_could_have_to_wait_15_days_longer/](figures/ai_you_can_download_could_have_to_wait_15_days_longer/) · [LIMITS](figures/ai_you_can_download_could_have_to_wait_15_days_longer/LIMITS.md)
+
 ### 243 of 1,347 AI duties hit open models harder. 79 go easier.
 
 ![One square for each of 1,347 duties in AI laws, bills, drafts, proposals and company practices. 10 could stop the release of an open model and say so. 243 are harder for open models. 79 are easier or exempt them. 949 make no difference. 66 are unclear.](figures/243_of_1347_ai_duties_hit_open_models_harder_79_go_easier/CARD.png)
