@@ -41,6 +41,7 @@ def bare(s):
 
 
 def check(args):
+    import draw_card
     words, comments = rows(T/'the_words.tsv'), rows(T/'the_334_comments.tsv')
     kinds = Counter(r['from'].split(':')[0] for r in comments)
     c = Counter((r['from'].split(':')[0], r['answer']) for r in comments)
@@ -52,6 +53,7 @@ def check(args):
     need([side[n] for n in ('N0255', 'N0211', 'N0233')] == [ORDER[2], ORDER[2], ORDER[1]], 'the three letters')
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith("# Google wanted a line: past it, AI isn't given away.\n") and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
+    need(draw_card.PEOPLE in alt and '239 people' not in page+limits+alt, 'the 239 are comments, not persons')
     said = plain(page)
     for r in words:
         need(plain(r['words']).rstrip('.') in said, 'not on the page: '+r['id'])
@@ -72,7 +74,6 @@ def check(args):
             need(digest(T/r['file']) == r['sha256'], r['file'])
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
-    import draw_card
     for name, im in draw_card.pictures():
         with Image.open(ROOT/name) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: '+name)

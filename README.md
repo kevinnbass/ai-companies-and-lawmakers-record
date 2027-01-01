@@ -302,9 +302,9 @@ Folder: [figures/californias_report_asked_for_a_limit_on_ai_shutdowns_the_bill_h
 
 ### Google wanted a line: past it, AI isn't given away.
 
-![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 239 people who wrote in for themselves, 165 wanted open models kept open and 19 wanted a binding limit on them.](figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/CARD.png)
+![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 239 comments from people writing for themselves, 165 wanted open models kept open and 19 wanted a binding limit on them.](figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/CARD.png)
 
-Google's letter to the Commerce Department of March 27, 2024, and what 239 people and 42 companies asked for in the same docket.
+Google's letter to the Commerce Department of March 27, 2024, and what 239 comments from people and 42 companies asked for in the same docket.
 
 Folder: [figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/](figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/) · [LIMITS](figures/google_told_washington_that_ai_needs_a_line_past_which_it_is_not_given_away/LIMITS.md)
 

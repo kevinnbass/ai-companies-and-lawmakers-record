@@ -1,6 +1,6 @@
 # Google wanted a line: past it, AI isn't given away.
 
-![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 239 people who wrote in for themselves, 165 wanted open models kept open and 19 wanted a binding limit on them.](CARD.png)
+![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 239 comments from people writing for themselves, 165 wanted open models kept open and 19 wanted a binding limit on them.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -59,7 +59,7 @@ Google and OpenAI are among the seven companies under "wait, or be ready". Anthr
 5. **The line is about risk,** and the letter names weapons and hacking as examples. That a company with closed models would gain from it is a conclusion of readers. The letter doesn't say it.
 6. **The letter is from March 2024.** It shows what Google said then.
 7. **Our own table doesn't put Google under "a binding limit".** It stands under "wait, or be ready", because of the warning in footnote 57.
-8. **Google wasn't alone.** Nineteen people, eleven groups and four companies went further and wanted a binding limit.
+8. **Google wasn't alone.** Nineteen comments from people, eleven groups and four companies went further and wanted a binding limit.
 
 ## How to draw the card again
 

@@ -4,7 +4,7 @@
 
 **A number for the line.** Google's letter puts none on it.
 
-**A vote on Google's sentence.** The 239 people wrote in the same docket. They weren't asked about Google's letter. Google itself isn't counted under "a binding limit". The card's "other 55" are the 49 people with no clear side and the six under "wait, or be ready".
+**A vote on Google's sentence.** The 239 comments stand in the same docket. Their writers weren't asked about Google's letter. Google itself isn't counted under "a binding limit". The card's "other 55" are the 49 comments with no clear side and the six under "wait, or be ready".
 
 **A ban.** Google's letter doesn't ask the government to forbid open models. It says that labs and experts should consult with governments on thresholds, "including thresholds beyond which the model weights should not be openly shared."
 
@@ -18,4 +18,4 @@
 
 **Today.** All three letters are of March 27, 2024. The companies may have changed their views and their products since.
 
-**A poll.** People who write to a government docket are not a sample of the public. "People" are comments that speak for no company and no group. A "binding limit" means that the comment asks for a rule that would stop or restrict the publication of some open models, liability and required tests included. "No clear side" holds comments on other questions, too. The readers were programs, two for each comment. They agreed on 314 of 334, and a third reading settled the rest.
+**A poll.** People who write to a government docket are not a sample of the public. "People" are comments that speak for no company and no group. 239 is a number of comments, not of persons: one comment can have more than one writer. A "binding limit" means that the comment asks for a rule that would stop or restrict the publication of some open models, liability and required tests included. "No clear side" holds comments on other questions, too. The readers were programs, two for each comment. They agreed on 314 of 334, and a third reading settled the rest.
