@@ -4,6 +4,22 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### 513 AI duties let an outsider look. 15 let you check yourself.
+
+![Five bars, who gets to see or test something in AI rules: a government office 220, everybody but only a text 140, an auditor or tester 107, a chosen few 31, you can check yourself 15.](figures/513_of_1347_ai_duties_let_an_outsider_look_15_let_you_check_yourself/CARD.png)
+
+Who gets to look inside an AI company? Of 1,347 duties in AI laws, bills, drafts, plans and company rules, 513 let somebody outside see or test something: a government office in 220, everybody but only a text in 140, an auditor or tester in 107, a chosen few in 31, and you yourself in 15. All 15 by name, and who hires the auditor. Most of these duties aren't law.
+
+Folder: [figures/513_of_1347_ai_duties_let_an_outsider_look_15_let_you_check_yourself/](figures/513_of_1347_ai_duties_let_an_outsider_look_15_let_you_check_yourself/) · [LIMITS](figures/513_of_1347_ai_duties_let_an_outsider_look_15_let_you_check_yourself/LIMITS.md)
+
+### In 165 of 243 AI duties that are harder on open models, the maker can't watch or can't reach in
+
+![One square for each of 243 duties that are harder on an AI that you can download, sorted by the reason. 102: the maker can't reach in. 63: the maker can't watch. 31: a registration, form or label. 29: other people can change it. 18: something else.](figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/CARD.png)
+
+243 of 1,347 duties in AI laws, bills, drafts, plans and company rules are harder on an AI that people download than on one that they rent. In 165 of the 243 the reason is that the maker can't watch the users or can't reach in any more: no logs, no recall, no shut-off. Every duty with its reason, the rule written before the count, and both sortings. Many of these duties are proposals or old versions and not in force; 79 are easier on open models and 949 make no difference.
+
+Folder: [figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/](figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/) · [LIMITS](figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/LIMITS.md)
+
 ### All seven party leaders since 2019 have an ex-aide who lobbied for Big Tech.
 
 ![Former aides of seven leaders of Congress, one box a person, with the companies and years. Schumer 11, McConnell 11, Pelosi 9, McCarthy 7, Thune 3, Jeffries 2, Johnson 1. Below, three old jobs as OpenAI's lobbying reports print them.](figures/all_seven_party_leaders_since_2019_have_an_ex_aide_who_lobbied_for_big_tech/CARD.png)

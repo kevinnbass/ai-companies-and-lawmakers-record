@@ -1,0 +1,11 @@
+who_picks	document	status	id	what_it_says	address
+the company	California SB 1047	vetoed in 2024	C15	a developer annually retains a third-party auditor	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1047&version=20230SB104788ENR
+the company	H.R. 9925, FRONTIER Act	bill	FL05	"a large frontier developer shall retain a third party to perform an independent audit"	https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/xml/BILLS-119hr9925ih.xml
+the company	Great American AI Act	House discussion draft	GAL06	"a large frontier developer shall retain an independent verification organization (IVO)", licensed by the government	https://trahan.house.gov/uploadedfiles/the_great_american_ai_act_discussion_draft.pdf
+the company	New Jersey A5864	bill	NJL05	"retain a frontier examiner to perform ongoing, continuous assessment of the large frontier developer"	https://pub.njleg.state.nj.us/Bills/2026/A6000/5864_I1.PDF
+the company	New York S10731	bill	NOL10	"a large frontier developer shall retain a frontier examiner to produce a report"	https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10731&term=2025&Text=Y
+the company	Pennsylvania HB 2800	bill, past session	PAL08	"a large frontier developer shall annually retain a third party to perform an independent audit"	https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2800/PN3904
+the company	Louisiana SB 474	bill, past session	LL07	"a large frontier developer shall retain a third-party auditor"	https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1462764
+the government	California AB 1	bill	ABE01	the state office assigns the evaluator, and the company pays "a reasonable market rate"	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1
+the government	S. 5856, MONITOR Act	bill	MOF07	the Director assigns the monitor, paid from a fund that the companies fill	https://www.govinfo.gov/content/pkg/BILLS-119s5856is/xml/BILLS-119s5856is.xml
+the government	SAFE AI Act	House discussion draft	JAV03	the Director selects the verifier, paid through a fund	https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
