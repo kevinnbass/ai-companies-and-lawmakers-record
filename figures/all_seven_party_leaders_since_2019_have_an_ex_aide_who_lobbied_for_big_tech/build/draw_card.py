@@ -11,7 +11,8 @@ TITLE = [[('Seven party leaders, 2019 to 2026:', INK)], [('all had aides ', INK)
 SUB = 'Former aides on lobbying reports for Google, Amazon, Microsoft, Meta, OpenAI and TikTok or its owner'
 FOOT = ['Party leaders in the House and the Senate. Reports for 2007 to 2025, at least one for each person and company. One box is one',
         'person. OpenAI: reports of the law firm Akin Gump, 2023 to 2025, words set in our type. A listing shows who was named for a client,',
-        'not who met a leader and not what it changed. Going from Congress to lobbying is legal. Source: lobbying register, lda.gov.']
+        'not who met a leader and not what it changed. Going from Congress to lobbying is legal. Source: lobbying register, lda.gov.',
+        'Two years on a box are the first and the last with a report, not every year in between.']
 
 
 def font(n, w, serif=False):
@@ -86,7 +87,7 @@ def card():
         a, b = q.getmetrics()
         g.rectangle((L+42, y-98, L+62+q.getlength(s), y+34), fill=YELLOW)
         g.text((L+52, y), s, font=q, fill=INK, anchor='ls')
-        g.text((R-50, y), {'Registration': 'chief counsel, named December 2023', 'January to March 2025': 'chief of staff, named early 2025', 'October to December 2025': 'legislative director, named end of 2025'}[r['report']], font=font(62, 560), fill=SEC, anchor='rs')
+        g.text((R-50, y), {'Registration': 'chief counsel, named December 2023', 'January to March 2025': 'chief of staff, named early 2025', 'October to December 2025': 'legislative director, late 2025 report'}[r['report']], font=font(62, 560), fill=SEC, anchor='rs')
     y += 80
     g.rectangle((L, t, R, y), outline=RULE, width=4)
     y += 30
