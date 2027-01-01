@@ -1,10 +1,10 @@
-# All seven party leaders since 2019 have an ex-aide who lobbied for Big Tech.
+# All seven party leaders of 2019 to 2026 have an ex-aide who lobbied for Big Tech.
 
 ![Former aides of seven leaders of Congress, one box a person, with the companies and years. Schumer 11, McConnell 11, Pelosi 9, McCarthy 7, Thune 3, Jeffries 2, Johnson 1. Below, three old jobs as OpenAI's lobbying reports print them.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-Seven people have led the two parties in the House and the Senate since January 3, 2019. At least 44 people who had worked for one of them were later named as lobbyists for Google, Amazon, Microsoft, Meta, OpenAI, TikTok or TikTok's owner ByteDance. 22 had worked for Democrats and 22 for Republicans.
+Seven people led the two parties in the House and the Senate from January 3, 2019 to January 2, 2027. (Jim Jordan leads the House Republicans from January 3, 2027; Jordan's former aides are not counted here.) At least 44 people who had worked for one of them were later named as lobbyists for Google, Amazon, Microsoft, Meta, OpenAI, TikTok or TikTok's owner ByteDance. 22 had worked for Democrats and 22 for Republicans.
 
 | Leader | Party | Chamber | Former aides |
 | --- | --- | --- | ---: |

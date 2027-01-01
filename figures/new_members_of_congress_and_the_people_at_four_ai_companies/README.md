@@ -1,8 +1,8 @@
 # AI company staff gave new Democrats $4.3 million, new Republicans under $7,000.
 
-![Two lists of names with sums. Left, 84 new Democrats in Congress, from Talarico, Texas, $502,590, Wiener, California, $465,634, Rutinel, Colorado, $359,909, and El-Sayed, Michigan, $349,418, down to Stratton, Illinois, $4,911; all 84 got money from employees of the four companies. Right, 34 new Republicans: Jackley $5,062, Bonck, Steinmann and Taylor $500 each, Lamb $100, Alme $75, Gallrein $25, Hatcher $5, and 26 whose campaigns got $0 from them. Below, by employer: Google $1,807,468 to Democrats and $1,180 to Republicans, Anthropic $1,723,026 and $0, Meta $465,311 and $5,587, OpenAI $345,762 and $0; not in the sums, AI safety groups and their funders $696,090 and $0. Green triangles mark 21 members for whom two camps of super PACs, one for rules for AI companies and one “pro-AI”, paid for ads: $5.6 million for 11 Republicans, $5.4 million for 10 Democrats.](CARD__v2.png)
+![Two lists of names with sums. Left, 84 new Democrats in Congress, from Talarico, Texas, $502,590, Wiener, California, $465,634, Rutinel, Colorado, $359,909, and El-Sayed, Michigan, $349,418, down to Stratton, Illinois, $4,911; all 84 got money from employees of the four companies. Right, 34 new Republicans: Jackley $5,062, Bonck, Steinmann and Taylor $500 each, Lamb $100, Alme $75, Gallrein $25, Hatcher $5, and 26 whose campaigns got $0 from them. Below, by employer: Google and Waymo $1,807,468 to Democrats and $1,180 to Republicans, Anthropic $1,723,026 and $0, Meta $465,311 and $5,587, OpenAI $345,762 and $0; not in the sums, AI safety groups and their funders $696,090 and $0. Green triangles mark 21 members for whom one of two camps of PACs, one for rules for AI companies and one “pro-AI”, spent money: $5.6 million for 11 Republicans, $5.4 million for 10 Democrats.](CARD__v3.png)
 
-[The card in words](ALT__v2.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390__v2.png) · [430 px](preview430__v2.png) · [1000 px](preview1000__v2.png)
+[The card in words](ALT__v3.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390__v3.png) · [430 px](preview430__v3.png) · [1000 px](preview1000__v3.png)
 
 The [older card](CARD.png) stands beside it. The words on the 30 Republican senators now say 2026; the numbers are the same.
 
@@ -12,7 +12,7 @@ The [older card](CARD.png) stands beside it. The words on the 30 Republican sena
 
 | They list | To new Democrats | Members | To new Republicans | Members |
 | --- | ---: | ---: | ---: | ---: |
-| Google | $1,807,468 | 77 of 84 | $1,180 | 5 of 34 |
+| Google and Waymo | $1,807,468 | 77 of 84 | $1,180 | 5 of 34 |
 | Anthropic | $1,723,026 | 83 of 84 | $0 | 0 of 34 |
 | Meta | $465,311 | 70 of 84 | $5,587 | 3 of 34 |
 | OpenAI | $345,762 | 43 of 84 | $0 | 0 of 34 |
@@ -147,9 +147,9 @@ The [older card](CARD.png) stands beside it. The words on the 30 Republican sena
 | Steve Toth | TX-2 | $0 | $0 | $0 | $0 | **$0** | $0 | $0 | $0 |
 | Jace Yarbrough | TX-32 | $0 | $0 | $0 | $0 | **$0** | $0 | $129,367 | $0 |
 
-## The ads of the super PACs
+## What the PACs spent
 
-A super PAC may not give to a campaign. It pays for ads of its own, for or against somebody. Seven PACs either say that AI policy is what they are about or got more than half of their money from a group that does. In brackets, the number of members. None of this is in the sums above.
+A super PAC may not give to a campaign. It pays for ads of its own, for or against somebody. Seven PACs, six of them super PACs and one, Latino Victory Fund, [a PAC with a separate account for such spending](https://www.fec.gov/data/committee/C00562777/?cycle=2026), either say that AI policy is what they are about or got more than half of their money from a group that does. In brackets, the number of members. None of this is in the sums above.
 
 They are two camps. American Mission "backs Republican candidates who champion a pro-innovation, pro-AI vision", in its [own words](https://www.americanmission.com/), and [Think Big](https://thinkbigpac.ai/) does the same for Democrats. On the other side [Public First](https://www.publicfirstpac.com/) "supports candidates committed to defending the public interest against those who aim to buy their way out of sensible AI regulation", and [Guardrails Alliance](https://www.guardrailsalliance.org/) names "fair elections and guardrails that protect everyone". Abundant Future and Latino Victory Fund stand with the second camp because of where most of their money came from.
 
@@ -163,12 +163,12 @@ They are two camps. American Mission "backs Republican candidates who champion a
 
 Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections. No filing says whose money paid for the ads.
 
-The sums are from the PACs' own final reports, through November 23 or 30, 2026. The first notices, which PACs send within a day or two, give the same sum for 18 of the 23 lines; [the table](tables/ads.tsv) has both. The crypto industry's PACs (Fairshake and its two sisters) aren't AI groups and aren't counted.
+Nearly all of it went into ads. $52,000 for Scott Wiener paid for polling, and $30,000 for Denise Powell paid for calls to voters. The sums are from the PACs' own final reports, through November 23 or 30, 2026. The first notices, which PACs send within a day or two, give the same sum for 18 of the 23 lines; [the table](tables/ads.tsv) has both. The crypto industry's PACs (Fairshake and its two sisters) aren't AI groups and aren't counted.
 
 ## How it was counted
 
 - **Who is new:** a voting member who was never in the House or the Senate before. The 107 in the House have no earlier Congress on the Clerk's list. For the Senate I took Wikipedia's [list of new members](https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress), and it names 117 of the 118; Mark Tedford of Oklahoma is missing there and stands on its [page of the whole Congress](https://en.wikipedia.org/wiki/120th_United_States_Congress). Not in: members who come back after a gap, House members who move to the Senate, people who took their seat before January 3 or are sworn in later. The new delegates of Washington, D.C., Guam and the Virgin Islands have no full vote and aren't in the 118; each had $7,000 from one person at Anthropic.
-- **Which gifts:** to the member's own campaign and leadership PAC, dated January 1, 2025 to November 23, 2026, minus what was sent back. The employer is what stands in the box for the employer, or in the box for the job where the two were mixed up. [Every line, with the number of its report](tables/gift_lines.tsv), is here without names; the reports have them.
+- **Which gifts:** to the member's own campaign and leadership PAC, dated January 1, 2025 to November 23, 2026, minus what was sent back. The employer is what stands in the box for the employer, or in the box for the job where the two were mixed up. Google counts the lines with Alphabet ($56,408) and Waymo ($58,574), too. Without Waymo 4,775 people gave to the Democrats. [Every line, with the number of its report](tables/gift_lines.tsv), is here without names; the reports have them.
 - **Gifts through ActBlue, WinRed and PACs** stand twice, once in the platform's report and once in the campaign's. They count once.
 - **Three searches.** The first one went by the usual spellings of the four names. The second one, on December 30, 2026, looked for parts and misspellings of the names in the Commission's file of December 20, 2026, in every report of the 118 members and of the platforms. It found four more gifts, $4,518: $1,041 to Marty Jackley ("META PLATFORMWS"), $500 to Manny Rutinel and $250 to Cait Conley ("INSTAGRAM"), $2,727 to Rebecca Cooke ("OPENAI GROUP PBC"). That file gives whole dollars, so the cents of these four are missing here. They are marked in [the lines](tables/gift_lines.tsv).
 - **The third search,** on December 30, 2026, looked for lines on which the employer and the job stand in each other's boxes ("employer: software engineer, job: Google"). It went through every report since January 2025, received by December 9, 2026, of the 118 members' campaigns and leadership PACs, of ActBlue and WinRed, and of every other PAC that passed gifts on to them. A line counts only if the job box holds the company's name and nothing else, and the giver isn't self-employed. It found 80 more gifts, $21,635, from people at Google and Meta to 11 Democrats. One of them, $3,500 to Troy Jackson, was sent back the next day; the first search had taken off that refund without having the gift. There was none from Anthropic or OpenAI, and none to a new Republican. For the safety groups it found one, $3,500 to Manny Rutinel. The lines are marked in [the table](tables/gift_lines.tsv).
@@ -182,14 +182,14 @@ The sums are from the PACs' own final reports, through November 23 or 30, 2026. 
 2. **Google and Meta do much more than AI, and they are far larger than Anthropic and OpenAI.** Their people make up more than half of the sum. Counted alone, people at Anthropic and OpenAI gave the new Democrats $2,068,788 and the new Republicans' own campaigns nothing.
 3. **One person makes many of the entries.** On November 13, 2026, ten days after the election, one researcher at Anthropic gave $7,000 each to 73 of these Democrats, $511,000. With earlier gifts it's $588,000 to 81 of them, 14 percent of the whole sum. Without that person's gifts 80 of the 84 would still have some, but only 60 of the 84 would have some from people at Anthropic.
 4. **Only newcomers are counted.** Republicans who were already in Congress did get money. 30 of the Republicans who sat in the Senate in December 2026 [have money from people at Anthropic](tables/republicans_already_in_the_senate.tsv), Mike Rounds the most, $161,600. That table counts shares of joint funds, too, and rests on reports received by December 9, 2026. Eight people at Anthropic gave $63,000 to the campaign and a joint fund of Sen. Jim Risch, $59,500 of it to the joint fund: [the gifts](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/eight_gifts_to_jim_risch_came_through_one_ai_lobbys_pac).
-5. **The super PACs spread their ads over both parties,** nearly evenly by sum.
+5. **The PACs spread their money over both parties,** nearly evenly by sum.
 6. **Nothing here says that AI was the reason for a gift.** There is no comparison with other industries on this page, and most people in this count work at Google or Meta.
 7. **Senate races cost more than House races.** 10 of the 84 Democrats and 1 of the 34 Republicans go to the Senate. In the House alone it's $2,827,815 to 74 Democrats and $6,692 to 33 Republicans.
 8. **Joint funds aren't in the sums.** Through them the 84 Democrats got $277,609 more from people at the four companies. Two Republicans got $500 each, Amanda McKinney from somebody at OpenAI and Jessica Steinmann from somebody at Google; with them 25 of the 34 have nothing. With joint funds Abdul El-Sayed is ahead of Manny Rutinel. Our page on five people at Anthropic and the Senate Banking Committee counts joint funds, so its sums for new senators are higher.
 
 ## What is still open
 
-The reports end on November 23, 2026, those of two campaigns on November 22 (Firment, Miguez). Two end earlier: Mark Lamb's on September 30 and LaKesha Womack's on October 14. For these two, later gifts through ActBlue and WinRed are in, direct ones are not. What came after November 23 is due in the reports of January 31, 2027.
+The reports end on November 23, 2026, those of two campaigns on November 22 (Firment, Miguez). One ends earlier: LaKesha Womack's on October 14. For Womack, later gifts through ActBlue and WinRed are in, direct ones are not. What came after November 23 is due in the reports of January 31, 2027.
 
 ## The tables
 

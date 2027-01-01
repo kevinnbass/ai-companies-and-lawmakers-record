@@ -4,7 +4,7 @@
 
 **A number for the line.** Google's letter puts none on it.
 
-**A vote on Google's sentence.** The 243 people wrote in the same docket. They weren't asked about Google's letter. Google itself isn't counted under "a binding limit". The card's "other 55" are the 49 people with no clear side and the six under "wait, or be ready".
+**A vote on Google's sentence.** The 239 people wrote in the same docket. They weren't asked about Google's letter. Google itself isn't counted under "a binding limit". The card's "other 55" are the 49 people with no clear side and the six under "wait, or be ready".
 
 **A ban.** Google's letter doesn't ask the government to forbid open models. It says that labs and experts should consult with governments on thresholds, "including thresholds beyond which the model weights should not be openly shared."
 

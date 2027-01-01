@@ -10,7 +10,7 @@
 
 **Money through joint funds.** It stands in a column of its own in [the table](tables/the_118.tsv) and isn't in the sums. "$0" on the card means the member's own campaign and leadership PAC.
 
-**Gifts after November 23, 2026.** The next reports are due on January 31, 2027. Mark Lamb's own reports end on September 30, LaKesha Womack's on October 14.
+**Gifts after November 23, 2026.** The next reports are due on January 31, 2027. LaKesha Womack's own reports end on October 14.
 
 **Members who aren't new.** Republicans who were in Congress before did get money from people at these companies, 30 senators from people at Anthropic alone.
 

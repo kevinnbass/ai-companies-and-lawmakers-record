@@ -1,6 +1,6 @@
 # Google wanted a line: past it, AI isn't given away.
 
-![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 243 people who wrote in for themselves, 169 wanted open models kept open and 19 wanted a binding limit on them.](CARD.png)
+![Google's sentence in the print of its own letter, page 17, with the words "thresholds beyond which the model weights should not be openly shared" marked yellow. Under it two bars: of 239 people who wrote in for themselves, 165 wanted open models kept open and 19 wanted a binding limit on them.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -38,11 +38,11 @@ Neither letter has a sentence like Google's on a line for open models.
 
 ## Who asked for what
 
-The docket holds 334 comments. Three came twice and count once.
+The docket holds 334 comments. Seven came twice and count once.
 
 | Who | Comments | Keep them open | A binding limit | Wait, or be ready | No clear side |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| People | 243 | **169** | **19** | 6 | 49 |
+| People | 239 | **165** | **19** | 6 | 49 |
 | Companies | 42 | 19 | 4 | 7 | 12 |
 | Groups and research centers | 43 | 13 | 11 | 2 | 17 |
 | Experts in their own names | 2 | 1 | 0 | 1 | 0 |

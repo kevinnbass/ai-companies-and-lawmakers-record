@@ -15,6 +15,7 @@ from PIL import Image, ImageChops
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
+import draw_card__v3
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = 'AI company staff gave new Democrats $4.3 million, new Republicans under $7,000.'
 COL = {'anthropic': 'people at Anthropic', 'openai': 'people at OpenAI', 'google': 'people at Google', 'meta': 'people at Meta'}
@@ -46,7 +47,7 @@ def near(a, b):
 
 def check(args):
     R, S, A, G, Z, Q = [draw_card.table(n) for n in ('the_118', 'sums_by_employer', 'ads', 'gift_lines', 'gift_sums_safety_groups', 'safety_groups')]
-    page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
+    page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT__v3.txt')]
     m = {r['member']: r for r in R}
     kind = defaultdict(int)
     for r in R:
@@ -89,6 +90,11 @@ def check(args):
         need(f'**{draw_card.usd(v)}**' in page, 'a total on the page')
     who = {p: {r['giver'] for r in G if m[r['member']]['party'] == p} for p in tot}
     need(len(who['Republican']) == 8 and 4800 < len(who['Democrat']) < 4900 and f"{len(who['Democrat']):,} people gave to the Democrats, 8 to the Republicans" in page, 'the givers')
+    way = [r for r in G if 'WAYMO' in r['employer as written'].upper()]
+    alph = [r for r in G if 'ALPHABET' in r['employer as written'].upper()]
+    need(all(r['company'] == 'google' for r in way+alph) and f"Alphabet ({draw_card.usd(sum(float(r['dollars']) for r in alph))}) and Waymo ({draw_card.usd(sum(float(r['dollars']) for r in way))})" in page, 'Alphabet and Waymo')
+    left = {r['giver'] for r in G if m[r['member']]['party'] == 'Democrat' and 'WAYMO' not in r['employer as written'].upper()}
+    need(f'Without Waymo {len(left):,} people gave to the Democrats' in page and len(left) > 4700, 'the givers without Waymo')
     first = defaultdict(float)
     for r in G:
         if r['date'] <= '2026-11-03':
@@ -172,7 +178,7 @@ def check(args):
     print(f'{len(G):,} lines add up to {draw_card.usd(tot["Democrat"])} and {draw_card.usd(tot["Republican"])}.')
     for link in re.findall(r'\]\((?!https?:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
-    for n, im in draw_card.pictures():
+    for n, im in [*draw_card.pictures(), *draw_card__v3.pictures()]:
         with Image.open(ROOT/n) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: '+n)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():

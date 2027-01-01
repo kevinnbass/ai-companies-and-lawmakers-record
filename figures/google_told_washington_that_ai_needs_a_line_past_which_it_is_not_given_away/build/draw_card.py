@@ -17,8 +17,8 @@ EDGE, YELLOW = '#a39c8d', (255, 226, 122)
 TITLE = ('Google wanted a line:', 'past it, AI isn’t given away.')
 UNDER = 'Google’s letter to the Commerce Department, March 27, 2024, page 17'
 WEIGHTS = 'The weights are the file that you download.'
-PEOPLE = '243 people wrote in for themselves, not for a company or a group'
-BARS = ((169, 'wanted open models kept open', INK), (19, 'wanted a binding limit on them', RUST))
+PEOPLE = '239 people wrote in for themselves, not for a company or a group'
+BARS = ((165, 'wanted open models kept open', INK), (19, 'wanted a binding limit on them', RUST))
 REST = 'The other 55 asked clearly for neither.'
 FOOT = ('The letter puts no number on the line, asks for no ban and warns against early limits (footnote 57).',
         'The passage is the letter’s own print, in shorter lines. Docket NTIA-2023-0009, comments sorted by us.')
@@ -117,7 +117,7 @@ def draw():
     text(L, y, PEOPLE, 68, 600, INK)
     y += 50
     for n, s, c in BARS:
-        x = L+round(n*(1500/169))
+        x = L+round(n*(1500/165))
         g.rectangle((L, y, x, y+104), fill=c)
         text(x+36, y+92, str(n), 124, 650, c, True)
         text(boxes[-1][2]+30, y+92, s, 60, 500, INK)

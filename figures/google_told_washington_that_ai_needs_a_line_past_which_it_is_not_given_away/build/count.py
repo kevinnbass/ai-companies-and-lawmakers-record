@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parent.parent
 T = ROOT/'tables'
 ORDER = ('leave them open', 'a binding limit', 'wait, or be ready for limits', 'no clear side')
-WANT = {'person': [169, 19, 6, 49], 'company': [19, 4, 7, 12], 'group': [13, 11, 2, 17], 'letter of experts in their own names': [1, 0, 1, 0], 'government': [0, 0, 1, 0]}
+WANT = {'person': [165, 19, 6, 49], 'company': [19, 4, 7, 12], 'group': [13, 11, 2, 17], 'letter of experts in their own names': [1, 0, 1, 0], 'government': [0, 0, 1, 0]}
 
 
 def need(ok, what):
@@ -44,7 +44,7 @@ def check(args):
     words, comments = rows(T/'the_words.tsv'), rows(T/'the_334_comments.tsv')
     kinds = Counter(r['from'].split(':')[0] for r in comments)
     c = Counter((r['from'].split(':')[0], r['answer']) for r in comments)
-    need(len(comments) == len({r['number'] for r in comments}) == 331, 'comments '+str(len(comments)))
+    need(len(comments) == len({r['number'] for r in comments}) == 327, 'comments '+str(len(comments)))
     need(set(kinds) == set(WANT), 'kinds '+str(kinds))
     for k, v in WANT.items():
         need([c[k, a] for a in ORDER] == v and kinds[k] == sum(v), k+' '+str([c[k, a] for a in ORDER]))
@@ -79,7 +79,7 @@ def check(args):
     for ln in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, n = ln.split('  ', 1)
         need(digest(ROOT/n) == h, n)
-    print('331 different comments, 243 from people: 169 for open models, 19 for a binding limit.')
+    print('327 different comments, 239 from people: 165 for open models, 19 for a binding limit.')
     print('Card, previews and manifest match.')
     print('count: PASS')
 

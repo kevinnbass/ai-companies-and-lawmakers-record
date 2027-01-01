@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 W, L, R = 3240, 90, 3150
 PAPER, INK, SEC, RULE, RUST, YELLOW, TILE = '#faf9f5', '#141413', '#4a4843', '#cfc9bb', '#9a3e20', '#ffe27a', '#e4dfd2'
-TITLE = [[('All seven party leaders since 2019', INK)], [('had aides who ', INK), ('became tech lobbyists', RUST)]]
+TITLE = [[('Seven party leaders, 2019 to 2026:', INK)], [('all had aides ', INK), ('who lobbied for tech', RUST)]]
 SUB = 'Former aides on lobbying reports for Google, Amazon, Microsoft, Meta, OpenAI and TikTok or its owner'
 FOOT = ['Party leaders in the House and the Senate. Reports for 2007 to 2025, at least one for each person and company. One box is one',
         'person. OpenAI: reports of the law firm Akin Gump, 2023 to 2025, words set in our type. A listing shows who was named for a client,',
