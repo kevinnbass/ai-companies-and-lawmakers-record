@@ -44,7 +44,7 @@ GM's three periods are "up to" and run from the day of collection. Legal duties 
 - **Ring:** "You may delete your recordings from a Subscription Plan at any time by accessing your account."
 - **VIZIO:** the summary reports are made "without connecting the information to any known person". Turning Viewing Data off deletes its past logs. Without Viewing Data, the movies you pick aren't used for recommendations or ads.
 - **GM:** the seat belt data is there "to provide safety services (e.g., automatic crash response)", and the consent can be withdrawn at any time.
-- **Miko:** the sound is deleted right after it has become text, and "Child's Personal data is not used for any AI model training."
+- **Miko:** the sound is deleted right after it has become text, and "Child's Personal data is not used for any AI model training." The robot's training on voices and faces is done and kept on the device, the policy says.
 - **Owlet:** it uses data for research and development "to the extent permitted under applicable laws", and an account can be deleted.
 
 ## What speaks against a big reading
