@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Connect Gmail to Google's AI, and strangers may read your mail
+
+![Google's sentence on who may review a connected Gmail inbox, with the key words marked, and the 3 years for reviewed chats](figures/google_reviewers_may_see_connected_gmail_reviewed_chats_kept_up_to_3_years/CARD.png)
+
+If you connect Gmail to Gemini, Google's AI, and send feedback on an answer, "human reviewers may also review some of your Gmail inbox", says Google's help page as of January 1, 2027, and chats that a reviewer has seen are kept for up to 3 years, even if you delete them. What speaks against a big reading: connecting Gmail is a choice, Google says "may" and "some" and gives no count, it says it reduces personal information before reviews except for abuse or harm, and the 3 years are for reviewed chats, not for the inbox.
+
+Folder: [figures/google_reviewers_may_see_connected_gmail_reviewed_chats_kept_up_to_3_years/](figures/google_reviewers_may_see_connected_gmail_reviewed_chats_kept_up_to_3_years/) · [LIMITS](figures/google_reviewers_may_see_connected_gmail_reviewed_chats_kept_up_to_3_years/LIMITS.md)
+
 ### A chatbot went bankrupt. A court approved selling its adult users' chats along with it.
 
 ![The passage of the court order on adults’ chats, with its first words marked yellow. Below it: The buyer will hold adults’ chats, locked until each user says yes.](figures/character_ai_went_bankrupt_and_a_court_approved_selling_adults_chats_with_it/CARD.png)

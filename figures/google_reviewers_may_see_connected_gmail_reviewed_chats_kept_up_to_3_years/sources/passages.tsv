@@ -1,0 +1,20 @@
+key	order	place	about	exact_words
+personal	1	last answer, last sentence	feedback, or abuse or harm	If you submitted feedback, or we need to address abuse or harm, human reviewers may also review some of your Gmail inbox or Photos library media.
+personal	2	last answer, first paragraph	review without feedback	When connected to Gemini, a subset of Connected Apps data processed by Gemini is reviewed by human reviewers (including trained service providers) to debug our services, help keep them safe, and improve them.
+personal	3	last answer, list	review without feedback	Interactions, summaries, excerpts and inferences from your relevant emails and files.
+personal	4	last answer, list	review without feedback	In some cases, for example, where the email or file is brief or particularly relevant to respond to the prompt, the summary may just be the email or file.
+personal	5	last answer, Important	Google's warning	Please don't connect your apps to Gemini Apps if they contain confidential information that you wouldn't want a reviewer to see.
+personal	6	last answer, last paragraph	privacy steps before review	Before trained service providers review interactions personalized using Connected Apps, we take steps to protect your privacy, such as disconnecting interactions from your Google Account and reducing personal information in this data, unless it's to address abuse or harm.
+personal	7	first answer	training	Gemini does not train generative AI models directly on your Gmail inbox
+personal	8	first answer	training	we train our generative AI models off of these summaries, excerpts, generated media, and inferences
+personal	9	second answer	deletion	If you disconnect a connected app or delete any data in that app, it doesn't delete any data from Gemini History.
+feedback	10	Give feedback on a response	what feedback is	Below the response from Gemini Apps, click Good response or Bad response
+feedback	11	Important	what goes with feedback	your personal content that Gemini got from Connected Apps is collected with your feedback
+setup	12	What you need	who can connect Gmail	Be 18 or over.
+setup	13	What you need	who can connect Gmail	This feature isn't available when you sign in to a work, school, or supervised Google Account.
+setup	14	Connect your Google apps	who can connect Gmail	Choose which apps to connect to Gemini.
+history	15	Training settings	training	"Chat content including text & attachments" is on by default if you are over 18.
+history	16	Change Auto-delete settings	how long	Gemini history older than 18 months is auto-deleted by default.
+hub	17	Training setting, on	how long	Reviewed chats and related data are retained for up to 3 years, even if you delete them or turn this setting off later.
+hub	18	How does Google use my feedback?	how long	Reviewed feedback, associated conversations, and related data are retained for up to 3 years, disconnected from your Google Account.
+history	19	Change Auto-delete settings	how long	You can turn off auto-delete or change the auto-delete period to 3 or 36 months.
