@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Governments asked OpenAI for its users' data 794 times in six months. Three years earlier it was 6.
+
+![Governments asked OpenAI for its users’ data 794 times in six months. Requests from police and other government agencies, by half-year. OpenAI handed over data in 539 of the 794 cases. Seven bars. January to June 2023: 6, July to December 2023: 14, January to June 2024: 37, July to December 2024: 71, January to June 2025: 146, July to December 2025: 309, January to June 2026: 794. Under them: 620 of the 794 asked for data such as a name or email address, 146 for content such as what users typed, 28 were emergency requests. U.S. national security requests are not in the bars: OpenAI prints only a range, 250-499 in the newest half-year. The reports don’t say how many people use OpenAI. Source: OpenAI’s seven reports on government requests for user data.](figures/governments_asked_openai_for_its_users_data_794_times_in_six_months/CARD.png)
+
+OpenAI's seven reports count the requests from police and other government agencies for its users' data: 6 from January to June 2023, 794 from January to June 2026. It handed over data in 539 of the 794 cases. What speaks against a big reading: 620 of the 794 asked for data such as a name or email address and 146 for content such as what users typed, the reports don't say how many people use OpenAI, and they name neither the countries nor the agencies. U.S. national security requests come on top, and OpenAI prints only a range for them.
+
+Folder: [figures/governments_asked_openai_for_its_users_data_794_times_in_six_months/](figures/governments_asked_openai_for_its_users_data_794_times_in_six_months/) · [LIMITS](figures/governments_asked_openai_for_its_users_data_794_times_in_six_months/LIMITS.md)
+
 ### California passed an age check that checks nobody's age
 
 ![Title: California passed an age check that checks nobody's age. Under it: since January 1, 2027, systems like iOS and Windows have to ask for an age, and the law asks for no proof. Two printed passages and a chart. State staff on the bill in 2025: "Although the age input may not be verified through biometric scans or identity documents, the signal is designed to reflect good-faith entries by a parent or guardian and, importantly, cannot later be modified by the user." Governor Newsom, signing it in October 2025: "I am signing Assembly Bill 1043, which would establish a much-needed system of age verification for users of mobile devices and computers." Below, one dot for each lawmaker in three floor votes: 76 yes and 0 no, 38 yes and 0 no, 77 yes and 0 no.](figures/california_passed_an_age_check_that_checks_nobodys_age/CARD.png)
