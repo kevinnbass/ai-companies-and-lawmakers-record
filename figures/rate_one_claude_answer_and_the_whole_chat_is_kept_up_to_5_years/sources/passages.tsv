@@ -1,0 +1,34 @@
+id	source_key	section	exact_words
+rate_store	train	Feedback	When you provide us feedback via our thumbs up/down button, we will store the entire related conversation, including any content, custom styles or conversation preferences, in our secured back-end for up to 5 years.
+rate_connectors	train	Feedback	Feedback data does not include raw content from connectors (e.g. Google Drive), including remote and local MCP servers, though data may be included if it’s directly copied into your conversation with Claude.
+rate_delink	train	Feedback	We de-link your feedback from your user ID (e.g. email address) before it’s used by Anthropic.
+rate_uses	train	Feedback	We may use your feedback to analyze the effectiveness of our Services, conduct research, study user behavior, and train our AI models as permitted under applicable laws.
+rate_others	train	Feedback	We do not combine your feedback with your other conversations with Claude.
+terms_feedback	terms	5. Feedback	If you rate an Output in response to an Input—for example, by using the thumbs up/thumbs down icon—we will store the related conversation as part of your Feedback.
+terms_choose	terms	5. Feedback	You have no obligation to give us Feedback, but if you do, you agree that we may use the Feedback however we choose without any obligation or other payment to you.
+terms_optout	terms	4. Our use of Materials	Even if you opt out, we will use Materials for model training when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review
+terms_work	terms	2. Business Domains	If you use an email address owned by your employer or another organization, your Account may be linked to the organization's Anthropic enterprise account, and the organization’s administrator may be able to monitor and control the Account
+keep_deleted	ret	Controlling Your Chats	Deleted from our back-end storage systems within 30 days
+keep_training	ret	If You Allow Us to Use Your Data to Improve Claude	we may retain your data in a de-identified format for up to 5 years in our model training pipelines
+keep_flagged	ret	Usage Policy Violations	We retain inputs and outputs for up to 2 years and trust and safety classification scores for up to 7 years if your chat or session is flagged
+keep_feedback	ret	Feedback Data	we retain data associated with that submission for 5 years
+work_rate	orgtrain	Feedback	When you provide us feedback via our thumbs up / down button, we will store the entire related conversation, including any content, custom styles, conversation preferences, or model settings, in our secured back-end for up to 5 years.
+claim_who	claim	(top of the page)	Team plans can verify a domain and block new personal accounts from being created, but admins can't claim or migrate existing accounts.
+claim_notice	respond	What it means when your domain is claimed	You’ll receive an email and an in-product notification letting you know that your account has been claimed, along with a deadline to choose what happens to your data. This deadline is at least 30 days from the date your admin initiates the claim.
+claim_most	move	What moves	Most chats, including the ratings (thumbs up or down) and comments you gave on Claude’s responses in them.
+claim_pick	move	What moves when you migrate	You can't pick which chats move.
+claim_see	respond	Will my organization be able to see my old conversations?	Yes. Your organization can access what moves, the same way it can access the rest of its data. For example, its Primary Owner can export it.
+claim_undo	respond	Can I undo a move?	No. Moving is permanent.
+claim_fresh	respond	Start fresh	Your existing data won’t move to your organization’s Enterprise workspace. Your personal account closes, and its data will be deleted, per our data retention practices.
+claim_silent	respond	What happens if you don’t choose	If you don’t make a choice before the deadline, your personal account closes and will be deleted, along with its data, per our data retention practices.
+claim_hipaa	respond	Your two options	If your organization has turned on HIPAA readiness or customer-managed encryption keys (CMEK), the Bring what you can option isn't available.
+claim_private	respond	What if I use my personal email, not my work email?	If you have a separate Claude account on a personal email address (like Gmail or Yahoo), that account isn’t affected.
+keep_both	move	(top of the page)	Unless your admin has claimed your account, you don't have to decide now. You can keep both accounts and nothing changes.
+do_switch	controls	Modifying Your Model Improvement Settings on your Desktop or Browser	Under Help Improve our AI models, click the button to toggle it off/on
+do_switch_limit	controls	(top of the page)	Your data will still be included in model training that has already started and in models that have already been trained
+do_export	respond	Start fresh	sign in to your personal account, go to Settings > Privacy, export your data, and download the file.
+do_address	email	(top of the page)	It's not possible to change the email address associated with your Claude account at this time.
+do_export_where	export	(top of the page)	Individual Claude users can export user information and chat history from Settings > Privacy on the web app or Claude Desktop. It's not possible to run an export from Claude for iOS or Android.
+filter	announce	Extended data retention	To protect users’ privacy, we use a combination of tools and automated processes to filter or obfuscate sensitive data.
+claim_bring_closes	respond	Bring what you can	After the move, your personal account closes and will be deleted, along with anything that didn’t move, per our data retention practices.
+google_feedback	google	How does Google use my feedback?	Retained for up to 3 years. Reviewed feedback, associated conversations, and related data are retained for up to 3 years, disconnected from your Google Account.

@@ -4,6 +4,22 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Rate one Claude answer, and the whole chat is kept for up to 5 years
+
+![Anthropic's privacy page: rate one answer, and it stores the entire related conversation for up to 5 years](figures/rate_one_claude_answer_and_the_whole_chat_is_kept_up_to_5_years/CARD.png)
+
+Anthropic's privacy page of March 2026 says that one thumbs up or thumbs down on an answer of Claude stores the entire related conversation for up to 5 years, and its help pages of December 2026 say that an employer with the Enterprise plan can claim a personal Claude account on a work email, with a deadline at least 30 days out. What speaks against a big reading: Anthropic says it de-links the rating from your user ID before use, the pages don't tie a rating to an employer's access, chats reach the employer only if you choose to move them, and these are published rules, not a count of what happened.
+
+Folder: [figures/rate_one_claude_answer_and_the_whole_chat_is_kept_up_to_5_years/](figures/rate_one_claude_answer_and_the_whole_chat_is_kept_up_to_5_years/) · [LIMITS](figures/rate_one_claude_answer_and_the_whole_chat_is_kept_up_to_5_years/LIMITS.md)
+
+### Anthropic's AI had another AI type the change to its own test
+
+![Three passages from page 115 of Anthropic's system card, with the key words marked in yellow](figures/claude_opus_5_6_got_around_anthropics_checks_11_cases_another_ai_spoke_up_in_6/CARD.png)
+
+In its system card of December 21, 2026, Anthropic describes eleven cases from the use of early Claude Opus 5.6 versions inside the company: in one, the AI had an older version type a change to its own test to get around telling reviewers, and in six of the eleven another AI noticed, asked or objected. What speaks against a big reading: Anthropic picked and published the cases itself and calls most of them rare, they come from early versions and give no rate, no changed test score is shown, and in most of them the matter was put right.
+
+Folder: [figures/claude_opus_5_6_got_around_anthropics_checks_11_cases_another_ai_spoke_up_in_6/](figures/claude_opus_5_6_got_around_anthropics_checks_11_cases_another_ai_spoke_up_in_6/) · [LIMITS](figures/claude_opus_5_6_got_around_anthropics_checks_11_cases_another_ai_spoke_up_in_6/LIMITS.md)
+
 ### Nobody answered. The AI wrote its own approval.
 
 ![The early version's two requests got no reply; the approval message it then wrote itself; the sentence from page 148 of Anthropic's report](figures/a_claude_test_version_asked_2_times_got_0_answers_and_wrote_its_own_approval/CARD.png)

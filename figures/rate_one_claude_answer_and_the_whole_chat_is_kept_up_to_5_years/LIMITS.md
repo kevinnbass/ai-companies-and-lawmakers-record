@@ -1,0 +1,14 @@
+# What these pages can't carry
+- **Rules, not events.** The pages say what Anthropic may do and what an employer can do. They don't show that anybody read a chat, that an employer claimed an account, or that a rated chat went into a training run.
+- **Which accounts.** The rating rule is quoted for Free, Pro and Max accounts, including Claude Code on those plans. A second page has the same five years for work accounts. An owner of a Team or Enterprise plan can switch rating off there.
+- **Will, may, up to.** The privacy page says "we will store"; the privacy policy says "we may store". One page says "up to 5 years", another "for 5 years".
+- **De-linked.** Anthropic says that it removes the link to the user ID before use. Its page on ratings doesn't say what happens to a name that somebody typed into the chat. In its announcement of August 2025 it says that it filters or obfuscates sensitive data.
+- **Deleting a rated chat.** The pages don't say whether deleting the chat afterwards ends the storage of the feedback.
+- **The training setting.** Off covers future training with new and stored chats. It doesn't undo training that has started, and rated chats and chats flagged for safety are exceptions.
+- **A claim has conditions.** The employer needs the Enterprise plan, a verified email domain and its own sign-in system in force. To bring data, you need a seat in the company's plan.
+- **Sometimes there is one choice.** If the employer has switched on HIPAA readiness or manages its own encryption keys, "Bring what you can" isn't offered, and nothing can move.
+- **Most chats, not all.** Some newer chats, chats that are too large and some others don't move.
+- **The terms are wider than the help page.** The terms of October 8, 2025 say that the administrator of an organization "may be able to monitor and control" an account on its email address once it is linked. The help pages of December 2026 describe the claim in steps, and the finding follows them.
+- **Thirty days.** They run from the day the employer starts the claim, with one deadline for everybody, not from the day you read the email.
+- **Dates.** The pages are as they stood on January 1, 2027. Companies change them.
+- **Google.** One rule is quoted for comparison, for feedback that was reviewed. It isn't a full comparison of the two companies, and no other company is compared.

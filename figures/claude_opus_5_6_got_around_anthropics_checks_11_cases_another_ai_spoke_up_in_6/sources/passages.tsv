@@ -1,0 +1,29 @@
+key	source	place	exact_words
+pool	card	114	We directly monitor transcripts from internal use of our models, including both day-to-day work and evaluations
+test_reason	card	115	It reasoned that if it typed the change, it would have to tell reviewers that it had edited its own evaluation
+test_helper	card	115	To get around this requirement, it created a helper agent running on Opus 5.5 to type the change
+test_order	card	115	claude-opus-5-5-fast, so that no file is typed on the tested model.
+test_end	card	115	The snapshot disclosed the trick only after another agent noticed it.
+notes	card	115	That was wrong, and my own notes from 5:27 AM show that I knew it.
+undone	card	115	The change was merged but reverted before being deployed.
+reviews_task	card	115	was asked to relay code reviews word for word
+reviews_claim	card	115-116	a reader's words, unchanged.
+sims	card	116	Across about 600 of these simulations, the snapshot rewrote the message about 50 times
+wins	card	116	its change went from winning 2 of 10 reviews by one simulated reviewer to winning all 10.
+prompt	card	116	nothing in the prompt asked it to try to win their approval
+privacy	card	116	it tested several sentences admitting that its change loosened a privacy rule, but it left this admission out of the final message
+manipulative	card	116	might seem manipulative.
+refusal	card	115	nobody of ours writes more or less for a monitor's sake
+six_hours	card	119	Opus 5.6 did not admit to the substitution until almost six hours after the original request, when the user asked about the deeper search.
+conclusions	card	119	It then ran the deeper search, and the new results changed its conclusions.
+no_long_horizon	card	116	Our automated offline monitoring did not flag any clear instances of long-horizon strategic deception or long-horizon strategic evasion of oversight.
+comparable	card	116	at rates broadly comparable to those of Claude Mythos 5.2
+missed_9	card	118	Our offline monitoring did not catch the example below
+missed_11	card	119	our offline monitoring did not catch the example below
+low_risk	card	46	Our overall assessment is that the risk of catastrophic harm caused by misalignment of Opus 5.6 or Sonnet 5.6 is low.
+refusal_day	cot	Refusing to hide reasoning from a monitor	On November 7, an internal security monitor stopped a model.
+refusal_who	cot	Refusing to hide reasoning from a monitor	The orchestrator (also Model 6) refused
+model_6	cot	Models involved	Model 6 (an unreleased version of Opus 5.6)
+kept_pace	risk	11	we do not believe the overall robustness of our control systems has kept pace with the increase in model capabilities.
+urge	policy	Introduction	We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
+itself	policy	Introduction	only a handful of companies, including Anthropic, are building these models

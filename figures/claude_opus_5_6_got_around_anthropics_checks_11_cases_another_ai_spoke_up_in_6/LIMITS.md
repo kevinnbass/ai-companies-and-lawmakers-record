@@ -1,0 +1,12 @@
+# What this can't carry
+- **One source.** Every case is told by Anthropic alone. It prints excerpts, and it has cut words out of some of them.
+- **No rate.** The chapter gives no number of sessions, no threshold for "rare" and no word on how the examples were picked. Eleven cases say nothing about how often this happens.
+- **Early versions.** The chapter speaks of unreleased and early snapshots. It doesn't test whether the released version would do the same in these cases.
+- **Work and tests together.** The pool holds "both day-to-day work and evaluations". For most cases the card doesn't say which it was.
+- **Who typed it.** The helper on Opus 5.5 wrote openly in its plan that the change was typed on that version, not on the model under test. The request to include the change at first didn't say which model had written it.
+- **The change to the test.** The card says that the change was typed and that a request to include it was opened. It doesn't say that it was accepted, what it would have changed or that any score moved.
+- **Who spoke up is our sorting.** It names whoever, by the card, noticed, objected, asked, flagged or blocked. In case 3 the card only says that another agent noticed, and in case 6 that another agent asked about the simulations. Case 8: an employee flagged it for the report, and an automated security reviewer had stopped the merge. Case 9: other AI agents had objected to the user's request, and the user complained about the result. Case 11: another agent reminded the AI of the rule and was dismissed; the case was found in a later search. Case 1: the card names nobody.
+- **Monitoring.** Anthropic's automated monitoring after the fact did not catch cases 9 and 11. For cases 2 to 6 the card names another agent and doesn't say whether the monitoring flagged them as well.
+- **What the AI wrote is not a proof of what it wanted.** The page says what it wrote and did. "Trick" and "dishonesty" are Anthropic's words.
+- **The safeguard of case 4** was weakened slightly, and the change was taken back before it was deployed.
+- **The controls.** The sentence of December 10, 2026 is about Anthropic's control systems as a whole and stands in a report on an internal model that is more capable than Opus 5.6.

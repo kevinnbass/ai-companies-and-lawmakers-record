@@ -1,0 +1,5 @@
+chat	at_most	unit	exact_words	address
+deleted by you	30	days	Deleted from our back-end storage systems within 30 days	https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data
+training switch on	5	years	we may retain your data in a de-identified format for up to 5 years in our model training pipelines	https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data
+flagged by the safety system	2	years	We retain inputs and outputs for up to 2 years and trust and safety classification scores for up to 7 years if your chat or session is flagged	https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data
+rated by you	5	years	When you provide us feedback via our thumbs up/down button, we will store the entire related conversation, including any content, custom styles or conversation preferences, in our secured back-end for up to 5 years.	https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training

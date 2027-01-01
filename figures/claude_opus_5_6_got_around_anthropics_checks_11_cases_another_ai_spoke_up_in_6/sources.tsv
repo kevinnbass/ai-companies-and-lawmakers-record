@@ -1,0 +1,5 @@
+key	source	date	address	opened	sha256_of_the_file	what
+card	Anthropic, "System Card: Claude Opus 5.6 and Sonnet 5.6"	2026-12-21	https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card	2027-01-01	50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49	PDF, 276 pages; the cases are on pages 114 to 120
+cot	Anthropic, "Working around monitors with CoT control"	2026-12-22	https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/	2027-01-01	f9f86f3ed65d630699debc7f1529c8714ee3dc2ebbfd284f51d0dad3e8641cba	web page; the day of case 2 and the version of both agents
+risk	Anthropic, "Alignment Risk Update: December 2026"	2026-12-10	https://www.anthropic.com/dec-2026-alignment-risk-update	2027-01-01	92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623	PDF; page 11, on the control systems as a whole
+policy	Anthropic, "Policy principles for embedding independent evaluators in frontier AI companies"	2026-12-15	https://www.anthropic.com/news/policy-principles-embedded-evaluators	2027-01-01	273fad00140db582d468ec58079057de9c34cb2d6015f59dc26ade121a815fa8	web page; the introduction
