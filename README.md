@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### A bill would give the NSA powerful AI before you get it. None of its seven steps has to be public.
+
+![The NSA would test AI first. No result has to be public. 0 of 7 steps that the bill makes public, and three passages of the bill.](figures/a_bill_would_give_the_nsa_powerful_ai_before_you_get_it/CARD.png)
+
+H.R. 10981, the American AI Security Act of November 10, 2026, by Josh Gottheimer and Mike Lawler, would give the NSA full access to certain powerful AI models before their release. Seven steps lead from its first look to the Supreme Court, and the bill makes none of them public. The words that it shares with the spy court law of 1978, and five more bills with a government test, a wait or a permit before a release. What speaks against a big reading: it's a bill, it covers only models that the Commerce Department picks, and there is a deadline.
+
+Folder: [figures/a_bill_would_give_the_nsa_powerful_ai_before_you_get_it/](figures/a_bill_would_give_the_nsa_powerful_ai_before_you_get_it/) · [LIMITS](figures/a_bill_would_give_the_nsa_powerful_ai_before_you_get_it/LIMITS.md)
+
 ### At least 100 members of the new Congress report stock in the AI giants, their own or their family's
 
 ![One row for each of the 100 members, 56 Republicans and 44 Democrats, and one column for each of six companies. 63 rows are marked at Microsoft.](figures/at_least_100_members_of_the_new_congress_hold_stock_in_the_ai_giants/CARD.png)

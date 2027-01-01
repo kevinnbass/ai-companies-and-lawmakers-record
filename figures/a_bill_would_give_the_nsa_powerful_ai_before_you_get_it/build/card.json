@@ -1,0 +1,23 @@
+{
+ "title": "The NSA would test AI first. *No result has to be public.*",
+ "sub": "H.R. 10981, a bill by Josh Gottheimer (D-NJ) and Mike Lawler (R-NY), November 10, 2026",
+ "number": {
+  "big": "0 of 7",
+  "line": "steps that the bill makes public, from the NSA's first look to the Supreme Court"
+ },
+ "passage": [
+  {
+   "text": "provide to the Director of the National Security Agency, prior to the initial deployment of a covered foundation model [...] ==full access to the covered foundation model=="
+  },
+  {
+   "text": "Section 552 of title 5, United States Code [the Freedom of Information Act], ==does not apply== with respect to an evaluation carried out under paragraph (1)."
+  },
+  {
+   "text": "The Court ==may not review the means== by which the Director of the National Security Agency [...] developed any recommendations"
+  }
+ ],
+ "foot": [
+  "It's a bill. It covers models that the Commerce Department would pick by size and dangerous ability. If the NSA misses its deadline, the maker can release.",
+  "The bill makes the judges' names public. Section 2(a)(2), (c)(4) and (f)(2)(B)(ii), set in our type. The yellow is ours."
+ ]
+}

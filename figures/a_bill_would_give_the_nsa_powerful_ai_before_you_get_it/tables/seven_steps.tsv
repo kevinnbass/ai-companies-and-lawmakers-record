@@ -1,0 +1,8 @@
+step	what_happens	section	who_gets_it_by_the_bill	public_by_the_bill	words_of_the_bill
+1	The maker gives the NSA the model	2(a)(2)	the Director of the NSA	no	full access to the covered foundation model and information related to the following
+2	The NSA tests it	2(c)(1)(A) and (c)(4)	the NSA, with the Commerce Department and five other offices	no	does not apply with respect to an evaluation carried out under paragraph (1)
+3	The NSA sends its report	2(c)(2)	the maker	no	shall provide to the developer of the relevant covered foundation model an unclassified report
+4	The maker does what the NSA recommends	2(a)(3)(A)	nobody is named	no	the developer has implemented such recommendations
+5	Or the maker goes to the new court	2(f)(2) and (4)	the Court and the Director of the NSA	no	the developer may file in the Court a notice of appeal
+6	The court decides	2(f)(2)(B) and (C)	the record	no	shall provide for the record a written statement of such decision
+7	The government takes it to the Supreme Court	2(f)(2)(C)	the Supreme Court	no	the record shall be transmitted under seal to the Supreme Court
