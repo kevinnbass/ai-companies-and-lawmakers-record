@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### A chatbot went bankrupt. A court approved selling its adult users' chats along with it.
+
+![The passage of the court order on adults’ chats, with its first words marked yellow. Below it: The buyer will hold adults’ chats, locked until each user says yes.](figures/character_ai_went_bankrupt_and_a_court_approved_selling_adults_chats_with_it/CARD.png)
+
+Character.AI, a chatbot with about 190 million accounts, went bankrupt in October 2026. The order of December 22, 2026 lets its buyer take over the chats of adults, and the table has what it says on them, passage by passage. What speaks against a big reading: the buyer can't use a chat until the user says yes, unless the law requires it, chats of known minors and with bots that pose as doctors or lawyers stay out, and an approval isn't a completed sale.
+
+Folder: [figures/character_ai_went_bankrupt_and_a_court_approved_selling_adults_chats_with_it/](figures/character_ai_went_bankrupt_and_a_court_approved_selling_adults_chats_with_it/) · [LIMITS](figures/character_ai_went_bankrupt_and_a_court_approved_selling_adults_chats_with_it/LIMITS.md)
+
 ### A bill would give the NSA powerful AI before you get it. None of its seven steps has to be public.
 
 ![The NSA would test AI first. No result has to be public. 0 of 7 steps that the bill makes public, and three passages of the bill.](figures/a_bill_would_give_the_nsa_powerful_ai_before_you_get_it/CARD.png)
