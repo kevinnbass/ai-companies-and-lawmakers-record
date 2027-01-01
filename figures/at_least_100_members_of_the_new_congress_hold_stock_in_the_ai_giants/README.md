@@ -22,20 +22,29 @@ The new Congress starts on January 3, 2027. It has 535 members. At least 100 of 
 - **Only a spouse or a child holds it:** 22 members.
 - **At least $1 million by the low ends of the bands:** 7 Republicans and 8 Democrats. At least $100,000: 26 and 27.
 
-## Josh Gottheimer: six companies, at least 26 bills
+## Josh Gottheimer: six companies, 49 bills
 
 Gottheimer, a Democrat from New Jersey, lists all six companies on [the form of August 10, 2026](https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074410.pdf). The bands add up to between $7,069,014 and $32,260,000. Most of it is Microsoft, and nearly all of it is held jointly.
 
-In the Congress that ends on January 3, 2027, Gottheimer signed on to at least 26 bills on AI and chips and introduced two more. [All 28, with the day of each](tables/bills_gottheimer_signed_or_introduced.tsv). "At least", because they were found by words in their titles. These four are about AI chips:
+In the Congress that ends on January 3, 2027, Gottheimer introduced ten bills on AI and chips and signed on to 39 more. [All 49, with the day of each](tables/bills_gottheimer_signed_or_introduced.tsv), out of the status files of every bill of this Congress up to December 28, 2026. They were found by words in their titles, so there may be more.
+
+Two of the ten that Gottheimer introduced are about who may release or download an AI model:
+
+| Bill | Introduced | What it would do |
+| --- | --- | --- |
+| [H.R. 10981](https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/xml/BILLS-119hr10981ih.xml), American AI Security Act | [2026-11-10](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10981.xml) | No release of certain AI models before the National Security Agency has tested them and the developer has done what it recommends, unless the time for the test runs out. $500,000 for each day of breaking the rule |
+| [H.R. 11301](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xml/BILLS-119hr11301ih.xml), TRACE Act | [2026-12-09](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml) | Sites would collect registration information from users who upload or download certain AI models |
+
+Four of the 39 would limit sales of AI chips abroad:
 
 | Bill | Signed | What it would do |
 | --- | --- | --- |
 | [H.R. 3447](https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xml/BILLS-119hr3447ih.xml), Chip Security Act | [2025-05-15](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml) | AI chips could be exported only with a way to check where they are |
 | [H.R. 5022](https://www.govinfo.gov/content/pkg/BILLS-119hr5022ih/xml/BILLS-119hr5022ih.xml), No Advanced Chips for the CCP Act of 2025 | [2025-10-21](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5022.xml) | No advanced AI chip to China unless Congress approves |
 | [H.R. 5885](https://www.govinfo.gov/content/pkg/BILLS-119hr5885ih/xml/BILLS-119hr5885ih.xml), GAIN AI Act of 2025 | [2025-11-17](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5885.xml) | Whoever wants a license to sell AI chips to countries such as China would first have to offer them to American buyers |
-| [H.R. 6322](https://www.govinfo.gov/content/pkg/BILLS-119hr6322ih/xml/BILLS-119hr6322ih.xml), Stop Stealing our Chips Act | [2026-04-21](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6322.xml) | Rewards and protection for people who report that somebody breaks the export rules |
+| [H.R. 6879](https://www.govinfo.gov/content/pkg/BILLS-119hr6879ih/xml/BILLS-119hr6879ih.xml), RESTRICT Act | [2025-12-18](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6879.xml) | No sales of the most advanced AI chips to countries of concern |
 
-**This speaks against a simple reading.** H.R. 3447, H.R. 5022 and H.R. 5885 would put new conditions on selling AI chips abroad. That could cost Nvidia, a company on Gottheimer's own form. The signatures don't simply follow the stock.
+**This speaks against a simple reading.** H.R. 3447, H.R. 5022, H.R. 5885 and H.R. 6879 would put new conditions on selling AI chips abroad. That could cost Nvidia, a company on Gottheimer's own form. The signatures don't simply follow the stock.
 
 ## Who sat on the committees
 
@@ -165,7 +174,7 @@ S2 in the seat means a senator. The form of these four is a House form.
 5. **Then the trades.** House members report trades within weeks. Every row that a later report shows as sold in full went out, and shares bought later and still held came in. The reports run through December 2026. [All of these trades](tables/later_trades.tsv).
 6. **What the trades changed:** Matt Van Epps R-TN and William Keating D-MA sold and are out. Maria Elvira Salazar R-FL and Grace Meng D-NY bought and are in. Pete Sessions R-TX sold most of it and stays with less.
 
-[Every row of every form, with its page](tables/every_row.tsv) · [the 100](tables/the_100_members.tsv) · [the committee seats](tables/committee_seats.tsv) · [the 28 bills](tables/bills_gottheimer_signed_or_introduced.tsv)
+[Every row of every form, with its page](tables/every_row.tsv) · [the 100](tables/the_100_members.tsv) · [the committee seats](tables/committee_seats.tsv) · [the 49 bills](tables/bills_gottheimer_signed_or_introduced.tsv)
 
 ## Why it matters
 

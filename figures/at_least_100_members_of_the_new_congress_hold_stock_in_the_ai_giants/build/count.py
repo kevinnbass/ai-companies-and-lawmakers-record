@@ -84,7 +84,7 @@ def check(args):
     need({r['member'] for r in seats} <= set(M), 'committee names')
     need(Counter(r['committee_in_the_119th_congress'] for r in seats) == {'Energy and Commerce': 8, 'Foreign Affairs': 7, 'Science, Space, and Technology': 10}, 'committees')
     need(len({r['member'] for r in seats}) == 24, 'members with a seat')
-    B = rows('bills_gottheimer_signed_or_introduced.tsv'); need((len([r for r in B if r['what Gottheimer did'] == 'signed']), len(B)) == (26, 28), 'bills')
+    B = rows('bills_gottheimer_signed_or_introduced.tsv'); need((len([r for r in B if r['what Gottheimer did'] == 'signed']), len(B)) == (39, 49), 'bills')
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith('# At least 100 members of the new Congress report stock in the AI giants') and limits.startswith('# What this page does not show\n') and len(alt) < 1000, 'page, limits or alt')
     for c in SIX:

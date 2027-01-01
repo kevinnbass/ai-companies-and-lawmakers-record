@@ -22,7 +22,7 @@
 
 **Kevin Hern's sum** has shares of a family foundation in it, $600,003 to $1,250,000 by the bands. Hern counts without them, too, but with less than a million at the low end.
 
-**Gottheimer's signatures.** Three of the 26 bills would put new conditions on selling AI chips abroad and could cost Nvidia. One, H.R. 2385, would give researchers computing power, and its findings say that access is "often limited to very large technology companies." These facts speak against the idea that the signatures follow the stock. A signature as a cosponsor isn't a vote.
+**Gottheimer's signatures.** Four of the 39 bills that Gottheimer signed would put new conditions on selling AI chips abroad and could cost Nvidia. One, H.R. 2385, would give researchers computing power, and its findings say that access is "often limited to very large technology companies." These facts speak against the idea that the signatures follow the stock. A signature as a cosponsor isn't a vote.
 
 **The committees** are those of the Congress that ends on January 3, 2027. Nobody has a seat in the new ones yet.
 

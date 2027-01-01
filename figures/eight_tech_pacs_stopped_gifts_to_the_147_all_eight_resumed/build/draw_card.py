@@ -12,5 +12,5 @@ for r in T:
 rows=[]
 for c in sorted(fi,key=fi.get): y,m,q=fi[c].split('-'); rows.append(row(f'{c}: {M[int(m)-1]} {int(q)}, {y}',[r for r in T if r['company']==c]))
 n=[r for r in T if r['group']=='no announced stop found']; rows+=[row('Compared: five tech PACs, no known stop',[r for r in n if r['company']!='SpaceX']),row('SpaceX: no known stop',[r for r in n if r['company']=='SpaceX'])]
-g=d.Fig('Eight tech PACs stopped gifts to the 147 who voted against certifying the 2020 election. All eight resumed','Share of each PAC’s money for candidates that went to the 147. The date is the PAC’s first gift to one of them after the vote.','Company PACs','the PACs’ reports to the Federal Election Commission, filed to Nov. 23, 2026; House and Senate votes of Jan. 6–7, 2021',1500)
+g=d.Fig('Eight tech PACs stopped gifts to the 147 who voted against certifying the 2020 election. All eight resumed','Share of each PAC’s money for candidates that went to the 147. The date is the PAC’s first gift to one of them after the vote.','Company PACs','the PACs’ reports to the Federal Election Commission through Nov. 23, 2026; House and Senate votes of Jan. 6–7, 2021',1500)
 g.groups(rows,['2019–20','2021–22','Since 2023']); sys.exit(0 if g.save(sys.argv[1] if len(sys.argv)>1 else str(B.parent/'CARD.png')) else 1)

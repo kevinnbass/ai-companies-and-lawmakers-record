@@ -6,7 +6,7 @@
 
 **Question:** Which tech companies went back to funding members who objected to the 2020 election?
 
-After Jan. 6, 2021, eight tech companies on our list of AI companies said their political action committees (PACs) would not give to members of Congress who had voted against certifying the election. All eight PACs have since paid some of those members, reports filed to Nov. 23, 2026, show.
+After Jan. 6, 2021, eight tech companies on our list of AI companies said their political action committees (PACs) would not give to members of Congress who had voted against certifying the election. All eight PACs have since paid some of those members, their reports through Nov. 23, 2026, show.
 
 The 147 are 139 House members and eight senators, all Republicans. In 2019–20 they got 17.9% of what the eight PACs gave to candidates. In 2021–22 it was 4.0%. Since 2023 it has been 19.5%: $1.35 million of $6.92 million, to 91 of the 147.
 
