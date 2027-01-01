@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### New York's 95% drop in loneliness is a robot's approval rating
+
+![The headline of August 1, 2023, "95% Reduction in Loneliness", above the caption of the attached report, "95% of clients report that ElliQ is helpful in reducing loneliness and improving wellbeing"](figures/new_yorks_95_percent_drop_in_loneliness_is_a_robots_approval_rating/CARD.png)
+
+In August 2023 New York State announced a "95% Reduction in Loneliness" among older people with the AI companion robot ElliQ; in the one-page report it attached, 95% is the share of users who called the robot helpful (for loneliness alone: 59% very helpful, 37% helpful, 4% not helpful). What speaks against a big reading: the ratings are very good, they don't show that the robot has no effect, the state itself wrote in October 2026 that "94% report feeling less lonely", and only the published papers are compared here.
+
+Folder: [figures/new_yorks_95_percent_drop_in_loneliness_is_a_robots_approval_rating/](figures/new_yorks_95_percent_drop_in_loneliness_is_a_robots_approval_rating/) · [LIMITS](figures/new_yorks_95_percent_drop_in_loneliness_is_a_robots_approval_rating/LIMITS.md)
+
 ### Connect Gmail to Google's AI, and strangers may read your mail
 
 ![Google's sentence on who may review a connected Gmail inbox, with the key words marked, and the 3 years for reviewed chats](figures/google_reviewers_may_see_connected_gmail_reviewed_chats_kept_up_to_3_years/CARD.png)

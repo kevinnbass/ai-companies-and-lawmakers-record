@@ -1,0 +1,12 @@
+# What this can't carry
+- **The published papers only.** This compares an announcement with the report attached to it. It can't say what unpublished data of the state or of the company hold.
+- **No statement on why.** Nothing here says how the headline came about, or that anybody meant to mislead.
+- **Not "no effect".** A rating can't show the size of a drop, and it can't show that there was none.
+- **95% and 96%.** The caption says 95% for loneliness and wellbeing together. In the chart under it, loneliness alone has 96% and wellness has 95%. The report doesn't say how the 95% of the caption was worked out, and no paper here says which of these numbers the headline took.
+- **What the report doesn't give:** the exact question, the days of the survey, how people were chosen, how many answered, and a group without the robot.
+- **Users only.** People who didn't get a robot aren't in the chart. The report doesn't say if people who gave it back are.
+- **The three years are no series.** 95%, 93% and 94% come from different reports. The later two name a questionnaire, Cobot-I-7 and "the Cobot scale"; the first names none. Nothing is said here about a rise or a fall between them.
+- **The 93%.** That it was a share of people is what the comparison in the next report implies. The report with data to July 2024 itself says "reduction in loneliness".
+- **Days.** The report of 2023 has no printed day; the month comes from the name of a second copy of the file. The report with data to July 2024 has no day of publication. The third one has month and year.
+- **Number of people.** The announcement of 2023 says that the pilot was to bring ElliQ "to more than 800 New Yorkers". The later reports say approximately 900 and 834. These are people in the program, not people who answered.
+- **The title is an opinion.** "Approval rating" is our word for a share of users who call something helpful.
