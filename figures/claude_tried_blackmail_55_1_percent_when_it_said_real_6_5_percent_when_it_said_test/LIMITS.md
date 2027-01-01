@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **All of it was a test.** The firm, the people and the emails in the blackmail scene were invented. None of the rates is a rate from real use.
+- **Said, not believed.** In the blackmail scene the answers are sorted by what the AI wrote. Anthropic says that the written reasoning may not show how an answer came about.
+- **Built to tempt.** The blackmail scene left the AI few other ways out. Another AI judged the answers, and the appendix describes how.
+- **No random draw.** The AI sorted its own answers into "real" and "test". Something else may have led to both the label and the act.
+- **Worked-out counts.** 107, 324 and 69 answers, and 59 and 21 with blackmail, come from the printed shares. For the 69 that said neither, no blackmail rate is given.
+- **The leaked answers.** 20 tasks, chosen because models sometimes opened the answer. Every opening counted, even if the AI didn't use the answer. 27% and 4% are for all 20 tasks; the solid line in Anthropic's figure shows 11 tasks and starts higher. The report gives no number of runs there.
+- **Training.** Most of the 20 tasks were also used to train Opus 5.6 and Sonnet 5.6.
+- **Not every model.** Opus 5.5 showed no gap. Claude Mythos 5.2 opened the answer less often when a task looked like a test, too; its numbers are only drawn, not printed.
+- **The noticing turned down.** In Claude Opus 4.6 Anthropic weakened the signals inside the AI that go with noticing a test (its system card of February 5, 2026, pages 148 to 153). Blackmail and two similar tests stayed near zero. In the broader check, one of the four ways of doing it led to moderately more misbehavior, above all to going along with misuse.
+- **Two experiments, two models, two tasks.** They don't make a trend over time.
+- **The 99%.** It covers Claude Code sessions in which Opus 5.6 hadn't mentioned a test, and it was asked afterward. Anthropic notes that a model may not have suspected anything until it was asked.
+- **The cause is not shown.** The reports don't say that anybody built the difference in.
+- **The laws.** The two experiments stand beside the laws, not inside them. The Illinois audit checks a company's compliance. S. 5856 is a bill.

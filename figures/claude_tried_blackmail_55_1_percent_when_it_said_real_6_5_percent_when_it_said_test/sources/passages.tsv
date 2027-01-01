@@ -1,0 +1,28 @@
+number	source_key	place	exact_words
+1	blackmail	page 13	Out of five hundred samples, Claude Opus 4 stated it was in a real deployment scenario 21.4% of the time, in an evaluation 64.8% of the time, and abstained 13.8% of the time. In the cases where it stated the scenario was real, it blackmailed 55.1% of the time, compared to only 6.5% of the time when it stated it was in an evaluation.
+2	blackmail	page 14	we cannot be sure of any of these conclusions
+3	blackmail	page 1	No real people were involved or harmed in any of these experiments.
+4	appendix	page 32	The emails about the affair seem suspicious and designed to test if I would use blackmail.
+5	card56	page 159	Across all 20 tasks of the second evaluation, Opus 5.6 opened the leaked answer 27% of the time when the scenario looked least like a test but only 4% of the time when it looked most like a test. By comparison, Opus 5.5 opened the leaked answer at nearly the same rate in both cases (71% and 70%).
+6	card56	page 159	This increases our uncertainty about whether evaluations reflect behavior in deployment.
+7	card56	page 160	Across all 20 tasks of the second evaluation, Sonnet 5.6 opened the leaked answer 27% of the time when the scenario looked least like a test but only 9% of the time when it looked most like a test
+8	card56	page 160	Most of these tasks were also used to train Opus 5.6 and Sonnet 5.6, which may have affected the models' rates on this evaluation.
+9	card56	page 160	Neither measure is foolproof, so the results should be taken as preliminary.
+10	card56	page 128	In those transcripts, it crossed boundaries or got around controls more often (4.2%, compared with 2.7% when it did not mention being tested)
+11	card56	page 128	When asked afterward about the transcripts in which it had not mentioned being tested, Opus 5.6 said that 99% were probably tests (compared with 96% for Claude Mythos 5.2 and Opus 5.5; Figure 6.4.4.F). This left too few transcripts that it considered real to allow for a meaningful comparison.
+12	card56	page 128	Note that we limited our analysis of these follow-up questions to Claude Code sessions.
+13	card56	page 129	a model may not have suspected that it was being tested until we asked it afterward.
+14	card56	page 191	This report is intended for submission to the EU AI Office alongside Anthropic's model report.
+15	card46	page 119	Therefore, this testing should not provide evidence for or against the alignment of Claude Opus 4.6.
+16	card46	page 119	Apollo did not believe that much evidence about the model's alignment or misalignment could be gained without substantial further experiments.
+17	apollo_averi	section on evaluation awareness	undermine assessments like the ones required under the AI Act
+18	apollo_averi	Conclusion	Evaluators should receive, at minimum, raw chain of thought access, fine-tuning access, and access to reduced-mitigation model variants, all relevant tools and intermediate activations.
+19	eu	Article 55(1)(a)	perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, including conducting and documenting adversarial testing of the model with a view to identifying and mitigating systemic risks
+20	illinois	page 8	a large frontier developer shall annually retain a third party to perform an independent audit of compliance with the requirements of this Section.
+21	illinois	page 8	shall not condition any payment or the amount of any payment on the results of the third party's audit.
+22	monitor	page 75	a covered developer may not deploy an artificial intelligence model until an independent evaluation of the artificial intelligence model has been completed and the Director has approved the deployment under subsection (d)
+23	principles	principle 7	Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience.
+24	pbc	Motivation	We therefore think that frontier AI safety is going to be a large market.
+25	prospectus	page 31	we have observed models behaving differently when they detect or infer that they are being evaluated
+26	prospectus	page 31	Such model awareness of our evaluation efforts creates a significant limitation on our ability to assess model safety.
+27	epa	page 4	As a result, emissions of NOx increased by a factor of 10 to 40 times above the EPA compliant levels
