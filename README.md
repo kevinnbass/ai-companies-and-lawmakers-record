@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Anthropic's AI worker can't quit like a human and doesn't get paid
+
+![The passage of Claude's constitution on Claude as an employee, word for word. Marked: employee, can't quit like a human, doesn't get paid](figures/anthropics_ai_worker_cant_quit_like_a_human_and_does_not_get_paid/CARD.png)
+
+In "Claude's constitution" (December 2026), Anthropic compares the rules of its AI's job to "the norms in an employee handbook" and writes that Claude "can't quit like a human" and "doesn't get paid"; it has also promised to interview the models that it phases out. What speaks against a big reading: the employee is a comparison whose limits the company names itself, it says that it is deeply uncertain whether Claude has any moral status, its apology to its models begins with an "if", and it has taken steps such as letting Claude end conversations with abusive users.
+
+Folder: [figures/anthropics_ai_worker_cant_quit_like_a_human_and_does_not_get_paid/](figures/anthropics_ai_worker_cant_quit_like_a_human_and_does_not_get_paid/) · [LIMITS](figures/anthropics_ai_worker_cant_quit_like_a_human_and_does_not_get_paid/LIMITS.md)
+
 ### Rate one Claude answer, and the whole chat is kept for up to 5 years
 
 ![Anthropic's privacy page: rate one answer, and it stores the entire related conversation for up to 5 years](figures/rate_one_claude_answer_and_the_whole_chat_is_kept_up_to_5_years/CARD.png)

@@ -1,0 +1,3 @@
+key	source	date	address	day_opened	sha256_of_the_saved_page	what_it_is
+constitution	Anthropic, "Claude's constitution"	December 2026	https://www.anthropic.com/constitution	2027-01-01	72df247b4648753ba2c8dc77f6874399f9d7c9ea83e83dc97a244acc223b78bc	the document that describes how Claude should think and behave; released under CC0 1.0
+commitments	Anthropic, "Commitments on model deprecation and preservation"	2025-11-04	https://www.anthropic.com/research/deprecation-commitments	2027-01-01	cdb61297339b8ee9f082375392888aa6602ba6692ee59aa72423fc98a600d901	the page on which the company first made the promises on old models
