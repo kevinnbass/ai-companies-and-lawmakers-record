@@ -1,0 +1,27 @@
+paper	address	file	day	sha256
+Table, the nine reports	tables/the_nine_reports.tsv	the_nine_reports.tsv	2027-01-01	a6b16510c951c3cacdecdce972f99b2767e1c26c28924e6fd19da4ecbc50e524
+Table, the passages	tables/the_passages.tsv	the_passages.tsv	2027-01-01	210796ae5c74ef9ffe1a8d6a36b3d7c1514d147af7bb01c553377c0c20cb5621
+Table, the votes	tables/the_votes.tsv	the_votes.tsv	2027-01-01	4aed26ec1e55e6c5d8a77200eb048abefed793c18ac24fbb6666b29085ab6b44
+AB 1856, chapter 184 of 2026	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1856	20250AB185691CHP.txt	2026-09-10	4ea0c0b6b4f7237f01a6ea008f24a3248b4a16d3ef218b4ba895378c91f3b98f
+AB 1043, chapter 675 of 2025	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1043	20250AB104392CHP.txt	2025-10-13	dbe8eebca32c9e8e6a581f63d989ce8df5127f959ec8c96760dd7ab218e5d890
+AB 1043, version of May 23, 2025	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1043	20250AB104396AMD.txt	2025-05-23	3d8a3c55370be73d2ca78ebd443e316c0181521783321a49f0a931b9409f9a0f
+Assembly judiciary committee, report for April 29, 2025	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an385146.txt	2025-04-29	46967fdbe1714fcf66e3c52b5829be90cac6c110037d007ce75ee2a8ae665105
+Senate judiciary committee, report for July 15, 2025	https://sjud.senate.ca.gov/system/files/2025-07/ab-1043-wicks-sjud-analysis.pdf	AB1043_an390324.txt	2025-07-15	0cabcf7bf066e61e0cd31b6ee17d4c6250ab4cb6eff1ae959b747a73c2374885
+signing message, in the report of the Senate privacy committee for June 29, 2026	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1856	AB1856_an401404.txt	2025-10-13	3964affab3325810428d7351929df2adf37f0ced40041f28e8a291103c88648e
+Assembly privacy committee, report for April 21, 2026	https://apcp.assembly.ca.gov/media/1140	AB1856_an396400.txt	2026-04-21	d819ce742725f0a9a605aeedae90ab856c4a602c25b43b03f7b2f3e965faf318
+Senate floor report on the version of September 5, 2025	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an393132.txt	2025-09	696fdad72d20afa47f00a74f8356e207fcb9cf1e9543feeacc9e5b9e0d14e864
+AB 1709, chapter 183 of 2026	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1709	AB1709_last.txt	2026-09-10	5ebec3b83e835ebb2794b198fd19ff92f7088740604c177d470483924b0ce3d6
+Apple, age requirements for accounts in California	https://support.apple.com/en-us/149442	apple_149442.txt	2026-12-29	74e6bfb12d0344840175552eb5468f8cd8430fa4ac63cbcd97740c1609042d51
+Apple, rules by region	https://support.apple.com/en-us/125666	apple_125666.txt	2026-12-29	5624f91b629a63f73263e7431225cf5163dd447625d1cbc9efb968a0bd96d934
+Electronic Frontier Foundation	https://www.eff.org/deeplinks/2026/05/one-step-forward-two-steps-back-cas-ab-1856-exempts-open-source-expands-age-gating	eff_2026-05-29.txt	2026-05-29	f814cfe7b1499ed52586bee7d377bc39535b3f9aa8309c57b529756d08a0699a
+Pryv, guide to the law	https://www.pryv.ai/guides/california-digital-age-assurance-act-ab-1043	pryv_guide_2026-12-30.txt	2026-12-30	42f07256dfcc56da59410b04c775270a9d5bfbd27657d9dd9d10f543b3b3f393
+Debian, about Debian	https://www.debian.org/intro/about	debian_about.txt	2027-01-01	5126606fd52b2a4e09e945f97b2b770b42c70b524d0f2aae608f68cf3d565862
+State report on AB 1043, Assembly privacy committee	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an384352.txt	2025-04-22	87a06f4ebd0df3558a40bcb5061a93d3e0dec188958771d4c70969a83422c301
+State report on AB 1043, Assembly appropriations committee	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an386090.txt	2025-05-07	01dd79459ed9b347ddcb4436df1f0154763b37b543454c3f10ea9fcd3f5effd0
+State report on AB 1043, Assembly floor, before the vote of June 2, 2025	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an387919.txt	2025-05-23	5f1f465cef3f095dc432447176151892c970efa98a3aef4faedd883dc67c913d
+State report on AB 1043, Senate appropriations committee	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an390919.txt	2025-08-18	07d77aedd7c453ac3a8f05afa864695d593293bf1c3ae2b36ef101d744b3bba6
+State report on AB 1043, Senate floor, on the version of July 23, 2025	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an391969.txt	2025-07-23	24ab8cc59515578d074bc43b22e7ae79a2e75fad5b46cef150c5e70252832faa
+State report on AB 1043, Assembly floor, before the vote of September 13, 2025	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1043	AB1043_an393582.txt	2025-09-05	bff87607432e84a1ea0e6080fcfa8ec4330287808b7fbbd68eed5c531ed5c588
+Votes on AB 1043	https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1043	votes_from_state_file.txt	2025	8ac8ce88127a096929b2830458f6fdf206fbdec08265d608294ff15a71e55d25
+History of AB 1043	https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1043	history_AB1043_AB1856.tsv	2025	8b6e59bf6598d81a0da53404791ef22ec937b3133aa65816423abbfc60e47247
+The same Senate report, the public file	https://sjud.senate.ca.gov/system/files/2025-07/ab-1043-wicks-sjud-analysis.pdf	AB1043_senate_judiciary_public_copy.pdf	2025-07-15	1205618bdb0dc5295b8a6e368b33029f8be67fdda3741b0784f8e3f64c8b12c9
