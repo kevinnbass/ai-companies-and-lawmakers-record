@@ -1,0 +1,7 @@
+key	what	part_of_the_page	exact_words	number	unit
+gm	How long GM may keep the seat belt data	Seatbelt Information	Up to 6 years from date of collection	6	years
+gm	How long GM may keep the precise location	Precise Geolocation Information	Up to 3 years from date of collection	3	years
+gm	How long GM may keep hard braking, high speed and late-night driving	Driver Behavior Information linked to any of the following events	Up to 6 months from date of collection	6	months
+miko	How long Miko records after the speaker stops	Individuals who may interact with Miko	record audio for a ten-second window	10	seconds
+miko	Without use for this long, a Miko account counts as inactive	Definition of "Inactive Account"	for a continuous period of 24 months.	24	months
+miko	How fast Miko deletes after a verified request of a parent	Parental Deletion Requests	Miko will delete the information within 45 days of receiving a verified request.	45	days

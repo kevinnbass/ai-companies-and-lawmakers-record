@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### You agree once, and five gadget makers' terms reach the people around you
+
+![The clause of Ring's Terms of Service on shared videos, with the words "via a share link", "perpetual, irrevocable" and "for any purpose in any media" marked](figures/one_click_and_5_gadget_makers_reach_the_people_around_you/CARD.png)
+
+In five gadget makers' own terms of 2025 and 2026 one person agrees and other people are in it: Ring's terms bind "all members of your household" and give Ring a perpetual right to videos shared by link, and GM may keep for up to 6 years whether a passenger's seat belt was latched in a car enrolled in OnStar. What speaks against a big reading: these are terms and not proof of what was done, each line has its condition (a shared video, a setting turned on, an enrolled car), and other makers, who have terms of their own, weren't compared.
+
+Folder: [figures/one_click_and_5_gadget_makers_reach_the_people_around_you/](figures/one_click_and_5_gadget_makers_reach_the_people_around_you/) · [LIMITS](figures/one_click_and_5_gadget_makers_reach_the_people_around_you/LIMITS.md)
+
 ### New York's 95% drop in loneliness is a robot's approval rating
 
 ![The headline of August 1, 2023, "95% Reduction in Loneliness", above the caption of the attached report, "95% of clients report that ElliQ is helpful in reducing loneliness and improving wellbeing"](figures/new_yorks_95_percent_drop_in_loneliness_is_a_robots_approval_rating/CARD.png)

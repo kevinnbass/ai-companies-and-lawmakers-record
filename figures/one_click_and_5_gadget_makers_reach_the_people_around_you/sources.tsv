@@ -1,0 +1,8 @@
+key	file	address	day_opened	sha256_of_the_page	what_it_is
+ring	sources/passages.tsv (rows with the key ring)	https://ring.com/terms	2027-01-01	67cd031f925f4b044221faae54c5e188598b93af14b48997fce0b1626984d812	Ring, "Terms of Service", November 6, 2025
+ring_privacy	sources/passages.tsv (rows with the key ring_privacy)	https://ring.com/privacy-notice	2027-01-01	41c445267e7f60b9f2c6357e9c15010c1016d16c094e00323a5fc5e935104978	Ring, "Privacy Notice", June 5, 2026
+vizio	sources/passages.tsv (rows with the key vizio)	https://www.vizio.com/en/terms/privacy-policy	2027-01-01	791b1d38fbb078e1c196ba46f35a3ada75e2de4a02aa685226bf0c6496896da0	VIZIO, "Privacy Policy", December 10, 2026
+gm	sources/passages.tsv (rows with the key gm)	https://www.gm.com/privacy-statement	2027-01-01	f4bd6630a55c3605b83a1d5a006224eef6f115c0e225f40bfa02e56598df4c4d	General Motors, "U.S. Consumer Privacy Statement", June 17, 2026
+onstar	sources/passages.tsv (rows with the key onstar)	https://www.onstar.com/legal/user-terms/onstar-services-consent	2027-01-01	2452446f9fd71e496adab42d4b3641c0f5d6ec210d1941b8555ee13d9a7b939c	General Motors, "OnStar Services Consent", no date on it
+miko	sources/passages.tsv (rows with the key miko)	https://miko.ai/pages/privacy-policy	2027-01-01	d7a647979dfbf67eb85318289d628535f362b1553231156c63c8e5fe163962da	Miko, "Privacy Policy with Data Retention & Deletion Policy", March 30, 2026
+owlet	sources/passages.tsv (rows with the key owlet)	https://owletcare.com/pages/privacy	2027-01-01	aab0802d54760c903e3812be49fbd115c2644f50a29e360c5adbbaf9167033f9	Owlet, "Privacy Policy", July 2026

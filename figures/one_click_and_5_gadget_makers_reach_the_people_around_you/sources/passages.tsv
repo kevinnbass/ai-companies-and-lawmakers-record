@@ -1,0 +1,31 @@
+key	part_of_the_page	about	exact_words
+ring	section 1	household	on behalf of yourself, all members of your household, and all other people and entities that use your Products or access any Offering through your account
+ring	section 2(b)	consent of others	You must ensure that Ring Offerings are only used in a manner that complies with applicable laws and regulations, including: (i) any required consent and notice to third parties relating to recording or sharing of Content
+ring	section 2(d)	shared video	via a share link, you grant Ring an unlimited, nonexclusive, royalty-free, perpetual, irrevocable, and fully sublicensable right to use, store, delete, reproduce, modify, adapt, publish, perform, translate, create derivative works from, distribute, and display such Content throughout the world for any purpose in any media.
+ring_privacy	Your Choices	deleting	You may delete your recordings from a Subscription Plan at any time by accessing your account.
+vizio	Viewing Data (ACR)	off until turned on	Viewing Data is not collected unless you turn it on during setup or in Settings.
+vizio	Viewing Data (ACR)	deleting	Turning it off will not affect device performance and will trigger deletion of historical Viewing Data logs for that device.
+vizio	Viewing Data (ACR)	clicks go on	even if Viewing Data is turned off, Activity Data will still be collected if you wish to continue using VIZIO OS Product functionality
+vizio	Activity Data	clicks	clicks or selections on on-demand content may show the specific content a user chooses to watch.
+vizio	Activity Data	clicks and ads	VIZIO will not use Activity Data about the specific streaming content you selected to inform recommendations or advertising unless you have also agreed to Viewing Data.
+vizio	Activity Data	stopping the clicks	If you do not want VIZIO to collect Activity Data, you can turn it off during setup or reset your device to factory settings, which disables certain features.
+vizio	Summary Analytics and Reports	another device	the data partner may identify another device that shares an IP address with the VIZIO OS Product or VIZIO Services and analyze: (a) whether a particular website was viewed, or a commercial location was visited by a device with location tracking enabled (e.g., a smartphone) after a related promotion was viewed
+vizio	Summary Analytics and Reports	no known person	These summary reports are built from automated analysis of data elements, without connecting the information to any known person.
+gm	When a vehicle is enrolled in OnStar services	seat belts	whether the driver or passenger seatbelts are latched or unlatched
+gm	Sharing your connected vehicle	telling others	It is important that if you do let someone else use one of our products or services, you inform them of this Privacy Statement and of the privacy choices that you have made.
+gm	How long we keep Personal Information	longer by law	Data may be retained for longer than the stated retention periods below if required to comply with legal or regulatory obligations.
+onstar	Types of Data	what for	Geolocation Information and Seatbelt Information: to provide safety services (e.g., automatic crash response)
+onstar	Decline or Withdraw Consent	no consent, no service	If you decline this OnStar Services Consent, you will not receive OnStar services.
+onstar	Decline or Withdraw Consent	leaving	you can withdraw your consent and unenroll in OnStar at any time in the future
+miko	Your voice commands to Miko	voices nearby	it is possible that some background audio, including the voices of other nearby persons, may be captured when a user is speaking to the Miko Robot.
+miko	Individuals who may interact with Miko	ten seconds	continually listens for its trigger words, "Hey, Miko," that will enable listening mode, and will continually record audio for a ten-second window after a Primary User stops talking.
+miko	Individuals who may interact with Miko	who is responsible	You (not Miko) are responsible for ensuring that you comply with any applicable laws when you use Miko Robot.
+miko	Individuals who may interact with Miko	consent of others	you may need to notify individuals that may interact with Miko Robot that their faces or voices may be detected and obtain any consent required by law.
+miko	Children's Information	consent for the child	only after obtaining verifiable parental consent
+miko	Your voice commands to Miko	sound deleted	The audio files are deleted immediately post transcription, and are not shared with any third parties or retained by Miko.
+miko	Retention table, Transcripts and Responses	words kept	Transcripts and Responses are saved without Personal Data. Deleted along with account deletion
+miko	Retention table, Prompts for AI models	no AI training	Child's Personal data is not used for any AI model training.
+owlet	section 3, Product and Service Use	you and your baby	we may collect information about you and your baby.
+owlet	section 3, Product and Service Use	sensors	heart rate, oxygen levels, sleep and wake patterns, movement, and environmental information
+owlet	section 4	within the law	to the extent permitted under applicable laws.
+owlet	section 4	AI training	This may include using data to develop and train artificial intelligence and machine learning models
