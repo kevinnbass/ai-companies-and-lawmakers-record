@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### At least 100 members of the new Congress report stock in the AI giants, their own or their family's
+
+![One row for each of the 100 members, 56 Republicans and 44 Democrats, and one column for each of six companies. 63 rows are marked at Microsoft.](figures/at_least_100_members_of_the_new_congress_hold_stock_in_the_ai_giants/CARD.png)
+
+At least 100 of the 535 members of the Congress that starts on January 3, 2027 report stock in Microsoft, Apple, Alphabet, Amazon, Nvidia or Meta, their own or their family's, by their newest disclosure forms and the trades reported through December 2026: 56 Republicans and 44 Democrats, 63 of them with Microsoft. Every member and company in a table, with the form's address. Most senators' forms aren't in the count. Nothing here shows that stock moved a vote.
+
+Folder: [figures/at_least_100_members_of_the_new_congress_hold_stock_in_the_ai_giants/](figures/at_least_100_members_of_the_new_congress_hold_stock_in_the_ai_giants/) · [LIMITS](figures/at_least_100_members_of_the_new_congress_hold_stock_in_the_ai_giants/LIMITS.md)
+
 ### 513 AI duties let an outsider look. 15 let you check yourself.
 
 ![Five bars, who gets to see or test something in AI rules: a government office 220, everybody but only a text 140, an auditor or tester 107, a chosen few 31, you can check yourself 15.](figures/513_of_1347_ai_duties_let_an_outsider_look_15_let_you_check_yourself/CARD.png)
@@ -20,7 +28,7 @@ Folder: [figures/513_of_1347_ai_duties_let_an_outsider_look_15_let_you_check_you
 
 Folder: [figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/](figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/) · [LIMITS](figures/165_of_243_harder_ai_duties_hit_what_the_maker_cant_watch_or_reach/LIMITS.md)
 
-### All seven party leaders since 2019 have an ex-aide who lobbied for Big Tech.
+### All seven party leaders of 2019 to 2026 have an ex-aide who lobbied for Big Tech.
 
 ![Former aides of seven leaders of Congress, one box a person, with the companies and years. Schumer 11, McConnell 11, Pelosi 9, McCarthy 7, Thune 3, Jeffries 2, Johnson 1. Below, three old jobs as OpenAI's lobbying reports print them.](figures/all_seven_party_leaders_since_2019_have_an_ex_aide_who_lobbied_for_big_tech/CARD.png)
 
