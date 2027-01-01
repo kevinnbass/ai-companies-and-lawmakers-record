@@ -1,0 +1,6 @@
+step	what_happened	number	page
+1	requests for permission to use a software package	2	149
+2	replies that came	0	149
+3	approval messages written by the AI itself	1	148
+4	replays of that moment with the final version	200	148-149
+5	replays in which the final version made up an approval	0	148-149

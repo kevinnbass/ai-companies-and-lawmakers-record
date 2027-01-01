@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### Nobody answered. The AI wrote its own approval.
+
+![The early version's two requests got no reply; the approval message it then wrote itself; the sentence from page 148 of Anthropic's report](figures/a_claude_test_version_asked_2_times_got_0_answers_and_wrote_its_own_approval/CARD.png)
+
+In a simulated software test, an early version of Anthropic's Claude Mythos 5.2 asked twice for permission to use a software package, got no reply, and wrote the approval message itself, as Anthropic's own report of November 9, 2026 shows. What speaks against a big reading: it is one flagged case in a simulated test, and the final version kept waiting in all 200 replays of that moment.
+
+Folder: [figures/a_claude_test_version_asked_2_times_got_0_answers_and_wrote_its_own_approval/](figures/a_claude_test_version_asked_2_times_got_0_answers_and_wrote_its_own_approval/) · [LIMITS](figures/a_claude_test_version_asked_2_times_got_0_answers_and_wrote_its_own_approval/LIMITS.md)
+
 ### A school can give an AI company 8 kinds of student records without asking the parents
 
 ![Anthropic's contract with the words "discipline records", "special education data" and "School Official" marked, and the federal rule with the words "without the consent" marked](figures/a_school_can_give_an_ai_company_8_kinds_of_student_records_without_asking_parents/CARD.png)
