@@ -1,0 +1,17 @@
+paper	address	file	day	sha256
+Table, the 98 cases	tables/the_98_cases.tsv	the_98_cases.tsv	2027-01-02	b15ce14ddcdd6d79a9525461e749a660755ffd472b44bbfb20c7a3e854383833
+Table, the passages	tables/the_passages.tsv	the_passages.tsv	2027-01-02	55e635a89bf3abc71e5982c6c91c06673655eae3720e2dab011599399e7c294e
+Table, the words of the ruling	tables/words_of_the_ruling.tsv	words_of_the_ruling.tsv	2027-01-02	1829abc89ac0a71164006b412f7677d5ce3cf9fe9b84ff707a3527489782d8d7
+the ruling of March 4, 2026, its running text	https://ttabvue.uspto.gov/ttabvue/ttabvue-97733261-EXA-14.pdf	ruling_2026-03-04.txt	2026-03-04	d61c8bc4751c28b5d9e57f1f95d1f1e9d28c3efbe2c9917e628ff09bf9a3e8d6
+OpenAI's notice in the JERKYGPT case, its running text	https://ttabvue.uspto.gov/ttabvue/v?pno=91306179&pty=OPP	jerkygpt_notice_2026-03-26.txt	2026-03-26	926f2aecf3dd872a4e4afddaf5658b06e79a95e178299fb363f54ceec1e0e7aa
+OpenAI's reply brief, its running text	https://ttabvue.uspto.gov/ttabvue/ttabvue-97733261-EXA-11.pdf	reply_brief_2025-11-10.txt	2025-11-10	f53655dfa5eac85ac763c2a2b70c97482fc58735c65ecf428771fac4d2b3ba39
+15 U.S.C. 1052, paragraph (f), its running text	https://www.law.cornell.edu/uscode/text/15/1052	usc_15_1052.txt	2027-01-02	61473d6a3ad7664a80cbf4d87e87ce22fef57999c9f833da9c86b7b35018b473
+OpenAI's notice in the MYGPT case, its running text	https://ttabvue.uspto.gov/ttabvue/v?pno=91305697&pty=OPP	mygpt_notice_2026-03-05.txt	2026-03-05	98565a3ad353b7864de5145c3cc9d3c04ac269d8ed051a4f65f5d817d3ac4df8
+docket of the case against the name ChatGPT, its running text	https://ttabvue.uspto.gov/ttabvue/v?pno=91312578&pty=OPP	docket_91312578.txt	2027-01-02	7420165acd878c5ba2a640f4173f7f9d88950702ef480a1c5aadcd6246b181b9
+docket of the request for GPT, its running text	https://ttabvue.uspto.gov/ttabvue/v?pno=97733259&pty=EXA	docket_97733259_exa.txt	2027-01-02	b21b8abbd814029273f6ecdf711470130a76b61decba37322188d6bb67f34859
+notice against the name ChatGPT, its running text	https://ttabvue.uspto.gov/ttabvue/v?pno=91312578&pty=OPP	opposition_to_chatgpt_2026-12-15.txt	2026-12-15	af0698ef9d2e0b04c4f09f62cb01918fa5a06935d324443112190160394db826
+docket of the ANAGPT case, its running text	https://ttabvue.uspto.gov/ttabvue/v?pno=91304192&pty=OPP	docket_91304192.txt	2027-01-02	92cbd058e5828655db2bdf58ad9f44e9de3605137a376ec43515056b7ed94e4c
+GleanMark, report on the first quarter of 2026, its running text	https://gleanmark.com/insights/ttab-quarterly-report-q1-2026	gleanmark_q1_2026.txt	2026-07-01	fc42e417783ce8c5ac2b4810afd541a0271e6d91516c46eba332dfb74c58329c
+the ruling, the print itself	https://ttabvue.uspto.gov/ttabvue/ttabvue-97733261-EXA-14.pdf	ruling_2026-03-04.pdf	2026-03-04	d5edf66662e38749a880a6dbf67e1e1d9e37a56cd165e68d1c9f09ac0f4b591c
+the office's list of OpenAI's cases, first page	https://ttabvue.uspto.gov/ttabvue/v?pnam=OpenAI%20OpCo%2C%20LLC	docket_live_party_p1.txt	2027-01-02	3515b883a891fb9fa6d4e75e61c3e6c7b6e54cecf156f8d8cf3db916301dc6ef
+the 98 cases as read from the dockets	https://ttabvue.uspto.gov/ttabvue/v?pnam=OpenAI%20OpCo%2C%20LLC	oppositions_98.tsv	2027-01-02	73e938539c06b4bb2551ffaff35aa92bc67f94ebf2f686bed3e90bc59f217931
