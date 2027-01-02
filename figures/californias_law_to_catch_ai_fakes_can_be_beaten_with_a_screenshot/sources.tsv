@@ -1,0 +1,25 @@
+paper	address	file	day	sha256
+Table, the passages	tables/the_passages.tsv	the_passages.tsv	2027-01-01	79f298116d706a3fd2b0433332a166bf0e7b2b57093ca441a742d15f06d7cd07
+Table, the words on page 8	tables/words_on_page_8.tsv	words_on_page_8.tsv	2027-01-01	702c26faf97eaffe6900115fd10f191529cc1751700b039623108cd67db7ec48
+SB 1000, chapter 861 of 2026	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000	SB1000_chaptered_20260930.xml	2026-09-30	4fe006c5fc88097a27e39b9b99d132039c83e495bfb4e48808e7cfb28fb1b61d
+AB 2713, chapter 856 of 2026	https://www.govbuddy.com/california/bills/ab-2713/	govbuddy_ab2713.txt	2026-09-30	358308c0e475508e4e4647dc27a5694bcb69a4dfdb8ae7f15bb949dcf2e7d404
+SB 942, chapter 291 of 2024	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942	SB942_chaptered_20240919.xml	2024-09-19	d5e313c1d995a7f1b6ecdaf3f73d5a2a2856a9fd45657816039dffede1505818
+Assembly privacy committee, report on SB 1000	https://apcp.assembly.ca.gov/system/files/2026-06/sb-1000-becker-apcp-analysis.pdf	apcp_sb1000_analysis_2026-06-16.txt	2026-06-16	9be9c913197a2304644ab49f44906fe7e37d388eed71d349d4c93af4f414778d
+Assembly privacy committee, report on SB 1000, the file itself	https://apcp.assembly.ca.gov/system/files/2026-06/sb-1000-becker-apcp-analysis.pdf	apcp_sb1000_analysis_2026-06-16.pdf	2026-06-16	a8cb5f731932dbf6f4f3542d977ba310262abc427124ead77c04896d1c84f184
+Assembly privacy committee, report on AB 3211	https://apcp.assembly.ca.gov/system/files/2024-04/ab-3211-wicks-apcp-analysis.pdf	apcp_ab3211_analysis_2024-04-16.txt	2024-04-16	13dd0fdbc09c69c7259f073b1b8233e06f658e2c7e9c26bcf43e617daa03ac0a
+Assembly privacy committee, report on AB 3211, the file itself	https://apcp.assembly.ca.gov/system/files/2024-04/ab-3211-wicks-apcp-analysis.pdf	apcp_ab3211_analysis_2024-04-16.pdf	2024-04-16	f313e49c13a8b224df9dd996ab0395360d09c21d3284c0c0881a65e0406c7832
+Assembly privacy committee, report on AB 853	https://apcp.assembly.ca.gov/system/files/2025-04/ab-853-wicks-apcp-analysis.pdf	ab853_apcp_2025.txt	2025-04-22	d621c4c91c5f28accce030ae4d8c31707d440de4ab965cee9e23cd980383f703
+Assembly privacy committee, report on AB 853, the file itself	https://apcp.assembly.ca.gov/system/files/2025-04/ab-853-wicks-apcp-analysis.pdf	ab853_apcp_2025.pdf	2025-04-22	046bd4162909a4453fa517cab2c73f41282503131ce801bf2e6a3e7611cb4644
+Assembly privacy committee, report on AB 2713	https://apcp.assembly.ca.gov/system/files/2026-04/ab-2713-wicks-apcp-analysis.pdf	ab2713_apcp.txt	2026-04-16	9891f3f3365d243375fed93cb6df39934d806c581e7bd983b65773913ae3aec7
+Assembly privacy committee, report on AB 2713, the file itself	https://apcp.assembly.ca.gov/system/files/2026-04/ab-2713-wicks-apcp-analysis.pdf	ab2713_apcp.pdf	2026-04-16	6f26c46cb03e897533a471d209ad246ea542ba002a6e96f8301fcc4370f4cc34
+AB 3211, its end	https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202320240AB3211	ledger_ca-20232024-AB3211.txt	2024-08-31	8029bfe85b05472b01b59aaab19ef032e873e992bc050dd7335fc2a445584217
+Senate privacy committee, report on SB 1000	https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1000	SB1000_senate_privacy_analysis_395304.txt	2026-04-13	bc1f8dbd7b48592a48dcc96816c14160c06ef1315f88f898000b74fd6a0445e6
+NIST AI 100-4	https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf	nist_ai_100-4.txt	2024-11	5cc75792a65860fd5c7cd645d4832ca7ecfb21fbdbb0242a84f56d148fe10c4b
+NIST AI 100-4, the file itself	https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf	nist_ai_100-4.pdf	2024-11	a387a4977db70d65cdbc178c8b0cb8aa5dedb85fa80d6f473c244e2767a4fd54
+The Stable Signature, arXiv 2303.15435	https://arxiv.org/abs/2303.15435	arxiv_2303.15435_stable_signature.txt	2023	b95e9b27cace082b9f96267586327c3734b302a688a97cee82fa25ef70385b84
+The Stable Signature, arXiv 2303.15435, the file itself	https://arxiv.org/pdf/2303.15435	arxiv_2303.15435_stable_signature.pdf	2023	d4aee13fe71f8956eed4f107f8012fec08fd14019c1a81f7d83f23efda983d97
+Google DeepMind on SynthID	https://deepmind.google/blog/identifying-ai-generated-images-with-synthid/	deepmind_synthid_blog.txt	2023-08-29	61676a2100fab9344c582c437aef93c9523d670681b050cd29413573497cd768
+Google, Gemini Apps Help	https://support.google.com/gemini/answer/16722517?hl=en&co=GENIE.Platform%3DDesktop	gemini_help.txt	2027-01-01	9b5a0d2ce1ee96b7e734764176437067622ec1b6c42979ebed60197cd302e002
+GitHub on the letter about SB 1000	https://blog.github.com/news-insights/policy-news-and-insights/github-joins-coalition-advocating-for-fixes-to-california-ai-transparency-act-to-protect-open-source/	github_blog_coalition.txt	2026-06-23	d8bc91db64964fe733bed9a3fb7510cf8d08ad51d328f07ba4cc6335b1c25254
+The Build, briefing on open source and law	https://thebuild.com/blog/oss-ip-law-briefing-friday-october-2-2026/	thebuild_2026-10-02.txt	2026-10-02	5975ccd677faa6c523b224a2d9f91b4cd74edc2d0180605366b5b43b64ac3e59
+Product Watch	https://productwatch.io/stories/california-outlaws-free-ai-tools-that-won-t-tag-your-pictures	productwatch_already_told.txt	2026-12	4cb1353386e8a0a55dec3e8793fc6a4c1afe80f7d6a4fc7ad7f92f98e044e2aa
