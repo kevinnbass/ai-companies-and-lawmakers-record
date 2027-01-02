@@ -1,0 +1,26 @@
+about	source_key	page	exact_words
+asked	gladstone_page	top of the page	In October 2022, a month before ChatGPT was released, the U.S. State Department commissioned an assessment of proliferation and security risk from weaponized and misaligned AI.
+asked	time	paragraph on the contract	The report was commissioned by the State Department in November 2022 as part of a federal contract worth $250,000, according to public records.
+whose view	plan	1	The authors’ views expressed in this publication do not reflect the views of the United States Department of State or the United States Government.
+the agency	plan	18	Creating a Frontier AI Systems Administration (FAISA), a regulatory agency with rulemaking and licensing powers to oversee AI development and deployment
+the numbers are examples	plan	109	All numerical licensing thresholds in this RADA safeguards framework are solely for the purpose of showing sample calculations and assumptions.
+the example line	plan	123	Its total training compute is less than 10^24 OP (meaning 10^24 total operations); and
+the example line	plan	123	It achieves a score below 70% on the MMLU machine learning benchmark
+close to the line	plan	123	Some AI systems close to the approval threshold include OpenAI’s ChatGPT-3.5, Google’s PaLM model (both developed in 2022), and Meta’s Llama 2 (developed in 2023 as open-access)
+the group above it	plan	123	the high-risk Tier 3 level
+older models	plan	124	Any models that are trained before these regulations come into force should also be grandfathered in under the same conditions.
+the user	plan	126	implementing KYC procedures on end-users, flagging suspicious usage patterns to regulators and law enforcement
+the user, narrower	plan	127	including KYC for high-volume or critical use cases
+the giver	plan	128	Obtain prior approval from the FAISA to sell or otherwise share the weights of any Tier 3 model
+the giver	plan	128, note 85	intentional or negligent release could be grounds for criminal sanctions including jail time for the individuals responsible
+the police	plan	128, note 86	if an AI incident occurs in a given jurisdiction, law enforcement in the jurisdiction should be able to contact the FAISA with a description of the incident.
+the police	plan	128, note 86	the FAISA should be able to identify to law enforcement the end-customer who used the associated AI system
+the police	plan	128, note 86	Law enforcement may include, for example, the FBI, a state cybercrime squad, local police
+the user	plan	281	Once an AIMD (LOE4, 4.1.3.4) has deployed a high-risk AI model (e.g., a Tier 3 model
+the user	plan	282	KYC thresholds could include industry-wide blacklists and whitelists of specific users, maintained by the regulator.
+the user	plan	282	the AIMD could randomly interview a small subset of customers that do not raise ordinary KYC flags, in order to build an institutional understanding of typical usage patterns in a deployment context and their changes over time.
+the thanks	plan	163	generously offered their time, comments, feedback, or insights in reviewing or shaping crucial aspects of this document.
+the thanks	plan	164	Andrea Miotti, AI Policy and Governance
+the next plan	narrow_path	1	Andrea Miotti, Tolga Bilge, Dave Kasten, James Newport
+the next plan	narrow_path	4	analyzed by other researchers, including the recent Gladstone Report commissioned by the US Department of State
+the other side	time	near the end	Open source is generally a wonderful phenomenon and overall massively positive for the world

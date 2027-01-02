@@ -1,0 +1,198 @@
+Publication date	Model	Organization	Country (of organization)	Training compute (FLOP)	Model accessibility	Confidence	Link
+2021-05-31	Wu Dao 2.0	Beijing Academy of Artificial Intelligence / BAAI	China	1.54350000000001e+24	API access	Speculative	https://www.engadget.com/chinas-gigantic-multi-modal-ai-is-no-one-trick-pony-211414388.html
+2021-09-03	FLAN 137B	Google Research	United States of America	2.047e+24	Unreleased	Confident	https://arxiv.org/abs/2109.01652
+2021-12-14	EXAONE 1.0	LG	South Korea	1.6956e+24	Unreleased	Speculative	https://www.lgcorp.com/media/release/27387#:~:text=LG%20AI%20Research%20proposes%20EXAONE,performance%20while%20learning%20fewer%20parameters.
+2021-12-23	ERNIE 3.0 Titan	Baidu,Peng Cheng Laboratory	China,China	1.0421e+24	Hosted access (no API)	Confident	https://arxiv.org/abs/2112.12731
+2022-03-15	GPT-3.5 (davinci-002)	OpenAI	United States of America	2.578e+24	API access	Speculative	https://platform.openai.com/docs/models/gpt-3-5
+2022-04-04	PaLM (540B)	Google Research	United States of America	2.5272e+24	Unreleased	Confident	https://arxiv.org/abs/2204.02311
+2022-06-29	Minerva (540B)	Google	United States of America	2.7415e+24	Unreleased	Confident	https://arxiv.org/abs/2206.14858
+2022-10-20	Flan-PaLM 540B	Google	United States of America	2.540000000001e+24	Unreleased	Confident	https://arxiv.org/abs/2210.11416
+2022-10-20	U-PaLM (540B)	Google	United States of America	2.53e+24	Unreleased	Confident	https://arxiv.org/abs/2210.11399
+2023-03-15	GPT-4 (Mar 2023)	OpenAI	United States of America	2.1e+25	API access	Likely	https://arxiv.org/abs/2303.08774
+2023-04-10	SenseChat	SenseTime	Hong Kong	3.89e+24	API access	Speculative	https://www.sensetime.com/en/news-detail/51166397?categoryId=1072
+2023-05-10	PaLM 2	Google	United States of America	7.34e+24	API access	Likely	https://arxiv.org/abs/2305.10403
+2023-06-13	GPT-4 (Jun 2023)	OpenAI	United States of America	2.1e+25	API access	Likely	https://arxiv.org/abs/2303.08774
+2023-06-23	Inflection-1	Inflection AI	United States of America	1.0001e+24	Hosted access (no API)	Speculative	https://inflection.ai/assets/Inflection-1.pdf
+2023-07-11	Claude 2	Anthropic	United States of America	3.866e+24	API access	Speculative	https://www.anthropic.com/index/claude-2, https://www-files.anthropic.com/production/images/Model-Card-Claude-2.pdf
+2023-08-29	Luca 2.0	Mianbi Intelligence	China	1.2e+24	Hosted access (no API)	Likely	https://www.163.com/dy/article/IDBGA8840511FQO9.html
+2023-09-06	Falcon-180B	Technology Innovation Institute	United Arab Emirates	3.76e+24	Open weights (restricted use)	Confident	https://falconllm.tii.ae/falcon-180b.html; https://arxiv.org/abs/2311.16867
+2023-09-06	TigerBot-70B	Tigerobo	China	1.02e+24	Open weights (restricted use)	Confident	https://github.com/TigerResearch/TigerBot/blob/main/README_en.md, https://arxiv.org/abs/2312.08688
+2023-09-07	Hunyuan	Tencent	China	1.2e+24	API access	Confident	https://www.tencent.com/en-us/articles/2201685.html
+2023-09-28	Amazon Titan	Amazon	United States of America	4.8e+24	API access	Likely	https://aws.amazon.com/bedrock/titan/
+2023-10-31	Mi:dm 200B	KT	South Korea	1.2e+24	API access	Confident	https://genielabs.ai/midm/about
+2023-11-02	BlueLM 175B	vivo AI lab	China	1.05e+24	Unreleased	Confident	https://baijiahao.baidu.com/s?id=1781445143383237948&wfr=spider&for=pc
+2023-11-04	Grok-1	xAI	United States of America	2.90000000001e+24	Open weights (unrestricted)	Likely	https://x.ai/model-card/, https://x.ai/blog/grok-os
+2023-11-22	Inflection-2	Inflection AI	United States of America	1.001e+25	Hosted access (no API)	Confident	https://inflection.ai/inflection-2
+2023-11-30	Qwen-72B	Alibaba	China	1.3e+24	Open weights (restricted use)	Confident	https://huggingface.co/Qwen/Qwen-72B
+2023-12-06	Gemini 1.0 Ultra	Google DeepMind	United States of America	5.0000000001e+25	API access	Speculative	https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf
+2023-12-08	XVERSE-65B-2	XVERSE Technology,Shenzhen Yuanxiang Technology	China,China	1.24800000000001e+24	Open weights (restricted use)	Confident	https://github.com/xverse-ai/XVERSE-65B/blob/main/README_EN.md
+2024-01-29	Code Llama-70B	Meta AI	United States of America	1.26e+24	Open weights (restricted use)	Confident	https://ai.meta.com/research/publications/code-llama-open-foundation-models-for-code/ https://arxiv.org/abs/2308.12950
+2024-02-04	Qwen1.5-72B	Alibaba	China	1.3e+24	Open weights (restricted use)	Confident	https://qwenlm.github.io/blog/qwen1.5/
+2024-02-23	MegaScale (Production)	ByteDance,Peking University	China,China	3.9e+24	Unreleased	Speculative	https://arxiv.org/abs/2402.15627
+2024-03-04	Aramco Metabrain AI	Saudi Aramco	Saudi Arabia	1.05e+25	Unreleased	Likely	https://www.offshore-technology.com/news/saudi-aramco-unveils-industry-first-generative-ai-model/
+2024-03-07	Inflection-2.5	Inflection AI	United States of America	8.000001e+24	Hosted access (no API)	Likely	https://inflection.ai/inflection-2-5
+2024-03-27	DBRX	Databricks	United States of America	2.6e+24	Open weights (restricted use)	Confident	https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm
+2024-03-28	Grok-1.5	xAI	United States of America	9.26e+24	Hosted access (no API)	Speculative	https://x.ai/blog/grok-1.5
+2024-04-15	Reka Core	Reka AI	United States of America	8.400010000000001e+24	API access	Speculative	https://arxiv.org/abs/2404.12387
+2024-04-17	Mixtral 8x22B	Mistral AI	France	2.34e+24	Open weights (unrestricted)	Speculative	https://mistral.ai/news/mixtral-8x22b/
+2024-04-18	Llama 3-70B	Meta AI	United States of America	7.861e+24	Open weights (restricted use)	Confident	https://ai.meta.com/blog/meta-llama-3/
+2024-05-07	DeepSeek-V2 (MoE-236B)	DeepSeek	China	1.02e+24	Open weights (restricted use)	Confident	https://arxiv.org/abs/2405.04434 https://github.com/deepseek-ai/DeepSeek-V2
+2024-05-13	Yi-Large	01.AI	China	1.8e+24	API access	Speculative	
+2024-05-16	Chameleon-34B	Facebook AI Research	United States of America,France	1.6453571041e+24	Open weights (non-commercial)	Confident	https://arxiv.org/abs/2405.09818v1
+2024-05-21	ALLaM 34B	Saudi Data and Artificial Intelligence Authority	Saudi Arabia	1.0608e+24	Unreleased	Confident	https://arxiv.org/abs/2407.15390
+2024-05-21	ALLaM adapted 70B	Saudi Data and Artificial Intelligence Authority	Saudi Arabia	1.062e+24	Unreleased	Confident	https://arxiv.org/abs/2407.15390
+2024-06-07	Qwen2-72B	Alibaba	China	3.02e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen2/ https://arxiv.org/abs/2407.10671
+2024-06-14	Nemotron-4 340B	Nvidia	United States of America	1.8e+25	Open weights (unrestricted)	Confident	https://blogs.nvidia.com/blog/nemotron-4-synthetic-data-generation-llm-training/
+2024-06-14	PLaMo-100B	Preferred Networks Inc	Japan	1.2e+24	API access	Confident	https://tech.preferred.jp/ja/blog/plamo-100b/
+2024-06-17	DeepSeek-Coder-V2 236B	DeepSeek	China	1.2852e+24	Open weights (restricted use)	Confident	https://github.com/deepseek-ai/DeepSeek-Coder-V2
+2024-06-20	Claude 3.5 Sonnet	Anthropic	United States of America	2.700000000000001e+25	API access	Speculative	https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf
+2024-06-24	Gemma 2 27B	Google DeepMind	United States of America	2.106e+24	Open weights (restricted use)	Confident	https://storage.googleapis.com/deepmind-media/gemma/gemma-2-report.pdf
+2024-06-25	ESM3 (98B)	EvolutionaryScale,University of California (UC) Berkeley	United States of America,United States of America	1.07e+24	Unreleased	Confident	https://www.evolutionaryscale.ai/blog/esm3-release
+2024-07-23	Llama 3.1-405B	Meta AI	United States of America	3.8e+25	Open weights (restricted use)	Confident	https://ai.meta.com/research/publications/the-llama-3-herd-of-models/
+2024-07-23	Llama 3.1-70B	Meta AI	United States of America	7.929e+24	Open weights (restricted use)	Confident	https://ai.meta.com/research/publications/the-llama-3-herd-of-models/
+2024-07-23	Llama 3.1-8B	Meta AI	United States of America	1.224e+24	Open weights (restricted use)	Likely	https://ai.meta.com/research/publications/the-llama-3-herd-of-models/
+2024-07-29	AFM-server	Apple	United States of America	4.3e+24	Hosted access (no API)	Likely	https://machinelearning.apple.com/research/apple-intelligence-foundation-language-models
+2024-08-06	LLaVA-OV-72B	ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)	China,Singapore,Hong Kong,Hong Kong	3.036551985824e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2408.03326
+2024-08-13	Grok-2	xAI	United States of America	2.96e+25	API access	Confident	https://x.ai/blog/grok-2
+2024-09-06	DeepSeek-V2.5	DeepSeek	China	1.7892e+24	Open weights (restricted use)	Confident	https://huggingface.co/deepseek-ai/DeepSeek-V2.5
+2024-09-17	Qwen2.5-32B	Alibaba	China	3.51e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen2.5/
+2024-09-19	Qwen2.5 Instruct (72B)	Alibaba	China	7.8516e+24	Open weights (restricted use)	Confident	https://qwenlm.github.io/blog/qwen2.5/
+2024-09-19	Qwen2.5-14B	Alibaba	China	1.58760000000001e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen2.5/
+2024-09-19	Qwen2.5-72B	Alibaba	China	7.8e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen2.5/
+2024-09-20	Telechat2-115B	China Telecom	China	6.9e+24	Open weights (restricted use)	Confident	https://huggingface.co/Tele-AI/TeleChat2-115B
+2024-10-04	Movie Gen Video	Meta AI	United States of America	1.65e+24	Unreleased	Confident	https://ai.meta.com/static-resource/movie-gen-research-paper
+2024-10-12	Llama-3.1-Nemotron-70B-Instruct	Nvidia,Meta AI	United States of America,United States of America	7.929e+24	Open weights (restricted use)	Confident	https://catalog.ngc.nvidia.com/orgs/nim/teams/nvidia/containers/llama-3.1-nemotron-70b-instruct
+2024-10-16	Yi-Lightning	01.AI	China	1.5e+24	API access	Confident	https://www.lingyiwanwu.com/en https://platform.lingyiwanwu.com/
+2024-10-22	NVLM-D 72B	Nvidia	United States of America	3.02e+24	Open weights (non-commercial)	Confident	https://arxiv.org/abs/2409.11402
+2024-10-22	NVLM-H 72B	Nvidia	United States of America	3.02e+24	Unreleased	Likely	https://arxiv.org/abs/2409.11402
+2024-10-22	NVLM-X 72B	Nvidia	United States of America	3.0398181e+24	Unreleased	Likely	https://arxiv.org/abs/2409.11402
+2024-10-28	Doubao-pro	ByteDance	China	2.505e+25	API access	Likely	https://www.volcengine.com/docs/6360/1264663
+2024-11-06	Hunyuan-Large	Tencent	China	3.49237e+24	Open weights (restricted use)	Confident	https://arxiv.org/abs/2411.02265
+2024-11-12	Qwen2.5-Coder (32B)	Alibaba	China	1.0725e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2409.12186
+2024-12-03	Amazon Nova Pro	Amazon	United States of America	6.000010000000001e+24	API access	Speculative	https://aws.amazon.com/es/blogs/aws/introducing-amazon-nova-frontier-intelligence-and-industry-leading-price-performance/ https://assets.amazon.science/96/7d/0d3e59514abf8fdcfafcdc574300/nova-tech-report-20250317-0810.pdf
+2024-12-06	Llama 3.3 70B	Meta AI	United States of America	6.8649768e+24	Open weights (restricted use)	Confident	https://www.llama.com/docs/model-cards-and-prompt-formats/llama3_3/
+2024-12-09	EXAONE 3.5 32B	LG AI Research	South Korea	1.25e+24	Open weights (non-commercial)	Confident	https://arxiv.org/abs/2412.04862
+2024-12-19	SEA-LION V3 Llama3.1 70B	AI Singapore	Singapore	8.0103891e+24	Open weights (restricted use)	Confident	https://huggingface.co/aisingapore/Llama-SEA-LION-v3-70B
+2024-12-19	SEA-LION V3 Llama3.1 8B	AI Singapore	Singapore	1.23330162e+24	Open weights (restricted use)	Confident	https://huggingface.co/aisingapore/llama3.1-8b-cpt-sea-lionv3-base
+2024-12-24	DeepSeek-V3	DeepSeek	China	3.3e+24	Open weights (restricted use)	Confident	https://arxiv.org/abs/2412.19437
+2025-01-07	Cosmos-1.0- Diffusion-14B Video2World	Nvidia	United States of America	2.8e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2501.03575
+2025-01-07	Cosmos-Predict1-14b-Video2World	Nvidia	United States of America	2.8e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2501.03575
+2025-01-07	Cosmos-Predict1-7b-Video2World	Nvidia	United States of America	1.4e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2501.03575
+2025-01-14	MiniMax-Text-01	MiniMax	China	3.1417632e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2501.08313
+2025-01-14	MiniMax-VL-01	MiniMax	China	2.1238848e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2501.08313
+2025-01-20	DeepSeek-R1	DeepSeek	China	3.3e+24	Open weights (unrestricted)	Confident	https://api-docs.deepseek.com/news/news250120
+2025-01-20	DeepSeek-R1-Zero	DeepSeek	China	3.3e+24	Open weights (unrestricted)	Confident	https://api-docs.deepseek.com/news/news250120
+2025-01-30	Mistral Small 3	Mistral AI	France	1.152e+24	Open weights (unrestricted)	Confident	https://mistral.ai/news/mistral-small-3/
+2025-02-17	Grok 3	xAI	United States of America	2.3e+26	API access	Likely	https://x.ai/blog/grok-3
+2025-02-18	Step-Audio-Chat 130B	StepFun	China	1.92504e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2502.11946
+2025-02-18	Step-Omni	StepFun	China	2.54904e+24	Unreleased	Confident	https://arxiv.org/abs/2502.11946
+2025-02-19	Evo 2 40B	Arc Institute,Stanford University,Nvidia,Liquid,University of California (UC) Berkeley,Goodfire,Columbia University,University of California San Francisco	United States of America,United States of America,United States of America,United States of America,United States of America,United States of America,United States of America	2.25e+24	Open weights (unrestricted)	Confident	https://arcinstitute.org/manuscripts/Evo2
+2025-02-19	Qwen2.5-VL-72B	Alibaba	China	9.5712e+24	Open weights (restricted use)	Confident	https://arxiv.org/abs/2502.13923
+2025-02-24	Claude 3.7 Sonnet	Anthropic	United States of America	3.35e+25	API access	Likely	https://www.anthropic.com/news/claude-3-7-sonnet
+2025-02-24	Step-Video-T2V	StepFun	China	4.1015808e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2502.10248
+2025-02-27	GPT-4.5	OpenAI	United States of America	2.5e+26	API access	Likely	https://openai.com/index/introducing-gpt-4-5/
+2025-03-06	QwQ-32B	Alibaba	China	3.51e+24	Open weights (unrestricted)	Speculative	https://qwenlm.github.io/blog/qwq-32b/
+2025-03-10	Ling-Plus ("Bailing")	Ant Group	China	1.5552e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2503.05139
+2025-03-11	Hunyuan-TurboS	Tencent	China	5.4e+24	API access	Confident	https://web.archive.org/web/20250408105622/https://www.dapingtime.com/article/2171.html https://medium.com/data-science-in-your-pocket/tencent-hunyuan-turbo-s-the-fastest-reasoning-llm-d64a02bed5c8 https://arxiv.org/abs/2505.15431
+2025-03-12	Gemma 3 27B	Google DeepMind	United States of America	2.268e+24	Open weights (restricted use)	Confident	https://storage.googleapis.com/deepmind-media/gemma/Gemma3Report.pdf
+2025-03-13	OLMo 2 32B	Allen Institute for AI	United States of America	1.3e+24	Open weights (unrestricted)	Confident	https://allenai.org/blog/olmo2-32B
+2025-03-14	EXAONE 3.5-R 32B	LG AI Research	South Korea	1.2692e+24	Unreleased	Confident	
+2025-03-16	EXAONE Deep 32B	LG AI Research	South Korea	1.26e+24	Open weights (non-commercial)	Confident	https://arxiv.org/abs/2503.12524
+2025-03-18	Cosmos-Transfer1-7B	Nvidia	United States of America	3.6059017e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2503.14492
+2025-03-18	Llama Nemotron Ultra 253B	Nvidia	United States of America	3.911001e+25	Open weights (restricted use)	Likely	https://arxiv.org/abs/2505.00949
+2025-03-24	DeepSeek-V3 (Mar 2025)	DeepSeek	China	3.3e+24	Open weights (restricted use)	Confident	https://arxiv.org/abs/2412.19437
+2025-04-05	Llama 4 Behemoth (preview)	Meta AI	United States of America	5.18400000000001e+25	Unreleased	Likely	https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+2025-04-05	Llama 4 Maverick	Meta AI	United States of America	2.244000000001e+24	Open weights (restricted use)	Likely	https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+2025-04-05	Llama 4 Scout	Meta AI	United States of America	4.08e+24	Open weights (restricted use)	Likely	https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+2025-04-08	TxGemma 27B	Google DeepMind,Google Research	United States of America,United States of America	2.116854e+24	Open weights (restricted use)	Confident	https://arxiv.org/abs/2504.06196
+2025-04-09	AMIE (Articulate Medical Intelligence Explorer)	Google DeepMind,Google Research	United States of America,United States of America	7.34e+24	Unreleased	Likely	https://www.nature.com/articles/s41586-025-08866-7?linkId=13898052 https://www.nature.com/articles/s41586-025-08869-4?linkId=13898054
+2025-04-10	Pangu Ultra	Huawei	China	1.0692e+25	Hosted access (no API)	Confident	https://arxiv.org/abs/2504.07866
+2025-04-14	GLM-4-32B-0414	Z.ai (Zhipu AI),Tsinghua University	China,China	2.88e+24	Open weights (unrestricted)	Confident	https://huggingface.co/zai-org/GLM-4-32B-0414
+2025-04-14	GLM-Z1-Rumination-32B-0414	Tsinghua University	China	2.88e+24	Open weights (unrestricted)	Confident	https://huggingface.co/THUDM/GLM-Z1-Rumination-32B-0414
+2025-04-14	Nemotron-H 56B	Nvidia	United States of America	6.72e+24	Open weights (non-commercial)	Confident	https://arxiv.org/abs/2504.03624
+2025-04-28	Foundation-sec-8b	Cisco	United States of America	1.2242448e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2504.21039
+2025-04-29	Qwen3-14B	Alibaba	China	3.1968e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen3/
+2025-04-29	Qwen3-235B-A22B	Alibaba	China	4.752e+24	Open weights (unrestricted)	Likely	https://qwenlm.github.io/blog/qwen3/
+2025-04-29	Qwen3-32B	Alibaba	China	7.0848e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen3/
+2025-04-29	Qwen3-8B	Alibaba	China	1.7712e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen3/
+2025-05-07	Pangu Ultra MoE	Huawei	China	3.0888e+24	Hosted access (no API)	Speculative	https://arxiv.org/abs/2505.04519
+2025-05-11	Seed1.5-VL	ByteDance	China	1.388556e+24	API access	Confident	https://arxiv.org/abs/2505.07062
+2025-05-21	Falcon-H1	Technology Innovation Institute	United Arab Emirates	3.672e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2507.22448
+2025-05-28	DeepSeek-R1 (May 2025)	DeepSeek	China	3.3e+24	Open weights (unrestricted)	Confident	https://api-docs.deepseek.com/news/news250120
+2025-05-28	Pangu Pro MoE	Huawei	China	1.287e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2505.21411
+2025-06-04	MiMo-VL-7B-SFT	Xiaomi Corp	China	1.1508e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2506.03569
+2025-06-05	MiMo-7B-Base	Xiaomi Corp	China	1.05e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2505.07608
+2025-06-13	MiniMax-M1-40k	MiniMax	China	4.1861931e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2506.13585
+2025-06-13	MiniMax-M1-80k	MiniMax	China	4.3240062e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2506.13585
+2025-06-29	ERNIE-4.5-300B-A47B	Baidu	China	2.82e+24	Open weights (unrestricted)	Speculative	https://yiyan.baidu.com/blog/publication/ERNIE_Technical_Report.pdf
+2025-07-06	dots.llm1	Rednote	China	1.2164856e+24	Open weights (unrestricted)	Confident	https://www.arxiv.org/abs/2506.05767
+2025-07-09	Grok 4	xAI	United States of America	3.00001e+26	API access	Speculative	https://x.ai/news/grok-4
+2025-07-11	Kimi K2	Moonshot	China	2.976e+24	Open weights (restricted use)	Confident	https://moonshotai.github.io/Kimi-K2/
+2025-07-15	EXAONE 4.0 (32B)	LG AI Research	South Korea	2.69000000000001e+24	Open weights (non-commercial)	Confident	https://arxiv.org/abs/2507.11407
+2025-07-22	Qwen3-Coder-480B-A35B	Alibaba	China	1.575e+24	Open weights (unrestricted)	Confident	https://qwenlm.github.io/blog/qwen3-coder/
+2025-07-25	Qwen3-235B-A22B (Jul 2025)	Alibaba	China	4.752e+24	Open weights (unrestricted)	Likely	https://qwenlm.github.io/blog/qwen3/
+2025-07-25	Qwen3-235B-A22B-Thinking (Jul 2025)	Alibaba	China	4.752e+24	Open weights (unrestricted)	Likely	https://qwenlm.github.io/blog/qwen3/
+2025-07-28	GLM-4.5	Z.ai (Zhipu AI),Tsinghua University	China,China	4.42e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2508.06471
+2025-07-28	GLM-4.5-Air	Z.ai (Zhipu AI),Tsinghua University	China,China	1.656e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2508.06471
+2025-08-05	gpt-oss-120b	OpenAI	United States of America	4.94e+24	Open weights (unrestricted)	Confident	https://cdn.openai.com/pdf/419b6906-9da6-406c-a19d-1bb078ac7637/oai_gpt-oss_model_card.pdf
+2025-08-07	GPT-5	OpenAI	United States of America	6.6e+25	API access	Speculative	https://cdn.openai.com/gpt-5-system-card.pdf https://openai.com/index/introducing-gpt-5/
+2025-08-15	GLM-4.5V	Z.ai (Zhipu AI),Tsinghua University	China,China	1.8e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2507.01006
+2025-08-18	NVIDIA-Nemotron-Nano-12B-v2	Nvidia	United States of America	1.5192e+24	Open weights (restricted use)	Confident	https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2
+2025-08-18	NVIDIA-Nemotron-Nano-9B-v2	Nvidia	United States of America	1.53e+24	Open weights (restricted use)	Confident	https://build.nvidia.com/nvidia/nvidia-nemotron-nano-9b-v2/modelcard
+2025-08-20	Gemma-SEA-LION-v4-27B-IT	AI Singapore	Singapore	2.349e+24	Open weights (restricted use)	Confident	https://sea-lion.ai/our-models/#sealionv4
+2025-08-21	DeepSeek-V3.1	DeepSeek	China	3.594058e+24	Open weights (unrestricted)	Confident	https://api-docs.deepseek.com/news/news250821 https://huggingface.co/deepseek-ai/DeepSeek-V3.1
+2025-08-21	Seed-OSS-36B-Base	ByteDance	China	2.592e+24	Open weights (unrestricted)	Confident	https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release
+2025-09-01	LongCat-Flash	Meituan Inc	China	3.726e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2509.01322
+2025-09-02	Apertus 70B	ETH Zurich,Ecole Polytechnique F´ed´erale de Lausanne (EPFL),Swiss National Supercomputing Centre (CSCS),Swisscom	Switzerland,Switzerland,Switzerland,Switzerland	6.74e+24	Open weights (unrestricted)	Confident	https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html https://github.com/swiss-ai/apertus-tech-report/blob/main/Apertus_Tech_Report.pdf
+2025-09-05	Qwen3-Max	Alibaba	China	1.512e+25	API access	Speculative	https://modelstudio.console.alibabacloud.com/?tab=doc#/doc/?type=model&url=2840914_2&modelId=qwen3-max-preview https://qwen.ai/blog?id=87dc93fc8a590dc718c77e1f6e84c07b474f6c5a&from=home.latest-research-list
+2025-09-22	DeepSeek-V3.1-Terminus	DeepSeek	China	3.594058e+24	Open weights (unrestricted)	Likely	https://api-docs.deepseek.com/news/news250922
+2025-09-23	Qwen3-VL-235B-A22B	Alibaba	China	5.038044e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2511.21631
+2025-09-29	DeepSeek-V3.2-Exp	DeepSeek	China	4.18e+24	Open weights (unrestricted)	Confident	https://github.com/deepseek-ai/DeepSeek-V3.2-Exp/blob/main/DeepSeek_V3_2.pdf
+2025-09-30	GLM-4.6	Z.ai (Zhipu AI),Tsinghua University	China,China	4.42e+24	Open weights (unrestricted)	Likely	https://z.ai/blog/glm-4.6
+2025-10-02	Granite-4.0-H-Small	IBM	United States of America	1.215e+24	Open weights (unrestricted)	Confident	https://www.ibm.com/new/announcements/ibm-granite-4-0-hyper-efficient-high-performance-hybrid-models#:~:text=We're%20launching%20Granite%204,costs%20compared%20to%20conventional%20LLMs.
+2025-10-10	Ling-1T	Ant Group	China	6.000001e+24	Open weights (unrestricted)	Confident	https://huggingface.co/inclusionAI/Ling-1T https://arxiv.org/pdf/2510.22115
+2025-10-15	Qwen3-VL-8B	Alibaba	China	1.885190142295392e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2511.21631
+2025-10-21	Qwen3-VL-32B	Alibaba	China	7.500864e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2511.21631
+2025-10-30	Emu3.5	Beijing Academy of Artificial Intelligence / BAAI	China	9.86736e+24	Open weights (unrestricted)	Confident	https://emu.world/Emu35_tech_report.pdf
+2025-11-06	Kimi K2 Thinking	Moonshot	China	4.2e+24	Open weights (restricted use)	Likely	https://moonshotai.github.io/Kimi-K2/thinking
+2025-11-20	Olmo 3	Allen Institute for AI	United States of America	1.1e+24	Open weights (unrestricted)	Confident	https://arxiv.org/abs/2512.13961
+2025-12-01	DeepSeek-V3.2	DeepSeek	China	4.2e+24	Open weights (unrestricted)	Likely	https://api-docs.deepseek.com/news/news251201
+2025-12-16	MiMo-V2-Flash	Xiaomi Corp	China	2.43e+24	Open weights (unrestricted)	Likely	https://github.com/XiaomiMiMo/MiMo-V2-Flash/blob/main/paper.pdf
+2025-12-22	GLM-4.7	Z.ai (Zhipu AI)	China	4.42e+24	Open weights (unrestricted)	Likely	https://z.ai/blog/glm-4.7
+2025-12-31	K-EXAONE	LG AI Research	South Korea	1.52e+24	Open weights (restricted use)	Confident	https://huggingface.co/LGAI-EXAONE
+2025-12-31	Solar Open 100B	Upstage	South Korea	1.4e+24	Open weights (restricted use)	Confident	https://huggingface.co/upstage/Solar-Open-100B
+2026-02-02	Kimi K2.5	Moonshot	China	5.8e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2602.02276
+2026-02-12	GLM-5	Z.ai (Zhipu AI)	China	6.84e+24	Open weights (unrestricted)	Likely	https://arxiv.org/pdf/2602.15763 https://z.ai/blog/glm-5
+2026-02-19	Arcee Trinity Large	Prime Intellect,Arcee AI	United States of America,United States of America	1.326e+24	Open weights (restricted use)	Likely	https://arxiv.org/abs/2602.17004
+2026-03-19	Composer 2	Cursor	United States of America	2.32e+25	API access	Confident	https://arxiv.org/abs/2603.24477
+2026-04-09	EXAONE 4.5	LG AI Research	South Korea	3.85e+24	Open weights (restricted use)	Confident	Eunbi Choi, Kibong Choi, Sehyun Chun, Seokhee Hong, Junwon Hwang, Hyojin Jeon, Ahra Jo, Hyunjik Jo, Yeonsik Jo, Joonkee Kim, Seonghwan Kim, Soyeon Kim, Sunkyoung Kim, Yireun Kim, Yongil Kim, Changhun Lee, Haeju Lee, Jinsik Lee, Kyungmin Lee, Sangha Park, Kwangrok Ryoo, Minju Seo, Sejong Yang, Heuiyeen Yeen, Hwan Chang, Stanley Jungkyu Choi, Yejin Choi, Kyubeen Han, Joonwon Jang, Kijeong Jeon, Geunyeong Jeong, Gerrard Jeongwon Jo, Jiyeon Jung, Daeseong Kim, Dohoon Kim, Dohyun Kim, Hyunseo Kim, Minu Kim, Myoungshin Kim, Youchul Kim, Byungoh Ko, Christopher Lee, Edward Hwayoung Lee, Honglak Lee, Jiyoung Lee, Sangeun Lee, Seungwon Lim, Woohyung Lim, Jueun Mun, Jaewoo Park, Jimin Park, Jinho Park, Yongmin Park, Wooseok Seo, Yongwoo Song, Sihyuk Yi, Kyungjae Yoo, Sangyeon Yoon
+2026-04-22	MiMo-V2.5	Xiaomi Corp	China	4.32e+24	Open weights (unrestricted)	Likely	https://mimo.xiaomi.com/mimo-v2-5
+2026-04-23	MiMo-V2.5-Pro	Xiaomi Corp	China	6.804e+24	Open weights (unrestricted)	Likely	https://mimo.xiaomi.com/mimo-v2-5-pro/
+2026-04-24	DeepSeek-V4-Flash	DeepSeek	China	2.496e+24	Open weights (unrestricted)	Likely	https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/DeepSeek_V4.pdf
+2026-04-24	DeepSeek-V4-Pro	DeepSeek	China	9.702e+24	Open weights (unrestricted)	Likely	https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/DeepSeek_V4.pdf
+2026-04-29	Granite 4.1 30B	IBM	United States of America	2.7e+24	Open weights (unrestricted)	Likely	https://huggingface.co/blog/ibm-granite/granite-4-1
+2026-05-18	Composer 2.5	Cursor	United States of America	3.87e+25	API access	Likely	https://cursor.com/blog/composer-2-5
+2026-06-02	MAI-Thinking-1	Microsoft	United States of America	6.98511e+24	API access	Confident	https://microsoft.ai/wp-content/uploads/2026/06/main_20260602_2.pdf
+2026-06-04	Nemotron 3 Ultra	Nvidia	United States of America	6.6e+24	Open weights (unrestricted)	Likely	https://arxiv.org/abs/2512.20856 https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf
+2026-06-28	Solar Open2 250B	Upstage	South Korea	1.05e+24	Open weights (unrestricted)	Likely	https://huggingface.co/upstage/Solar-Open2-250B
+2026-06-29	LongCat-2.0	Meituan Inc	China	1.008e+25	Open weights (unrestricted)	Likely	https://longcat.chat/blog/longcat-2.0/
+2026-07-15	Inkling	Thinking Machines	United States of America	1.1e+25	Open weights (unrestricted)	Likely	https://thinkingmachines.ai/news/introducing-inkling/
+2026-07-16	Kimi K3	Moonshot	China	2.0001e+25	Open weights (non-commercial)	Speculative	https://huggingface.co/moonshotai/Kimi-K3
+2026-07-29	A.X K2	SK Telecom	South Korea	1.8e+24	Open weights (unrestricted)	Confident	https://huggingface.co/skt/A.X-K2 https://github.com/SKT-AI/A.X-K2/blob/main/A_X_K2_Tech_Report.pdf
+2026-07-31	DeepSeek V4 Flash 0731	DeepSeek	China	2.496e+24	Open weights (unrestricted)	Likely	https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
+2026-07-31	K-EXAONE 2.0	LG AI Research	South Korea	3.55e+24	Open weights (unrestricted)	Confident	https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B https://github.com/LG-AI-EXAONE/K-EXAONE-2.0 https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/main/assets/K-EXAONE-2.0-Technical-Report.pdf
+2026-08-07	Motif-3	Motif Technologies	South Korea	1.1e+24	Open weights (unrestricted)	Confident	https://huggingface.co/Motif-Technologies/Motif-3 https://huggingface.co/Motif-Technologies/Motif-3/blob/main/motif_3_technical_report.pdf https://github.com/MotifTechnologies/motif3-training-example
+2026-08-13	DeepSeek V4 Pro 0813	DeepSeek	China	9.702e+24	Open weights (unrestricted)	Confident	https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813
+2026-08-20	GLM-5.3-Flash	Z.ai (Zhipu AI)	China	3.24e+24	Open weights (unrestricted)	Likely	https://z.ai/blog/glm-5.3-flash
+2026-09-03	GPT-6 Astra	OpenAI	United States of America	9.4e+26	API access	Likely	
+2026-09-09	DeepSeek V4.1 Flash	DeepSeek	China	4.32e+24	Open weights (unrestricted)	Likely	https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+2026-09-22	MiMo-V2.6 Flash	Xiaomi Corp	China	4.32e+24	Open weights (unrestricted)	Confident	https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf https://mimo.xiaomi.com/mimo-v2-6
+2026-10-05	Beam 1.0	Reflection	United States of America	3.2844e+24	Open weights (unrestricted)	Likely	https://reflection.ai/blog/introducing-beam https://reflection.ai/blog/beam-is-available
+2026-10-06	Mistral Large 4	Mistral AI	France	1.24e+25	Open weights (restricted use)	Confident	https://mistral.ai/news/mistral-large-4/ https://mistral.ai/news/mistral-large-4-oss/ https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf
+2026-10-15	MAI-Base-2	Microsoft	United States of America	2.4e+25	Unreleased	Confident	https://microsoft.ai/pdf/Frontier-Pre-training-at-Microsoft-AI.pdf?v=2
+2026-10-17	DeepSeek V4.1 Flash 1017	DeepSeek	China	4.32e+24	Open weights (unrestricted)	Confident	https://api-docs.deepseek.com/news/news261017 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+2026-10-23	Kimi K3.1 Pro	Moonshot	China	2.0001e+25	Open weights (restricted use)	Speculative	https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+2026-11-04	Ripple-65B Preview	Ricursive Intelligence		4.83717e+24	Open weights (unrestricted)	Likely	https://www.ricursive.com/ripple https://huggingface.co/ricursiveAI/Ripple-65B-Preview
+2026-11-05	Inkling 2 Small	Thinking Machines	United States of America	1.280508e+24	Open weights (unrestricted)	Likely	https://thinkingmachines.ai/news/inkling-2-small/ https://venturebeat.com/technology/thinking-machines-launches-inkling-2-small-with-near-frontier-performance-on-enterprise-benchmarks
+2026-12-17	Mistral 5 Flash Preview	Mistral AI,Nvidia	France,United States of America	4.34e+24	Open weights (restricted use)	Confident	https://mistral.ai/news/mistral-5/ https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+2026-12-31	Grok 5	xAI	United States of America	1.4e+26	API access	Likely	https://spacexsi.com/news/grok-5

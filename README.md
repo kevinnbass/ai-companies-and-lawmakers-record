@@ -4,6 +4,14 @@ What AI and tech companies ask lawmakers for, who does the asking, and where the
 
 ## Figures
 
+### The AI plan that Washington asked for had room for a blacklist of users
+
+![The last two points of page 282 of the plan. Marked: blacklists and whitelists of specific users, maintained by the regulator; randomly interview a small subset of customers that do not raise ordinary KYC flags](figures/36_open_american_ai_models_passed_the_line_of_a_2024_plan_with_user_blacklists/CARD.png)
+
+A plan that the contractor Gladstone AI wrote for the State Department in February 2024 says that checks on customers of high-risk AI "could include industry-wide blacklists and whitelists of specific users", kept by a new federal agency, and that releasing such a model without permission could mean jail; by January 1, 2027, 36 of the 60 models with an American maker above the plan's example line since then were open. What speaks against a big reading: page 1 says that it isn't the State Department's view, it never became policy, "could" is the plan's own word, its numbers are examples, and models trained before such rules would as a rule have been spared.
+
+Folder: [figures/36_open_american_ai_models_passed_the_line_of_a_2024_plan_with_user_blacklists/](figures/36_open_american_ai_models_passed_the_line_of_a_2024_plan_with_user_blacklists/) · [LIMITS](figures/36_open_american_ai_models_passed_the_line_of_a_2024_plan_with_user_blacklists/LIMITS.md)
+
 ### Governments asked OpenAI for its users' data 794 times in six months. Three years earlier it was 6.
 
 ![Governments asked OpenAI for its users’ data 794 times in six months. Requests from police and other government agencies, by half-year. OpenAI handed over data in 539 of the 794 cases. Seven bars. January to June 2023: 6, July to December 2023: 14, January to June 2024: 37, July to December 2024: 71, January to June 2025: 146, July to December 2025: 309, January to June 2026: 794. Under them: 620 of the 794 asked for data such as a name or email address, 146 for content such as what users typed, 28 were emergency requests. U.S. national security requests are not in the bars: OpenAI prints only a range, 250-499 in the newest half-year. The reports don’t say how many people use OpenAI. Source: OpenAI’s seven reports on government requests for user data.](figures/governments_asked_openai_for_its_users_data_794_times_in_six_months/CARD.png)
