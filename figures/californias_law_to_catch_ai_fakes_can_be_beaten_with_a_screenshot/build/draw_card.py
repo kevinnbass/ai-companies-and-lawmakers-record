@@ -103,7 +103,7 @@ def draw():
 
     need(t(L, 270, TITLE[0], SIZE, 600, serif=True) <= RR-L, 'the title runs off the card')
     need(t(L, 508, TITLE[1], SIZE, 600, RUST, serif=True) <= RR-L, 'the title runs off the card')
-    t(L, 650, 'If you build an AI that makes pictures, you have to hide a mark in them.', 84, 520, SEC)
+    t(L, 650, 'If Californians can use your picture AI, you have to hide a mark in its pictures.', 84, 520, SEC)
     t(L, 758, 'Leave it out, and California can sue you for $5,000 a day.', 84, 520, SEC)
     d.line((L, 812, RR, 812), fill=INK, width=5)
 
