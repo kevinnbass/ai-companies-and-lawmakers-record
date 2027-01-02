@@ -1,0 +1,3 @@
+Anthropic restricted its hacking AI. A Chinese download got about as far.
+Average step reached in a 23-step simulated attack on a small company network, run by the UK government’s AI Security Institute. Three bars. Claude Mythos 5 (Anthropic): approved partners only on June 9, 2026: step 19. Kimi K3.1 Pro (Beijing): anybody can download it from Nov. 4, 2026: step 20. The whole attack: 23 steps.
+10 tries each, starting inside the network, no live defenders. Claude’s safeguards were off; Kimi ran as released, through an API. On a second network they were comparable, too; neither got through the hardest. Modest differences can’t be ruled out. Sources: UK AI Security Institute, December 8, 2026; Anthropic, June 9, 2026; RuntimeWire, November 4, 2026.

@@ -16,6 +16,8 @@
 >
 > [OpenAI, January to June 2026, page 2](https://cdn.openai.com/trust-and-transparency/report-2026h1-government-requests-for-user-data.pdf#page=2)
 
+**How many requests there were in all.** With the national security requests it is between 6 and 255 for January to June 2023 and between 1,044 and 1,293 for January to June 2026. So the rise from 6 to 794 is the rise of the requests that OpenAI counts one by one, and no exact multiple can be given for all of them.
+
 **How many emergencies there were.** 28 is the number of emergency requests. OpenAI disclosed data in 10 of them.
 
 **Why the number rose.** The reports give no reason.

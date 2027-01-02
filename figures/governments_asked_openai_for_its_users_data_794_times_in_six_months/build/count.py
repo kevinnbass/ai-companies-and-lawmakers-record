@@ -1,4 +1,4 @@
-"""Checks the page against its table, and the card against a fresh drawing.
+"""Checks the page against its table, and both cards against a fresh drawing.
 count.py --check                   needs this folder alone
 count.py --check --papers FOLDER   FOLDER holds OpenAI's seven PDFs under the file names of sources.tsv; needs pdftotext
 count.py --write --papers FOLDER   writes the table from the PDFs"""
@@ -105,18 +105,23 @@ def check(papers):
               f'{given} of the {total} cases, {100*given/total:.0f}%',
               f"{new['non_content_data_disclosed']} of {new['non_content_requests']} requests for other data, {new['content_data_disclosed']} of {new['content_requests']} requests for content and {new['emergency_data_disclosed']} of {new['emergency_requests']} emergency requests"):
         need(s in page, 'not on the page: '+s)
+    low, high = map(int, new['us_national_security_requests'].split('-'))
+    low0, high0 = map(int, T[0]['us_national_security_requests'].split('-'))
+    need(f'between {v[0]+low0} and {v[0]+high0} for January to June 2023 and between {total+low:,} and {total+high:,} for January to June 2026' in limits, 'with the national security requests')
     need(f"{new['non_content_accounts']}, {new['content_accounts']} and {new['emergency_accounts']}" in limits, 'accounts')
     for q in Q:
         need(plain(q['exact_words']) in page+limits, 'quotation: '+q['what'])
-    alt = plain((ROOT/'ALT.txt').read_text(encoding='utf-8'))
-    for s in [*draw.words(new), *(f"{r['half_year']}: {r['requests']}" for r in T)]:
-        need(plain(s) in alt, 'the card in words: '+s)
+    for name, title in (('ALT.txt', draw.TOP), ('ALT__v2.txt', draw.TOP_V2)):
+        alt = plain((ROOT/name).read_text(encoding='utf-8'))
+        for s in [*draw.words(new, title), *(f"{r['half_year']}: {r['requests']}" for r in T)]:
+            need(plain(s) in alt, name+': '+s)
     need(alt.replace('"', "'") in page.replace('"', "'"), 'the words under the picture')
     for s in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/s).is_file(), 'local link '+s)
-    with Image.open(ROOT/'CARD.png') as saved:
-        im = draw.card()
-        need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'the card differs from a fresh drawing')
+    for name, title in (('CARD.png', draw.TOP), ('CARD__v2.png', draw.TOP_V2)):
+        with Image.open(ROOT/name) as saved:
+            im = draw.card(title)
+            need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, name+' differs from a fresh drawing')
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, f = line.split('  ', 1)
         need(digest(ROOT/f) == h, 'manifest: '+f)
@@ -125,7 +130,7 @@ def check(papers):
         for q in Q:
             need(plain(q['exact_words']) in plain(run('-layout', '-f', q['page'], '-l', q['page'], str(papers/q['file']))), 'not in the report: '+q['what'])
         print(f'All {len(T)*10} numbers and ranges and {len(Q)} quotations stand in the seven reports.')
-    print('The card, the table, the page and the manifest match.')
+    print('The cards, the table, the page and the manifest match.')
     print('count: PASS'+(' with the papers' if papers else ''))
 
 

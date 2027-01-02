@@ -23,3 +23,11 @@
 **What a law would do.** No document here tests that.
 
 **The hour of the release.** Moonshot had promised the files "by Nov 4". Runtime Wire and GPUJournal both report them on November 4, 2026. The first entry in the public file history is from November 2, before the folder was open to the public.
+
+**That either AI usually finished the attack.** The second card shows the average step reached. Kimi got all the way through in 3 of 10 tries and Claude in 2 of 10.
+
+**That a pause by law would work the same way.** One company's restriction is no pause by law. The card's "approved partners only" is for June 9, 2026. Anthropic wrote that day that it would widen access, and since October 2026 security teams can apply.
+
+**That Mythos 5 is Anthropic's best AI today.** On June 9, 2026, Anthropic wrote that it "has the strongest cybersecurity capabilities of any model in the world". On December 8 the institute wrote: "Mythos 5 is not Anthropic's most capable model, however it represents the closed weight frontier of June 2026."
+
+**An attack over the internet.** "All runs took place in isolated environments without internet access."

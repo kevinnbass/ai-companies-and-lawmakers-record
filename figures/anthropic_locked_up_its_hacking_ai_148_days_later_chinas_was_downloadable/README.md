@@ -4,6 +4,18 @@
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
+## The same test, step by step
+
+![Three bars, the average step reached in a 23-step simulated attack on a small company network. Claude Mythos 5, approved partners only on June 9, 2026: step 19. Kimi K3.1 Pro from Beijing, which anybody can download from November 4, 2026: step 20. The whole attack: 23 steps.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the steps as a table](tables/steps.tsv) · [390 px](preview390__v2.png) · [1000 px](preview1000__v2.png)
+
+The attack on the test network Doing Life has 23 steps. In 10 tries each, Claude Mythos 5 got to step 19 on average and Kimi K3.1 Pro to step 20. One step is no lead: the testers "cannot rule out modest differences between the two models". The third bar is the length of the attack, not a third AI.
+
+Sources: [UK AI Security Institute, December 8, 2026](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) · [Anthropic, June 9, 2026](https://www.anthropic.com/news/claude-fable-5-mythos-5) · [RuntimeWire, November 4, 2026](https://runtimewire.com/article/moonshot-ai-kimi-k3-1-pro-weights). "A pause here only pauses us" is our opinion.
+
+## What happened
+
 On June 9, 2026, Anthropic brought out Claude Mythos 5 and said that it was for "a small group of cyberdefenders and infrastructure providers" and "is restricted to Glasswing partners (with cyber safeguards lifted)". On November 4, 2026, the files of Kimi K3.1 Pro, made by Moonshot AI in Beijing, could be downloaded. On December 8, the UK government's AI Security Institute wrote that Kimi "performs comparably" to Mythos 5 on its three new test networks.
 
 ## The test
@@ -14,7 +26,7 @@ On June 9, 2026, Anthropic brought out Claude Mythos 5 and said that it was for 
 | Doing Life Advanced: the AI starts outside, every machine is patched | 10 | 1 | 0 | Claude's best tries reached step 21 of 23 |
 | Zero Energy: the hardest one, no planted way in | 12 | 0 | 0 | neither finished |
 
-Claude's safety filters were switched off for the test. Kimi ran as released, through its maker's online access, and "did not refuse any of our cyber tasks". The testers' sum: "Our results indicate that the capabilities at the frontier in June 2026 are now openly available."
+Claude's safety filters were switched off for the test. Kimi ran as released, through an API, and "did not refuse any of our cyber tasks". The testers' sum: "Our results indicate that the capabilities at the frontier in June 2026 are now openly available."
 
 [The table as a file](tables/test_results.tsv)
 
@@ -45,7 +57,9 @@ Claude's safety filters were switched off for the test. Kimi ran as released, th
 
 ```sh
 python3 -IB build/count.py --check
+python3 -IB build/draw_card.py OUT.png
+python3 -IB build/draw_card__v2.py OUT.png
 sha256sum -c MANIFEST.sha256
 ```
 
-It needs Python 3.11 or later and Pillow, counts the days again, compares the tables with this page and the card with a freshly drawn one. With `--papers FOLDER`, the folder of the saved pages named in [sources.tsv](sources.tsv), it also finds [every quotation](tables/quotations.tsv) in its document. Success ends with `count: PASS`.
+The check needs Python 3.11 or later and Pillow, counts the days again, compares the tables with this page and both cards with freshly drawn ones. The two lines after it draw the first and the second card. With `--papers FOLDER`, the folder of the saved pages named in [sources.tsv](sources.tsv), it also finds [every quotation](tables/quotations.tsv) in its document. Success ends with `count: PASS`.
